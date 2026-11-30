@@ -31,6 +31,14 @@ Notions : [N01 — Logique, ensembles et intervalles](../notions/N01-logique-ens
 - 📄 [Devoir blanc : fiche « Ce que je dois savoir faire » et sujet](2026-2027/DEVOIR_BLANC_DS1_1S.pdf)
 - ✅ [Corrigé et grille d'auto-évaluation](2026-2027/CORRIGE_DEVOIR_BLANC_DS1_1S.pdf)
 
+**Après l'évaluation**
+
+- 📝 Le DS : [sujet A](2026-2027/apres-ds1/DS1_1S_SUJET_A.pdf) · [sujet B](2026-2027/apres-ds1/DS1_1S_SUJET_B.pdf) · [corrigé A](2026-2027/apres-ds1/DS1_1S_SUJET_A_CORRIGE.pdf) · [corrigé B](2026-2027/apres-ds1/DS1_1S_SUJET_B_CORRIGE.pdf)
+- 🔁 Retravailler : [fiche de reprise « Multiplier les deux membres »](2026-2027/apres-ds1/FICHE_REPRISE_DS1_1S.pdf)
+- ✔️ Corrigé détaillé : [fiche de reprise](2026-2027/apres-ds1/FICHE_REPRISE_DS1_1S_CORRIGE.pdf)
+
+> La fiche de reprise travaille l'erreur la plus fréquente du DS : multiplier les deux membres d'une équation ou d'une inéquation, chaque membre en entier, et changer le sens quand on multiplie par un nombre négatif. Ne lisez le corrigé qu'après avoir cherché.
+
 ### Mini-test 2 — lundi 9 novembre 2026 {#mt2-2026-2027}
 
 **Mini-test · 30 min · calculatrice interdite**  

@@ -104,3 +104,26 @@ devoirs_blancs:
     sujet_prevu: 2026-11-16
     corrige_prevu: 2026-11-19
     etat: sujet_et_corrige
+    # À publier après la séance de reprise dans les deux classes (la fiche
+    # contient la question de sortie) et après les rattrapages.
+    apres_evaluation:
+      etat: publie
+      rattrapages_termines: true
+      dossier: Evaluations/DS/DS1_N01_N05_2026_11_23/apres_evaluation
+      rubriques:
+        - titre: 📝 Le DS
+          documents:
+            - {fichier: DS1_1S_SUJET_A.pdf, libelle: sujet A}
+            - {fichier: DS1_1S_SUJET_B.pdf, libelle: sujet B}
+            - {fichier: DS1_1S_SUJET_A_CORRIGE.pdf, libelle: corrigé A}
+            - {fichier: DS1_1S_SUJET_B_CORRIGE.pdf, libelle: corrigé B}
+        - titre: 🔁 Retravailler
+          documents:
+            - {fichier: FICHE_REPRISE_DS1_1S.pdf, libelle: fiche de reprise « Multiplier les deux membres »}
+        - titre: ✔️ Corrigé détaillé
+          documents:
+            - {fichier: FICHE_REPRISE_DS1_1S_CORRIGE.pdf, libelle: fiche de reprise}
+      conseil: >-
+        La fiche de reprise travaille l'erreur la plus fréquente du DS : multiplier les deux
+        membres d'une équation ou d'une inéquation, chaque membre en entier, et changer le
+        sens quand on multiplie par un nombre négatif. Ne lisez le corrigé qu'après avoir cherché.
