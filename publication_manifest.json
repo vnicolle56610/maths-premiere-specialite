@@ -144,7 +144,8 @@
         "AUTOMATISMES_N06_PARTIE_2_INEQUATIONS_OPTIMISATION_PROBLEMES.pdf"
       ],
       "corrige_td": [
-        "CORRIGE_TD_N06_PARTIE_1_FORMES_RACINES_SIGNE_DISCRIMINANT.pdf"
+        "CORRIGE_TD_N06_PARTIE_1_FORMES_RACINES_SIGNE_DISCRIMINANT.pdf",
+        "CORRIGE_TD_N06_PARTIE_2_INEQUATIONS_OPTIMISATION_PROBLEMES.pdf"
       ],
       "parcours": [
         "PARCOURS_GUIDE_N06_PARTIE_1_FICHE_1.pdf",
@@ -156,7 +157,9 @@
       "corrige_parcours": [
         "PARCOURS_GUIDE_N06_PARTIE_1_FICHE_1_CORRIGE.pdf",
         "PARCOURS_GUIDE_N06_PARTIE_1_FICHE_2_CORRIGE.pdf",
-        "PARCOURS_GUIDE_N06_PARTIE_1_FICHE_3_CORRIGE.pdf"
+        "PARCOURS_GUIDE_N06_PARTIE_1_FICHE_3_CORRIGE.pdf",
+        "PARCOURS_GUIDE_N06_PARTIE_2_FICHE_1_CORRIGE.pdf",
+        "PARCOURS_GUIDE_N06_PARTIE_2_FICHE_2_CORRIGE.pdf"
       ]
     },
     "N07": {
@@ -169,11 +172,22 @@
       "automatismes": [
         "AUTOMATISMES_N07_TAUX_DE_VARIATION.pdf"
       ],
+      "corrige_td": [
+        "CORRIGE_TD_N07_TAUX_DE_VARIATION.pdf"
+      ],
       "parcours": [
         "PARCOURS_GUIDE_N07_FICHE_1.pdf",
         "PARCOURS_GUIDE_N07_FICHE_2.pdf",
         "PARCOURS_GUIDE_N07_FICHE_3.pdf",
-        "PARCOURS_GUIDE_N07_FICHE_4.pdf"
+        "PARCOURS_GUIDE_N07_FICHE_4.pdf",
+        "PARCOURS_GUIDE_N07_SOCLE_CORRIGES.pdf",
+        "PARCOURS_GUIDE_N07_SOCLE_ELEVES.pdf"
+      ],
+      "corrige_parcours": [
+        "PARCOURS_GUIDE_N07_FICHE_1_CORRIGE.pdf",
+        "PARCOURS_GUIDE_N07_FICHE_2_CORRIGE.pdf",
+        "PARCOURS_GUIDE_N07_FICHE_3_CORRIGE.pdf",
+        "PARCOURS_GUIDE_N07_FICHE_4_CORRIGE.pdf"
       ]
     },
     "N08": {

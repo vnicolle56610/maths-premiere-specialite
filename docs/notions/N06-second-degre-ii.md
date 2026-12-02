@@ -29,7 +29,8 @@ Cette notion complète l’étude du second degré avec les racines, le discrimi
 - [Cours N06 — Second degré (partie 2) : inéquations, optimisation et problèmes (Partie 2 Inequations Optimisation Problemes)](../cours/COURS_N06_PARTIE_2_INEQUATIONS_OPTIMISATION_PROBLEMES.pdf)
 - [TD N06 — Second degré (partie 1) : formes, racines, signe et discriminant (Partie 1 Formes Racines Signe Discriminant)](../td/TD_N06_PARTIE_1_FORMES_RACINES_SIGNE_DISCRIMINANT.pdf)
 - [TD N06 — Second degré (partie 2) : inéquations, optimisation et problèmes (Partie 2 Inequations Optimisation Problemes)](../td/TD_N06_PARTIE_2_INEQUATIONS_OPTIMISATION_PROBLEMES.pdf)
-- [Corrigé TD N06](../corriges/CORRIGE_TD_N06_PARTIE_1_FORMES_RACINES_SIGNE_DISCRIMINANT.pdf)
+- [Corrigé TD N06 (Partie 1 Formes Racines Signe Discriminant)](../corriges/CORRIGE_TD_N06_PARTIE_1_FORMES_RACINES_SIGNE_DISCRIMINANT.pdf)
+- [Corrigé TD N06 (Partie 2 Inequations Optimisation Problemes)](../corriges/CORRIGE_TD_N06_PARTIE_2_INEQUATIONS_OPTIMISATION_PROBLEMES.pdf)
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
@@ -47,8 +48,8 @@ Des fiches pour reprendre la notion en autonomie : à la maison, après une abse
 - 📝 [Partie 1 — Fiche 1 — Trois formes, des racines](../parcours-guide/PARCOURS_GUIDE_N06_PARTIE_1_FICHE_1.pdf) · ✔️ [corrigé](../parcours-guide/PARCOURS_GUIDE_N06_PARTIE_1_FICHE_1_CORRIGE.pdf) : forme canonique et signe de α, racine ou image, racines sur une forme factorisée, choix de la forme.
 - 📝 [Partie 1 — Fiche 2 — Résoudre sans discriminant](../parcours-guide/PARCOURS_GUIDE_N06_PARTIE_1_FICHE_2.pdf) · ✔️ [corrigé](../parcours-guide/PARCOURS_GUIDE_N06_PARTIE_1_FICHE_2_CORRIGE.pdf) : facteur commun, x² = k, forme canonique ; pour aller plus loin : racine évidente et produit des racines.
 - 📝 [Partie 1 — Fiche 3 — Discriminant, factorisation, signe](../parcours-guide/PARCOURS_GUIDE_N06_PARTIE_1_FICHE_3.pdf) · ✔️ [corrigé](../parcours-guide/PARCOURS_GUIDE_N06_PARTIE_1_FICHE_3_CORRIGE.pdf) : calculer Δ, résoudre et vérifier, factoriser sans oublier a, tableau de signes.
-- 📝 [Partie 2 — Fiche 1 — Inéquations du second degré](../parcours-guide/PARCOURS_GUIDE_N06_PARTIE_2_FICHE_1.pdf) : lire les solutions dans un tableau de signes, résoudre avec le discriminant, ramener à 0, comparer deux fonctions.
-- 📝 [Partie 2 — Fiche 2 — Extremum et optimisation](../parcours-guide/PARCOURS_GUIDE_N06_PARTIE_2_FICHE_2.pdf) : lire un extremum sur la forme canonique, le calculer depuis la forme développée, problème d'optimisation complet.
+- 📝 [Partie 2 — Fiche 1 — Inéquations du second degré](../parcours-guide/PARCOURS_GUIDE_N06_PARTIE_2_FICHE_1.pdf) · ✔️ [corrigé](../parcours-guide/PARCOURS_GUIDE_N06_PARTIE_2_FICHE_1_CORRIGE.pdf) : lire les solutions dans un tableau de signes, résoudre avec le discriminant, ramener à 0, comparer deux fonctions.
+- 📝 [Partie 2 — Fiche 2 — Extremum et optimisation](../parcours-guide/PARCOURS_GUIDE_N06_PARTIE_2_FICHE_2.pdf) · ✔️ [corrigé](../parcours-guide/PARCOURS_GUIDE_N06_PARTIE_2_FICHE_2_CORRIGE.pdf) : lire un extremum sur la forme canonique, le calculer depuis la forme développée, problème d'optimisation complet.
 
 À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier. Ne lire le corrigé qu'après avoir cherché.
 <!-- PARCOURS-GUIDE:END -->

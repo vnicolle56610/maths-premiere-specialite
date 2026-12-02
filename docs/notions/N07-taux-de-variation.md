@@ -27,6 +27,7 @@ Le taux de variation mesure une évolution moyenne entre deux valeurs. Il relie 
 <!-- AUTO-DOCS:START -->
 - [Cours N07 — Taux de variation](../cours/COURS_N07_TAUX_DE_VARIATION.pdf)
 - [TD N07 — Taux de variation](../td/TD_N07_TAUX_DE_VARIATION.pdf)
+- [Corrigé TD N07](../corriges/CORRIGE_TD_N07_TAUX_DE_VARIATION.pdf)
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTO-EVAL:START -->
@@ -44,12 +45,14 @@ Des fiches pour reprendre la notion en autonomie : à la maison, après une abse
 
 **Pour réviser** : pour chaque bloc, tenter d'abord la dernière question sans aide. Si elle est réussie, passer au bloc suivant ; sinon, lire l'exemple résolu et faire tout le bloc. Terminer par les exercices du TD indiqués à côté des questions.
 
-- 📝 [Fiche 1 — Calculer un taux de variation](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_1.pdf) : Calculer des images et des différences sans erreur de signe ; distinguer l'accroissement de la variable et celui de l'image ; calculer un taux de variation dans le bon ordre.
-- 📝 [Fiche 2 — Lire et interpréter une pente](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_2.pdf) : Reconnaître le signe d'une pente ; calculer la pente d'une droite à partir de deux points ; lire deux points sur une courbe et calculer la pente de la sécante ; interpréter le signe d'un taux sans conclure trop vite.
-- 📝 [Fiche 3 — Unité, cas affine et pas h](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_3.pdf) : Donner l'unité d'un taux et l'interpréter ; reconnaître le cas affine ; écrire un taux entre a et a + h avec h non nul. Pour aller plus loin (préparer le DS2) : développer et simplifier un taux avec h pour une fonction du second degré.
-- 📝 [Fiche passerelle — Comparer plusieurs évolutions](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_4.pdf) : Comparer des taux sur plusieurs intervalles ; expliquer un taux global nul sans affirmer la constance ; choisir seul le taux à calculer et réfuter une conclusion abusive.
+- 📝 [Parcours Guide N07 Socle Corriges](../parcours-guide/PARCOURS_GUIDE_N07_SOCLE_CORRIGES.pdf)
+- 📝 [Parcours Guide N07 Socle Eleves](../parcours-guide/PARCOURS_GUIDE_N07_SOCLE_ELEVES.pdf)
+- 📝 [Fiche 1 — Calculer un taux de variation](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_1.pdf) · ✔️ [corrigé](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_1_CORRIGE.pdf) : Calculer des images et des différences sans erreur de signe ; distinguer l'accroissement de la variable et celui de l'image ; calculer un taux de variation dans le bon ordre.
+- 📝 [Fiche 2 — Lire et interpréter une pente](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_2.pdf) · ✔️ [corrigé](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_2_CORRIGE.pdf) : Reconnaître le signe d'une pente ; calculer la pente d'une droite à partir de deux points ; lire deux points sur une courbe et calculer la pente de la sécante ; interpréter le signe d'un taux sans conclure trop vite.
+- 📝 [Fiche 3 — Unité, cas affine et pas h](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_3.pdf) · ✔️ [corrigé](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_3_CORRIGE.pdf) : Donner l'unité d'un taux et l'interpréter ; reconnaître le cas affine ; écrire un taux entre a et a + h avec h non nul. Pour aller plus loin (préparer le DS2) : développer et simplifier un taux avec h pour une fonction du second degré.
+- 📝 [Fiche passerelle — Comparer plusieurs évolutions](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_4.pdf) · ✔️ [corrigé](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_4_CORRIGE.pdf) : Comparer des taux sur plusieurs intervalles ; expliquer un taux global nul sans affirmer la constance ; choisir seul le taux à calculer et réfuter une conclusion abusive.
 
-À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier.
+À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier. Ne lire le corrigé qu'après avoir cherché.
 <!-- PARCOURS-GUIDE:END -->
 
 ## Notions essentielles

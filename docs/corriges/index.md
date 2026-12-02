@@ -45,8 +45,19 @@ Corrigés destinés aux élèves, classés par notion.
 
 ## N06 — Second degré II : racines, signe et discriminant
 
-- [Corrigé TD N06](CORRIGE_TD_N06_PARTIE_1_FORMES_RACINES_SIGNE_DISCRIMINANT.pdf)
+- [Corrigé TD N06 (Partie 1 Formes Racines Signe Discriminant)](CORRIGE_TD_N06_PARTIE_1_FORMES_RACINES_SIGNE_DISCRIMINANT.pdf)
+- [Corrigé TD N06 (Partie 2 Inequations Optimisation Problemes)](CORRIGE_TD_N06_PARTIE_2_INEQUATIONS_OPTIMISATION_PROBLEMES.pdf)
 - [Corrigé parcours guidé N06 (partie 1) — Fiche 1 — Trois formes, des racines](../parcours-guide/PARCOURS_GUIDE_N06_PARTIE_1_FICHE_1_CORRIGE.pdf)
 - [Corrigé parcours guidé N06 (partie 1) — Fiche 2 — Résoudre sans discriminant](../parcours-guide/PARCOURS_GUIDE_N06_PARTIE_1_FICHE_2_CORRIGE.pdf)
 - [Corrigé parcours guidé N06 (partie 1) — Fiche 3 — Discriminant, factorisation, signe](../parcours-guide/PARCOURS_GUIDE_N06_PARTIE_1_FICHE_3_CORRIGE.pdf)
+- [Corrigé parcours guidé N06 (partie 2) — Fiche 1 — Inéquations du second degré](../parcours-guide/PARCOURS_GUIDE_N06_PARTIE_2_FICHE_1_CORRIGE.pdf)
+- [Corrigé parcours guidé N06 (partie 2) — Fiche 2 — Extremum et optimisation](../parcours-guide/PARCOURS_GUIDE_N06_PARTIE_2_FICHE_2_CORRIGE.pdf)
+
+## N07 — Taux de variation
+
+- [Corrigé TD N07](CORRIGE_TD_N07_TAUX_DE_VARIATION.pdf)
+- [Corrigé parcours guidé N07 — Fiche 1 — Calculer un taux de variation](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_1_CORRIGE.pdf)
+- [Corrigé parcours guidé N07 — Fiche 2 — Lire et interpréter une pente](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_2_CORRIGE.pdf)
+- [Corrigé parcours guidé N07 — Fiche 3 — Unité, cas affine et pas h](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_3_CORRIGE.pdf)
+- [Corrigé parcours guidé N07 — Fiche passerelle — Comparer plusieurs évolutions](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_4_CORRIGE.pdf)
 <!-- AUTO-DOCS:END -->
