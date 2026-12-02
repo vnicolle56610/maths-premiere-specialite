@@ -129,8 +129,8 @@ devoirs_blancs:
         sens quand on multiplie par un nombre négatif. Ne lisez le corrigé qu'après avoir cherché.
 
   # 02/12/2026 : date annoncée à la demande de Vincent (cahier de textes au 30/11).
-  # Sujet et devoir blanc proposés, à valider ; sujet_prevu / corrige_prevu à ajouter
-  # à la validation (plan : devoir blanc ven. 4/12, corrigé mar. 8/12).
+  # Sujet et devoir blanc proposés, à valider. 02/12 : N08 commencé le 30/11, tangente faite
+  # vers le 9-10/12 (Vincent) -> devoir blanc lun. 7/12, corrigé ven. 11/12.
   - id: MT3
     date: 2026-12-14
     duree: 30 min
@@ -139,4 +139,6 @@ devoirs_blancs:
     dossier: Evaluations/MINITESTS/MT3_N07_N08_2026_12_14
     sujet: DEVOIR_BLANC_MT3_1S.pdf
     corrige: CORRIGE_DEVOIR_BLANC_MT3_1S.pdf
+    sujet_prevu: 2026-12-07
+    corrige_prevu: 2026-12-11
     etat: annonce
