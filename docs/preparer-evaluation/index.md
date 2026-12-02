@@ -17,7 +17,12 @@ Avant chaque mini-test et chaque devoir surveillé, un **devoir blanc** est mis 
 <!-- AUTO-EVAL:START -->
 ## À venir
 
-Aucune évaluation annoncée pour le moment : le prochain devoir blanc sera publié environ une semaine avant l'évaluation.
+### Mini-test 3 — lundi 14 décembre {#mt3-2026-2027}
+
+**Mini-test · 30 min · calculatrice interdite**  
+Notions : [N07 — Taux de variation](../notions/N07-taux-de-variation.md) · [N08 — Nombre dérivé et dérivation](../notions/N08-nombre-derive-derivation.md) · [N04 — Repérage et vecteurs](../notions/N04-reperages-vecteurs.md)
+
+- 📄 Devoir blanc et fiche « Ce que je dois savoir faire » : en ligne environ une semaine avant.
 
 ## Pour réviser — évaluations passées
 

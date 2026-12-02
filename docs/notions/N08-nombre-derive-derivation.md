@@ -29,6 +29,10 @@ La dérivation permet de décrire une variation instantanée. Cette notion intro
 - [TD N08 — Nombre dérivé et dérivation](../td/TD_N08_NOMBRE_DERIVE_DERIVATION.pdf)
 <!-- AUTO-DOCS:END -->
 
+<!-- AUTO-EVAL:START -->
+- 🎯 Évaluée au mini-test 3 du lundi 14 décembre : [devoir blanc en ligne bientôt](../preparer-evaluation/index.md#mt3-2026-2027)
+<!-- AUTO-EVAL:END -->
+
 <!-- AUTOMATISMES-WEB:START -->
 - ⚡ [Automatismes N08 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N08-nombre-derive-derivation.md)
 <!-- AUTOMATISMES-WEB:END -->
