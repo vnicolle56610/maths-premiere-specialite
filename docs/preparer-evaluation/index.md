@@ -22,7 +22,8 @@ Avant chaque mini-test et chaque devoir surveillé, un **devoir blanc** est mis 
 **Mini-test · 30 min · calculatrice interdite**  
 Notions : [N07 — Taux de variation](../notions/N07-taux-de-variation.md) · [N08 — Nombre dérivé et dérivation](../notions/N08-nombre-derive-derivation.md) · [N04 — Repérage et vecteurs](../notions/N04-reperages-vecteurs.md)
 
-- 📄 Devoir blanc et fiche « Ce que je dois savoir faire » : en ligne le lundi 7 décembre.
+- 📄 [Devoir blanc : fiche « Ce que je dois savoir faire » et sujet](2026-2027/DEVOIR_BLANC_MT3_1S.pdf)
+- ✅ Corrigé et grille d'auto-évaluation : en ligne le vendredi 11 décembre.
 
 ## Pour réviser — évaluations passées
 

@@ -53,7 +53,7 @@ Des fiches pour reprendre la notion en autonomie : à la maison, après une abse
 - 🔁 Après le mini-test 2 : [sujet, fiches pour retravailler et corrigés](../preparer-evaluation/index.md#mt2-2026-2027)
 - 🎯 Pour réviser : [devoir blanc du DS1 du lundi 23 novembre 2026](../preparer-evaluation/index.md#ds1-2026-2027)
 - 🔁 Après le DS1 : [sujet, fiches pour retravailler et corrigés](../preparer-evaluation/index.md#ds1-2026-2027)
-- 🎯 Évaluée au mini-test 3 du lundi 14 décembre : [devoir blanc en ligne le lundi 7 décembre](../preparer-evaluation/index.md#mt3-2026-2027)
+- 🎯 Évaluée au mini-test 3 du lundi 14 décembre : [voir le devoir blanc](../preparer-evaluation/index.md#mt3-2026-2027)
 <!-- AUTO-EVAL:END -->
 
 ## Notions essentielles
