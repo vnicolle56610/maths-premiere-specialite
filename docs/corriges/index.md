@@ -60,4 +60,8 @@ Corrigés destinés aux élèves, classés par notion.
 - [Corrigé parcours guidé N07 — Fiche 2 — Lire et interpréter une pente](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_2_CORRIGE.pdf)
 - [Corrigé parcours guidé N07 — Fiche 3 — Unité, cas affine et pas h](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_3_CORRIGE.pdf)
 - [Corrigé parcours guidé N07 — Fiche passerelle — Comparer plusieurs évolutions](../parcours-guide/PARCOURS_GUIDE_N07_FICHE_4_CORRIGE.pdf)
+
+## N08 — Nombre dérivé et dérivation
+
+- [Corrigé TD N08](CORRIGE_TD_N08_NOMBRE_DERIVE_DERIVATION.pdf)
 <!-- AUTO-DOCS:END -->
