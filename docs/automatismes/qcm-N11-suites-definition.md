@@ -20,11 +20,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "Réactivation : expressions et rangs",
+   "theme": "Réactivation — notions des chapitres précédents",
    "duree": "6 min",
-   "consigne": "Calculer les premiers termes et identifier le rang demandé.",
+   "consigne": "Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.",
    "qcm": false,
-   "figure": ""
+   "figure": "<div class=\"auto-figure\"><img src=\"../figures/N11-suites-definition-12c4ed31e4.svg\" alt=\"Figure de la série A\" width=\"373\"><\/div><div class=\"auto-figure\"><img src=\"../figures/N11-suites-definition-dbc20ff6ec.svg\" alt=\"Figure de la série A\" width=\"378\"><\/div>"
   },
   {
    "lettre": "B",
@@ -55,81 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N11-A1",
    "serie": "A",
-   "theme": "Réactivation : expressions et rangs",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(u_n=2n+3\\)<\/span>. Calculer <span class=\"arithmatex\">\\(u_0\\)<\/span>.",
+   "enonce": "Soit <span class=\"arithmatex\">\\(f(x)=2x^2-3x\\)<\/span>. Calculer <span class=\"arithmatex\">\\(f(-2)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(u_0=2\\times0+3=\\boxed{3}\\)<\/span>.",
-   "methode": "Une suite est une liste indexée. Une formule explicite calcule directement ; une récurrence avance pas à pas."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{f(-2)=14}\\)<\/span> (N03 : image)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(2\\times(-2)^2=8\\)<\/span>, puis <span class=\"arithmatex\">\\(-3\\times(-2)=6\\)<\/span>. Q3 : produit <span class=\"arithmatex\">\\(-6\\)<\/span>, somme <span class=\"arithmatex\">\\(-1\\)<\/span>. Q4 : la tangente passe par <span class=\"arithmatex\">\\((0;0)\\)<\/span> et <span class=\"arithmatex\">\\((2;4)\\)<\/span>."
   },
   {
    "id": "N11-A2",
    "serie": "A",
-   "theme": "Réactivation : expressions et rangs",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Pour la même suite, calculer <span class=\"arithmatex\">\\(u_5\\)<\/span>.",
-   "contexte": [
-    "<strong>Q1.<\/strong> <span class=\"arithmatex\">\\(u_n=2n+3\\)<\/span>. Calculer <span class=\"arithmatex\">\\(u_0\\)<\/span>."
-   ],
+   "enonce": "Calculer <span class=\"arithmatex\">\\(3\\times2^4-5\\)<\/span>.",
+   "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(u_5=\\)<\/span><wbr><span class=\"arithmatex\">\\(2\\times5+3=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{13}\\)<\/span>.",
-   "methode": "Une suite est une liste indexée. Une formule explicite calcule directement ; une récurrence avance pas à pas."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{43}\\)<\/span> (N02 : calcul numérique)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(2\\times(-2)^2=8\\)<\/span>, puis <span class=\"arithmatex\">\\(-3\\times(-2)=6\\)<\/span>. Q3 : produit <span class=\"arithmatex\">\\(-6\\)<\/span>, somme <span class=\"arithmatex\">\\(-1\\)<\/span>. Q4 : la tangente passe par <span class=\"arithmatex\">\\((0;0)\\)<\/span> et <span class=\"arithmatex\">\\((2;4)\\)<\/span>."
   },
   {
    "id": "N11-A3",
    "serie": "A",
-   "theme": "Réactivation : expressions et rangs",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(v_n=n^2-1\\)<\/span>. Calculer <span class=\"arithmatex\">\\(v_3\\)<\/span>.",
+   "enonce": "Donner les racines de <span class=\"arithmatex\">\\(x^2+x-6\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(v_3=3^2-1=9-1=\\boxed{8}\\)<\/span>.",
-   "methode": "Une suite est une liste indexée. Une formule explicite calcule directement ; une récurrence avance pas à pas."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{-3}\\)<\/span> et <span class=\"arithmatex\">\\(\\boxed{2}\\)<\/span> (N06 : racines d'un trinôme)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(2\\times(-2)^2=8\\)<\/span>, puis <span class=\"arithmatex\">\\(-3\\times(-2)=6\\)<\/span>. Q3 : produit <span class=\"arithmatex\">\\(-6\\)<\/span>, somme <span class=\"arithmatex\">\\(-1\\)<\/span>. Q4 : la tangente passe par <span class=\"arithmatex\">\\((0;0)\\)<\/span> et <span class=\"arithmatex\">\\((2;4)\\)<\/span>."
   },
   {
    "id": "N11-A4",
    "serie": "A",
-   "theme": "Réactivation : expressions et rangs",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(w_0=4\\)<\/span> et <span class=\"arithmatex\">\\(w_{n+1}=w_n+5\\)<\/span>. Calculer <span class=\"arithmatex\">\\(w_1\\)<\/span>.",
+   "enonce": "Figure 1 : la droite rouge est la tangente à <span class=\"arithmatex\">\\(\\mathscr{C}_f\\)<\/span> en <span class=\"arithmatex\">\\(x=1\\)<\/span>. Lire <span class=\"arithmatex\">\\(f'(1)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(w_1=w_0+5=4+5=\\boxed{9}\\)<\/span>.",
-   "methode": "Une suite est une liste indexée. Une formule explicite calcule directement ; une récurrence avance pas à pas."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{f'(1)=2}\\)<\/span> (N08 : nombre dérivé)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(2\\times(-2)^2=8\\)<\/span>, puis <span class=\"arithmatex\">\\(-3\\times(-2)=6\\)<\/span>. Q3 : produit <span class=\"arithmatex\">\\(-6\\)<\/span>, somme <span class=\"arithmatex\">\\(-1\\)<\/span>. Q4 : la tangente passe par <span class=\"arithmatex\">\\((0;0)\\)<\/span> et <span class=\"arithmatex\">\\((2;4)\\)<\/span>."
   },
   {
    "id": "N11-A5",
    "serie": "A",
-   "theme": "Réactivation : expressions et rangs",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Pour la même suite, calculer <span class=\"arithmatex\">\\(w_2\\)<\/span>.",
-   "contexte": [
-    "<strong>Q1.<\/strong> <span class=\"arithmatex\">\\(u_n=2n+3\\)<\/span>. Calculer <span class=\"arithmatex\">\\(u_0\\)<\/span>.",
-    "<strong>Q2.<\/strong> Pour la même suite, calculer <span class=\"arithmatex\">\\(u_5\\)<\/span>.",
-    "<strong>Q3.<\/strong> <span class=\"arithmatex\">\\(v_n=n^2-1\\)<\/span>. Calculer <span class=\"arithmatex\">\\(v_3\\)<\/span>.",
-    "<strong>Q4.<\/strong> <span class=\"arithmatex\">\\(w_0=4\\)<\/span> et <span class=\"arithmatex\">\\(w_{n+1}=w_n+5\\)<\/span>. Calculer <span class=\"arithmatex\">\\(w_1\\)<\/span>."
-   ],
+   "enonce": "Figure 2 : donner l'équation réduite de la droite <span class=\"arithmatex\">\\(\\mathscr{D}\\)<\/span>.",
+   "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(w_2=w_1+5=9+5=\\boxed{14}\\)<\/span>.",
-   "methode": "Une suite est une liste indexée. Une formule explicite calcule directement ; une récurrence avance pas à pas."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{y=-\\tfrac12x+3}\\)<\/span> (droites)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(2\\times(-2)^2=8\\)<\/span>, puis <span class=\"arithmatex\">\\(-3\\times(-2)=6\\)<\/span>. Q3 : produit <span class=\"arithmatex\">\\(-6\\)<\/span>, somme <span class=\"arithmatex\">\\(-1\\)<\/span>. Q4 : la tangente passe par <span class=\"arithmatex\">\\((0;0)\\)<\/span> et <span class=\"arithmatex\">\\((2;4)\\)<\/span>."
   },
   {
    "id": "N11-A6",
    "serie": "A",
-   "theme": "Réactivation : expressions et rangs",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Dans <span class=\"arithmatex\">\\(a_n=7-2n\\)<\/span>, quel est le rang de <span class=\"arithmatex\">\\(a_4\\)<\/span> ?",
+   "enonce": "Dans une classe de <span class=\"arithmatex\">\\(32\\)<\/span> élèves, <span class=\"arithmatex\">\\(12\\)<\/span> sont demi-pensionnaires. Donner leur fréquence en pourcentage.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Dans <span class=\"arithmatex\">\\(a_4\\)<\/span>, le rang est <span class=\"arithmatex\">\\(\\boxed{4}\\)<\/span>.",
-   "methode": "Une suite est une liste indexée. Une formule explicite calcule directement ; une récurrence avance pas à pas."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{37{,}5\\,\\%}\\)<\/span> (statistiques)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(2\\times(-2)^2=8\\)<\/span>, puis <span class=\"arithmatex\">\\(-3\\times(-2)=6\\)<\/span>. Q3 : produit <span class=\"arithmatex\">\\(-6\\)<\/span>, somme <span class=\"arithmatex\">\\(-1\\)<\/span>. Q4 : la tangente passe par <span class=\"arithmatex\">\\((0;0)\\)<\/span> et <span class=\"arithmatex\">\\((2;4)\\)<\/span>."
   },
   {
    "id": "N11-B1",
@@ -335,11 +328,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "Quel est le rang du terme <span class=\"arithmatex\">\\(a_7\\)<\/span> ?",
+   "enonce": "Soit <span class=\"arithmatex\">\\(f(x)=3\\sqrt x\\)<\/span>, <span class=\"arithmatex\">\\(x&gt;0\\)<\/span>. Donner <span class=\"arithmatex\">\\(f'(x)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{7}\\)<\/span>",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{f'(x)=\\dfrac{3}{2\\sqrt x}}\\)<\/span> (retour N09)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
@@ -347,11 +340,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(b_1=5\\)<\/span> et <span class=\"arithmatex\">\\(b_{n+1}=b_n-2\\)<\/span>. Calculer <span class=\"arithmatex\">\\(b_3\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(g(x)=x^2-x\\)<\/span>. Donner le taux de variation de <span class=\"arithmatex\">\\(g\\)<\/span> entre <span class=\"arithmatex\">\\(2\\)<\/span> et <span class=\"arithmatex\">\\(5\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{b_3=1}\\)<\/span>",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\dfrac{20-2}{5-2}=6}\\)<\/span> (retour N07)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]

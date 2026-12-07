@@ -13,40 +13,39 @@ description: "24 questions d'automatismes de Première spécialité (variations 
 [📖 Revoir la notion](../notions/N10-variations-extremums.md){ .md-button }
 </div>
 
-## Série A — Réactiver les dérivées
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Calculer rapidement les dérivées et les valeurs demandées.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
 <ol class="auto-questions">
-<li value="1"><span class="arithmatex">\(f(x)=x^2-4x+1\)</span>. Calculer <span class="arithmatex">\(f'(x)\)</span>.</li>
-<li value="2"><span class="arithmatex">\(g(x)=-x^2+6x+2\)</span>. Calculer <span class="arithmatex">\(g'(x)\)</span>.</li>
-<li value="3">Résoudre <span class="arithmatex">\(2x-4=0\)</span>.</li>
-<li value="4">Donner le signe de <span class="arithmatex">\(x-3\)</span> sur <span class="arithmatex">\(\left]-\infty;3\right[\)</span>.</li>
-<li value="5"><span class="arithmatex">\(h(x)=x^3-3x\)</span>. Calculer <span class="arithmatex">\(h'(1)\)</span>.</li>
-<li value="6"><span class="arithmatex">\(p(x)=\dfrac1x\)</span>. Calculer <span class="arithmatex">\(p'(2)\)</span>.</li>
+<li value="1">Soit <span class="arithmatex">\(f(x)=x^3-6x^2+1\)</span>. Donner <span class="arithmatex">\(f'(x)\)</span>.</li>
+<li value="2">Sur quel intervalle <span class="arithmatex">\(x^2-4x+3\)</span> est-il strictement négatif ?</li>
+<li value="3">Donner un contre-exemple à : « pour tout réel <span class="arithmatex">\(x\)</span>, <span class="arithmatex">\(x^2\geq x\)</span> ».</li>
+<li value="4"><span class="arithmatex">\(\vec u\begin{pmatrix}3\\-2\end{pmatrix}\)</span> et <span class="arithmatex">\(\vec v\begin{pmatrix}-6\\4\end{pmatrix}\)</span>. Donner <span class="arithmatex">\(\det(\vec u,\vec v)\)</span>. Les vecteurs sont-ils colinéaires ?</li>
+<li value="5">Un prix passe de <span class="arithmatex">\(80\)</span> € à <span class="arithmatex">\(92\)</span> €. Donner le taux d'évolution en pourcentage.</li>
+<li value="6">Calculer <span class="arithmatex">\(\dfrac23-\dfrac56+\dfrac14\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Une étude de variations commence par une dérivée.</li><li>Résoudre <span class="arithmatex">\(f'(x)=0\)</span> donne les candidats extremums.</li><li>Le signe d'une expression affine se lit autour de sa racine.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Ne pas confondre <span class="arithmatex">\(f(x)\)</span> et <span class="arithmatex">\(f'(x)\)</span>.</li><li>Un extremum dépend aussi de l'intervalle étudié.</li></ul>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes et nature de la réponse.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(\boxed{f'(x)=2x-4}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(\boxed{g'(x)=-2x+6}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(2x-4=0 \iff\)</span><wbr><span class="arithmatex">\( 2x=4 \iff\)</span><wbr><span class="arithmatex">\( \boxed{x=2}\)</span>.</li>
-    <li value="4">Si <span class="arithmatex">\(x&lt;3\)</span>, alors <span class="arithmatex">\(x-3&lt;0\)</span>. Signe : <span class="arithmatex">\(\boxed{-}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(h'(x)=3x^2-3\)</span>, donc <span class="arithmatex">\(h'(1)=\boxed{0}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(p'(x)=-\dfrac1{x^2}\)</span>, donc <span class="arithmatex">\(p'(2)=\boxed{-\dfrac14}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{f'(x)=3x^2-12x}\)</span> (N09 : dériver)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{]1;3[}\)</span> (N06 : signe d'un trinôme)</li>
+    <li value="3">par exemple <span class="arithmatex">\(\boxed{x=\tfrac12}\)</span> : <span class="arithmatex">\(\tfrac14&lt;\tfrac12\)</span> (N01 : contre-exemple)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{0}\)</span> : oui, colinéaires (N04 : colinéarité)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{+15\,\%}\)</span> (évolutions)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{\dfrac1{12}}\)</span> (calcul fractionnaire)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Pour étudier les variations, on calcule <span class="arithmatex">\(f'\)</span>, on étudie son signe, puis on conclut sur <span class="arithmatex">\(f\)</span>.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Un nombre dérivé nul ne suffit pas toujours à conclure à un extremum.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q2 : racines <span class="arithmatex">\(1\)</span> et <span class="arithmatex">\(3\)</span> ; <span class="arithmatex">\(a&gt;0\)</span> : négatif entre les racines. Q4 : <span class="arithmatex">\(3\times4-(-2)\times(-6)\)</span>. Q6 : dénominateur commun <span class="arithmatex">\(12\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : tout <span class="arithmatex">\(x\)</span> de <span class="arithmatex">\(]0;1[\)</span> convient ; un seul exemple suffit.</div>
 
 ## Série B — Signe de <span class="arithmatex">\(f'\)</span> et variations
 
@@ -131,8 +130,8 @@ description: "24 questions d'automatismes de Première spécialité (variations 
 <li value="2"><span class="arithmatex">\(f'(x)=x-5\)</span>. Pour quelle valeur de <span class="arithmatex">\(x\)</span> a-t-on <span class="arithmatex">\(f'(x)=0\)</span> ?</li>
 <li value="3"><span class="arithmatex">\(f(x)=x^2+2x\)</span>. Pour quelle valeur de <span class="arithmatex">\(x\)</span> son minimum est-il atteint ?</li>
 <li value="4"><span class="arithmatex">\(f'(x)&lt;0\)</span> sur un intervalle <span class="arithmatex">\(I\)</span>. Donner le sens de variation de <span class="arithmatex">\(f\)</span> sur <span class="arithmatex">\(I\)</span>.</li>
-<li value="5">Donner le maximum de <span class="arithmatex">\(x\mapsto x^2\)</span> sur <span class="arithmatex">\([0;3]\)</span>.</li>
-<li value="6"><span class="arithmatex">\(f'(x)=3x^2\)</span> sur <span class="arithmatex">\(\mathbb R\)</span>. Donner le sens de variation de <span class="arithmatex">\(f\)</span>.</li>
+<li value="5"><span class="arithmatex">\(f(x)=2(x-3)^2+5\)</span>. Donner le minimum de <span class="arithmatex">\(f\)</span> sur <span class="arithmatex">\(\mathbb R\)</span> et la valeur de <span class="arithmatex">\(x\)</span> où il est atteint.</li>
+<li value="6"><span class="arithmatex">\(f(x)=x^2\)</span>. Donner le taux de variation de <span class="arithmatex">\(f\)</span> entre <span class="arithmatex">\(1\)</span> et <span class="arithmatex">\(4\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -147,8 +146,8 @@ description: "24 questions d'automatismes de Première spécialité (variations 
     <li value="2"><span class="arithmatex">\(\boxed{x=5}\)</span></li>
     <li value="3"><span class="arithmatex">\(\boxed{x=-1}\)</span></li>
     <li value="4">Strictement décroissante sur <span class="arithmatex">\(I\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(\boxed{9}\)</span></li>
-    <li value="6">Croissante sur <span class="arithmatex">\(\mathbb R\)</span> (et même strictement).</li>
+    <li value="5"><span class="arithmatex">\(\boxed{5}\)</span>, atteint en <span class="arithmatex">\(\boxed{x=3}\)</span> (retour N05 : forme canonique)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{\dfrac{16-1}{4-1}=5}\)</span> (retour N07)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

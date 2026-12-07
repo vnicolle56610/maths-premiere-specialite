@@ -20,9 +20,9 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "Réactiver les dérivées",
+   "theme": "Réactivation — notions des chapitres précédents",
    "duree": "6 min",
-   "consigne": "Calculer rapidement les dérivées et les valeurs demandées.",
+   "consigne": "Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.",
    "qcm": false,
    "figure": ""
   },
@@ -55,74 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N10-A1",
    "serie": "A",
-   "theme": "Réactiver les dérivées",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(f(x)=x^2-4x+1\\)<\/span>. Calculer <span class=\"arithmatex\">\\(f'(x)\\)<\/span>.",
+   "enonce": "Soit <span class=\"arithmatex\">\\(f(x)=x^3-6x^2+1\\)<\/span>. Donner <span class=\"arithmatex\">\\(f'(x)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{f'(x)=2x-4}\\)<\/span>.",
-   "methode": "Pour étudier les variations, on calcule <span class=\"arithmatex\">\\(f'\\)<\/span>, on étudie son signe, puis on conclut sur <span class=\"arithmatex\">\\(f\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{f'(x)=3x^2-12x}\\)<\/span> (N09 : dériver)",
+   "methode": "Q2 : racines <span class=\"arithmatex\">\\(1\\)<\/span> et <span class=\"arithmatex\">\\(3\\)<\/span> ; <span class=\"arithmatex\">\\(a&gt;0\\)<\/span> : négatif entre les racines. Q4 : <span class=\"arithmatex\">\\(3\\times4-(-2)\\times(-6)\\)<\/span>. Q6 : dénominateur commun <span class=\"arithmatex\">\\(12\\)<\/span>."
   },
   {
    "id": "N10-A2",
    "serie": "A",
-   "theme": "Réactiver les dérivées",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(g(x)=-x^2+6x+2\\)<\/span>. Calculer <span class=\"arithmatex\">\\(g'(x)\\)<\/span>.",
+   "enonce": "Sur quel intervalle <span class=\"arithmatex\">\\(x^2-4x+3\\)<\/span> est-il strictement négatif ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{g'(x)=-2x+6}\\)<\/span>.",
-   "methode": "Pour étudier les variations, on calcule <span class=\"arithmatex\">\\(f'\\)<\/span>, on étudie son signe, puis on conclut sur <span class=\"arithmatex\">\\(f\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{]1;3[}\\)<\/span> (N06 : signe d'un trinôme)",
+   "methode": "Q2 : racines <span class=\"arithmatex\">\\(1\\)<\/span> et <span class=\"arithmatex\">\\(3\\)<\/span> ; <span class=\"arithmatex\">\\(a&gt;0\\)<\/span> : négatif entre les racines. Q4 : <span class=\"arithmatex\">\\(3\\times4-(-2)\\times(-6)\\)<\/span>. Q6 : dénominateur commun <span class=\"arithmatex\">\\(12\\)<\/span>."
   },
   {
    "id": "N10-A3",
    "serie": "A",
-   "theme": "Réactiver les dérivées",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Résoudre <span class=\"arithmatex\">\\(2x-4=0\\)<\/span>.",
+   "enonce": "Donner un contre-exemple à : « pour tout réel <span class=\"arithmatex\">\\(x\\)<\/span>, <span class=\"arithmatex\">\\(x^2\\geq x\\)<\/span> ».",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(2x-4=0 \\iff\\)<\/span><wbr><span class=\"arithmatex\">\\( 2x=4 \\iff\\)<\/span><wbr><span class=\"arithmatex\">\\( \\boxed{x=2}\\)<\/span>.",
-   "methode": "Pour étudier les variations, on calcule <span class=\"arithmatex\">\\(f'\\)<\/span>, on étudie son signe, puis on conclut sur <span class=\"arithmatex\">\\(f\\)<\/span>."
+   "corrige": "par exemple <span class=\"arithmatex\">\\(\\boxed{x=\\tfrac12}\\)<\/span> : <span class=\"arithmatex\">\\(\\tfrac14&lt;\\tfrac12\\)<\/span> (N01 : contre-exemple)",
+   "methode": "Q2 : racines <span class=\"arithmatex\">\\(1\\)<\/span> et <span class=\"arithmatex\">\\(3\\)<\/span> ; <span class=\"arithmatex\">\\(a&gt;0\\)<\/span> : négatif entre les racines. Q4 : <span class=\"arithmatex\">\\(3\\times4-(-2)\\times(-6)\\)<\/span>. Q6 : dénominateur commun <span class=\"arithmatex\">\\(12\\)<\/span>."
   },
   {
    "id": "N10-A4",
    "serie": "A",
-   "theme": "Réactiver les dérivées",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Donner le signe de <span class=\"arithmatex\">\\(x-3\\)<\/span> sur <span class=\"arithmatex\">\\(\\left]-\\infty;3\\right[\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(\\vec u\\begin{pmatrix}3\\\\-2\\end{pmatrix}\\)<\/span> et <span class=\"arithmatex\">\\(\\vec v\\begin{pmatrix}-6\\\\4\\end{pmatrix}\\)<\/span>. Donner <span class=\"arithmatex\">\\(\\det(\\vec u,\\vec v)\\)<\/span>. Les vecteurs sont-ils colinéaires ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Si <span class=\"arithmatex\">\\(x&lt;3\\)<\/span>, alors <span class=\"arithmatex\">\\(x-3&lt;0\\)<\/span>. Signe : <span class=\"arithmatex\">\\(\\boxed{-}\\)<\/span>.",
-   "methode": "Pour étudier les variations, on calcule <span class=\"arithmatex\">\\(f'\\)<\/span>, on étudie son signe, puis on conclut sur <span class=\"arithmatex\">\\(f\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{0}\\)<\/span> : oui, colinéaires (N04 : colinéarité)",
+   "methode": "Q2 : racines <span class=\"arithmatex\">\\(1\\)<\/span> et <span class=\"arithmatex\">\\(3\\)<\/span> ; <span class=\"arithmatex\">\\(a&gt;0\\)<\/span> : négatif entre les racines. Q4 : <span class=\"arithmatex\">\\(3\\times4-(-2)\\times(-6)\\)<\/span>. Q6 : dénominateur commun <span class=\"arithmatex\">\\(12\\)<\/span>."
   },
   {
    "id": "N10-A5",
    "serie": "A",
-   "theme": "Réactiver les dérivées",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(h(x)=x^3-3x\\)<\/span>. Calculer <span class=\"arithmatex\">\\(h'(1)\\)<\/span>.",
+   "enonce": "Un prix passe de <span class=\"arithmatex\">\\(80\\)<\/span> € à <span class=\"arithmatex\">\\(92\\)<\/span> €. Donner le taux d'évolution en pourcentage.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(h'(x)=3x^2-3\\)<\/span>, donc <span class=\"arithmatex\">\\(h'(1)=\\boxed{0}\\)<\/span>.",
-   "methode": "Pour étudier les variations, on calcule <span class=\"arithmatex\">\\(f'\\)<\/span>, on étudie son signe, puis on conclut sur <span class=\"arithmatex\">\\(f\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{+15\\,\\%}\\)<\/span> (évolutions)",
+   "methode": "Q2 : racines <span class=\"arithmatex\">\\(1\\)<\/span> et <span class=\"arithmatex\">\\(3\\)<\/span> ; <span class=\"arithmatex\">\\(a&gt;0\\)<\/span> : négatif entre les racines. Q4 : <span class=\"arithmatex\">\\(3\\times4-(-2)\\times(-6)\\)<\/span>. Q6 : dénominateur commun <span class=\"arithmatex\">\\(12\\)<\/span>."
   },
   {
    "id": "N10-A6",
    "serie": "A",
-   "theme": "Réactiver les dérivées",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(p(x)=\\dfrac1x\\)<\/span>. Calculer <span class=\"arithmatex\">\\(p'(2)\\)<\/span>.",
+   "enonce": "Calculer <span class=\"arithmatex\">\\(\\dfrac23-\\dfrac56+\\dfrac14\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(p'(x)=-\\dfrac1{x^2}\\)<\/span>, donc <span class=\"arithmatex\">\\(p'(2)=\\boxed{-\\dfrac14}\\)<\/span>.",
-   "methode": "Pour étudier les variations, on calcule <span class=\"arithmatex\">\\(f'\\)<\/span>, on étudie son signe, puis on conclut sur <span class=\"arithmatex\">\\(f\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\dfrac1{12}}\\)<\/span> (calcul fractionnaire)",
+   "methode": "Q2 : racines <span class=\"arithmatex\">\\(1\\)<\/span> et <span class=\"arithmatex\">\\(3\\)<\/span> ; <span class=\"arithmatex\">\\(a&gt;0\\)<\/span> : négatif entre les racines. Q4 : <span class=\"arithmatex\">\\(3\\times4-(-2)\\times(-6)\\)<\/span>. Q6 : dénominateur commun <span class=\"arithmatex\">\\(12\\)<\/span>."
   },
   {
    "id": "N10-B1",
@@ -327,11 +327,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "Donner le maximum de <span class=\"arithmatex\">\\(x\\mapsto x^2\\)<\/span> sur <span class=\"arithmatex\">\\([0;3]\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(f(x)=2(x-3)^2+5\\)<\/span>. Donner le minimum de <span class=\"arithmatex\">\\(f\\)<\/span> sur <span class=\"arithmatex\">\\(\\mathbb R\\)<\/span> et la valeur de <span class=\"arithmatex\">\\(x\\)<\/span> où il est atteint.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{9}\\)<\/span>",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{5}\\)<\/span>, atteint en <span class=\"arithmatex\">\\(\\boxed{x=3}\\)<\/span> (retour N05 : forme canonique)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
@@ -339,11 +339,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(f'(x)=3x^2\\)<\/span> sur <span class=\"arithmatex\">\\(\\mathbb R\\)<\/span>. Donner le sens de variation de <span class=\"arithmatex\">\\(f\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(f(x)=x^2\\)<\/span>. Donner le taux de variation de <span class=\"arithmatex\">\\(f\\)<\/span> entre <span class=\"arithmatex\">\\(1\\)<\/span> et <span class=\"arithmatex\">\\(4\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Croissante sur <span class=\"arithmatex\">\\(\\mathbb R\\)<\/span> (et même strictement).",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\dfrac{16-1}{4-1}=5}\\)<\/span> (retour N07)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]

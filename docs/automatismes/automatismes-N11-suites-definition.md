@@ -13,40 +13,39 @@ description: "24 questions d'automatismes de Première spécialité (suites : d�
 [📖 Revoir la notion](../notions/N11-suites-definition.md){ .md-button }
 </div>
 
-## Série A — Réactivation : expressions et rangs
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Calculer les premiers termes et identifier le rang demandé.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
+<div class="auto-figure"><img src="../figures/N11-suites-definition-12c4ed31e4.svg" alt="Figure de la série A" width="373"></div>
+
+<div class="auto-figure"><img src="../figures/N11-suites-definition-dbc20ff6ec.svg" alt="Figure de la série A" width="378"></div>
+
 <ol class="auto-questions">
-<li value="1"><span class="arithmatex">\(u_n=2n+3\)</span>. Calculer <span class="arithmatex">\(u_0\)</span>.</li>
-<li value="2">Pour la même suite, calculer <span class="arithmatex">\(u_5\)</span>.</li>
-<li value="3"><span class="arithmatex">\(v_n=n^2-1\)</span>. Calculer <span class="arithmatex">\(v_3\)</span>.</li>
-<li value="4"><span class="arithmatex">\(w_0=4\)</span> et <span class="arithmatex">\(w_{n+1}=w_n+5\)</span>. Calculer <span class="arithmatex">\(w_1\)</span>.</li>
-<li value="5">Pour la même suite, calculer <span class="arithmatex">\(w_2\)</span>.</li>
-<li value="6">Dans <span class="arithmatex">\(a_n=7-2n\)</span>, quel est le rang de <span class="arithmatex">\(a_4\)</span> ?</li>
+<li value="1">Soit <span class="arithmatex">\(f(x)=2x^2-3x\)</span>. Calculer <span class="arithmatex">\(f(-2)\)</span>.</li>
+<li value="2">Calculer <span class="arithmatex">\(3\times2^4-5\)</span>.</li>
+<li value="3">Donner les racines de <span class="arithmatex">\(x^2+x-6\)</span>.</li>
+<li value="4">Figure 1 : la droite rouge est la tangente à <span class="arithmatex">\(\mathscr{C}_f\)</span> en <span class="arithmatex">\(x=1\)</span>. Lire <span class="arithmatex">\(f'(1)\)</span>.</li>
+<li value="5">Figure 2 : donner l'équation réduite de la droite <span class="arithmatex">\(\mathscr{D}\)</span>.</li>
+<li value="6">Dans une classe de <span class="arithmatex">\(32\)</span> élèves, <span class="arithmatex">\(12\)</span> sont demi-pensionnaires. Donner leur fréquence en pourcentage.</li>
 </ol>
-
-??? tip "Coup de pouce"
-
-    <p><strong>Conseils</strong></p><ul><li>Le rang est l'indice.</li><li>Remplacer <span class="arithmatex">\(n\)</span> par la valeur demandée.</li><li>Avec une récurrence, avancer terme après terme.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Ne pas confondre <span class="arithmatex">\(u_5\)</span> et le 5e terme si la suite commence à <span class="arithmatex">\(0\)</span>.</li><li>Une formule avec <span class="arithmatex">\(u_{n+1}\)</span> donne le terme suivant.</li></ul>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(u_0=2\times0+3=\boxed{3}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(u_5=\)</span><wbr><span class="arithmatex">\(2\times5+3=\)</span><wbr><span class="arithmatex">\(\boxed{13}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(v_3=3^2-1=9-1=\boxed{8}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(w_1=w_0+5=4+5=\boxed{9}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(w_2=w_1+5=9+5=\boxed{14}\)</span>.</li>
-    <li value="6">Dans <span class="arithmatex">\(a_4\)</span>, le rang est <span class="arithmatex">\(\boxed{4}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{f(-2)=14}\)</span> (N03 : image)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{43}\)</span> (N02 : calcul numérique)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{-3}\)</span> et <span class="arithmatex">\(\boxed{2}\)</span> (N06 : racines d'un trinôme)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{f'(1)=2}\)</span> (N08 : nombre dérivé)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{y=-\tfrac12x+3}\)</span> (droites)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{37{,}5\,\%}\)</span> (statistiques)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Une suite est une liste indexée. Une formule explicite calcule directement ; une récurrence avance pas à pas.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Toujours vérifier le premier rang : <span class="arithmatex">\(0\)</span> ou <span class="arithmatex">\(1\)</span>.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(2\times(-2)^2=8\)</span>, puis <span class="arithmatex">\(-3\times(-2)=6\)</span>. Q3 : produit <span class="arithmatex">\(-6\)</span>, somme <span class="arithmatex">\(-1\)</span>. Q4 : la tangente passe par <span class="arithmatex">\((0;0)\)</span> et <span class="arithmatex">\((2;4)\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q5 : ordonnée à l'origine <span class="arithmatex">\(3\)</span> ; on descend de <span class="arithmatex">\(1\)</span> quand <span class="arithmatex">\(x\)</span> augmente de <span class="arithmatex">\(2\)</span>.</div>
 
 ## Série B — Formule explicite ou récurrence
 
@@ -131,8 +130,8 @@ description: "24 questions d'automatismes de Première spécialité (suites : d�
 <li value="2"><span class="arithmatex">\(u_0=2\)</span> et <span class="arithmatex">\(u_{n+1}=u_n+3\)</span>. Calculer <span class="arithmatex">\(u_2\)</span>.</li>
 <li value="3"><span class="arithmatex">\(v_n=2^n\)</span>. Calculer <span class="arithmatex">\(v_0\)</span>.</li>
 <li value="4"><span class="arithmatex">\(w_0\)</span> est donné et <span class="arithmatex">\(w_{n+1}=4w_n-1\)</span>. Nommer ce type de définition.</li>
-<li value="5">Quel est le rang du terme <span class="arithmatex">\(a_7\)</span> ?</li>
-<li value="6"><span class="arithmatex">\(b_1=5\)</span> et <span class="arithmatex">\(b_{n+1}=b_n-2\)</span>. Calculer <span class="arithmatex">\(b_3\)</span>.</li>
+<li value="5">Soit <span class="arithmatex">\(f(x)=3\sqrt x\)</span>, <span class="arithmatex">\(x&gt;0\)</span>. Donner <span class="arithmatex">\(f'(x)\)</span>.</li>
+<li value="6"><span class="arithmatex">\(g(x)=x^2-x\)</span>. Donner le taux de variation de <span class="arithmatex">\(g\)</span> entre <span class="arithmatex">\(2\)</span> et <span class="arithmatex">\(5\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -147,8 +146,8 @@ description: "24 questions d'automatismes de Première spécialité (suites : d�
     <li value="2"><span class="arithmatex">\(\boxed{u_2=8}\)</span></li>
     <li value="3"><span class="arithmatex">\(\boxed{v_0=1}\)</span></li>
     <li value="4">Une définition par récurrence.</li>
-    <li value="5"><span class="arithmatex">\(\boxed{7}\)</span></li>
-    <li value="6"><span class="arithmatex">\(\boxed{b_3=1}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{f'(x)=\dfrac{3}{2\sqrt x}}\)</span> (retour N09)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{\dfrac{20-2}{5-2}=6}\)</span> (retour N07)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
