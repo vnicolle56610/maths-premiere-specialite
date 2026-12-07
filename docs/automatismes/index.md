@@ -85,6 +85,10 @@ Exercices d'automatismes et mini-tests, classés par notion.
 
 - [Automatismes N10](AUTOMATISMES_N10_VARIATIONS_EXTREMUMS.pdf)
 
+## N11 — Suites : définition et premiers raisonnements
+
+- [Automatismes N11](AUTOMATISMES_N11_SUITES_DEFINITION.pdf)
+
 ## N12 — Suites arithmétiques et géométriques
 
 - [Automatismes N12](AUTOMATISMES_N12_SUITES_ARITHMETIQUES_GEOMETRIQUES.pdf)
