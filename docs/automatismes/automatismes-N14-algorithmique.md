@@ -118,40 +118,40 @@ description: "24 questions d'automatismes de Première spécialité (algorithmiq
     <div class="auto-methode"><strong>Méthode.</strong> Un algorithme est une traduction opérationnelle : initialiser, répéter, mettre à jour, renvoyer.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Un accumulateur non initialisé rend le calcul impossible à contrôler.</div>
 
-## Série D — QCM : sortie d'algorithme
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir la seule réponse correcte.
+**Consigne.** Écrire seulement le résultat demandé. Aucune justification attendue. Calculatrice interdite.
 </div>
 
 <ol class="auto-questions">
-<li value="1"><span class="arithmatex">\(x=10\)</span>, puis <span class="arithmatex">\(x=x-4\)</span>.<ol class="auto-choix" type="A"><li><span class="arithmatex">\(4\)</span></li><li><span class="arithmatex">\(6\)</span></li><li><span class="arithmatex">\(14\)</span></li></ol></li>
-<li value="2"><span class="arithmatex">\(\texttt{range(3)}\)</span>.<ol class="auto-choix" type="A"><li><span class="arithmatex">\(1;2;3\)</span></li><li><span class="arithmatex">\(0;1;2\)</span></li><li><span class="arithmatex">\(0;1;2;3\)</span></li></ol></li>
-<li value="3"><span class="arithmatex">\(u=2\)</span>, puis trois fois <span class="arithmatex">\(u\leftarrow 3u\)</span>.<ol class="auto-choix" type="A"><li><span class="arithmatex">\(18\)</span></li><li><span class="arithmatex">\(54\)</span></li><li><span class="arithmatex">\(6\)</span></li></ol></li>
-<li value="4">Un seuil <span class="arithmatex">\(u\geq 50\)</span> est atteint à <span class="arithmatex">\(n=4\)</span>. On renvoie<ol class="auto-choix" type="A"><li><span class="arithmatex">\(4\)</span></li><li><span class="arithmatex">\(50\)</span></li><li><span class="arithmatex">\(u_4-50\)</span></li></ol></li>
-<li value="5">Dans <span class="arithmatex">\(\texttt{L=[8,9,10]}\)</span>, <span class="arithmatex">\(\texttt{L[2]}\)</span> vaut<ol class="auto-choix" type="A"><li><span class="arithmatex">\(9\)</span></li><li><span class="arithmatex">\(10\)</span></li><li><span class="arithmatex">\(2\)</span></li></ol></li>
-<li value="6">Pour calculer une somme, on utilise surtout<ol class="auto-choix" type="A"><li>un accumulateur</li><li>une racine</li><li>une tangente</li></ol></li>
+<li value="1">Après <code>x = 10</code> puis <code>x = x - 4</code>, donner la valeur de <code>x</code>.</li>
+<li value="2">Donner les entiers parcourus par <code>range(3)</code>.</li>
+<li value="3">Partant de <span class="arithmatex">\(u=2\)</span>, on effectue trois fois <span class="arithmatex">\(u\leftarrow3u\)</span>. Donner la valeur finale.</li>
+<li value="4"><span class="arithmatex">\(u_0=10\)</span> et <span class="arithmatex">\(u_{n+1}=2u_n\)</span>. Donner le premier rang <span class="arithmatex">\(n\)</span> tel que <span class="arithmatex">\(u_n\geq50\)</span>.</li>
+<li value="5">Dans <code>L = [8, 9, 10]</code>, donner <code>L[2]</code>.</li>
+<li value="6">Comment nomme-t-on une variable qui mémorise une somme au fil d'une boucle ?</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Traiter chaque proposition par élimination.</li><li>Les indices Python commencent à <span class="arithmatex">\(0\)</span>.</li><li>Une sortie d'algorithme doit être interprétée.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Ne pas lire <span class="arithmatex">\(\texttt{x=x-4}\)</span> comme une égalité impossible.</li><li>Une variable peut changer plusieurs fois.</li></ul>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(10-4=6\)</span>.</li>
-    <li value="2"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(\texttt{range(3)}\)</span> donne <span class="arithmatex">\(0;1;2\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(2\rightarrow6\rightarrow18\rightarrow54\)</span>.</li>
-    <li value="4"><strong class="auto-resultat">Réponse A</strong> : Le compteur renvoie le premier rang trouvé.</li>
-    <li value="5"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(\texttt{L[2]}\)</span> est le troisième élément.</li>
-    <li value="6"><strong class="auto-resultat">Réponse A</strong> : Une somme se construit avec un accumulateur.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{6}\)</span></li>
+    <li value="2"><span class="arithmatex">\(\boxed{0;1;2}\)</span></li>
+    <li value="3"><span class="arithmatex">\(\boxed{54}\)</span></li>
+    <li value="4"><span class="arithmatex">\(\boxed{n=3}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{10}\)</span></li>
+    <li value="6">Un accumulateur.</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Pour un QCM algorithmique, refaire une trace très courte suffit souvent.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Une réponse numérique doit être reliée à la variable affichée ou renvoyée.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

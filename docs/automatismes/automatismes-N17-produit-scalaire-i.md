@@ -118,38 +118,38 @@ description: "23 questions d'automatismes de Première spécialité (produit sca
     <div class="auto-methode"><strong>Méthode.</strong> En repère, une preuve géométrique peut devenir un calcul de coordonnées puis de produit scalaire.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Ne pas conclure à une perpendicularité avec deux vecteurs seulement proportionnels.</div>
 
-## Série D — QCM : Produit scalaire I
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir la bonne réponse. Une seule réponse est correcte.
+**Consigne.** Écrire seulement le résultat demandé. Aucune justification attendue. Calculatrice interdite.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Si <span class="arithmatex">\(\vec u\left(\begin{smallmatrix}1\\-2\end{smallmatrix}\right)\)</span> et <span class="arithmatex">\(\vec v\left(\begin{smallmatrix}4\\2\end{smallmatrix}\right)\)</span>, alors <span class="arithmatex">\(\vec u\cdot\vec v=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(8\)</span></li><li><span class="arithmatex">\(0\)</span></li><li><span class="arithmatex">\(-8\)</span></li></ol></li>
-<li value="2">Si <span class="arithmatex">\(\vec u\cdot\vec v=0\)</span>, alors les vecteurs sont<ol class="auto-choix" type="A"><li>égaux</li><li>orthogonaux</li><li>colinéaires</li></ol></li>
-<li value="3"><span class="arithmatex">\(\vec u\cdot\vec u\)</span> est égal à<ol class="auto-choix" type="A"><li><span class="arithmatex">\(\|\vec u\|\)</span></li><li><span class="arithmatex">\(2\|\vec u\|\)</span></li><li><span class="arithmatex">\(\|\vec u\|^2\)</span></li></ol></li>
-<li value="4">Un produit scalaire négatif correspond à un angle<ol class="auto-choix" type="A"><li>aigu</li><li>droit</li><li>obtus</li></ol></li>
-<li value="5">Si <span class="arithmatex">\(\|\vec u\|=6\)</span>, <span class="arithmatex">\(\|\vec v\|=2\)</span>, <span class="arithmatex">\(\theta=60^\circ\)</span>, alors <span class="arithmatex">\(\vec u\cdot\vec v=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(6\)</span></li><li><span class="arithmatex">\(12\)</span></li><li><span class="arithmatex">\(3\)</span></li></ol></li>
+<li value="1"><span class="arithmatex">\(\vec u\left(\begin{smallmatrix}1\\-2\end{smallmatrix}\right)\)</span>, <span class="arithmatex">\(\vec v\left(\begin{smallmatrix}4\\2\end{smallmatrix}\right)\)</span>. Calculer <span class="arithmatex">\(\vec u\cdot\vec v\)</span>.</li>
+<li value="2"><span class="arithmatex">\(\vec u\cdot\vec v=0\)</span>. Quelle relation lie ces deux vecteurs ?</li>
+<li value="3">Exprimer <span class="arithmatex">\(\vec u\cdot\vec u\)</span> à l'aide de <span class="arithmatex">\(\|\vec u\|\)</span>.</li>
+<li value="4">Deux vecteurs forment un angle <span class="arithmatex">\(\theta\in]0;\pi[\)</span> et leur produit scalaire est négatif. Qualifier cet angle.</li>
+<li value="5"><span class="arithmatex">\(\|\vec u\|=6\)</span>, <span class="arithmatex">\(\|\vec v\|=2\)</span>, <span class="arithmatex">\(\theta=60^\circ\)</span>. Calculer <span class="arithmatex">\(\vec u\cdot\vec v\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Calculer avant de choisir.</li><li>Repérer les mots-clés : nul, négatif, carré de la norme.</li><li>Vérifier les signes.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Orthogonal et colinéaire sont deux idées différentes.</li><li><span class="arithmatex">\(\vec u\cdot\vec u\)</span> n'est pas un produit de coordonnées quelconque.</li></ul>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(1\times4+(-2)\times2=0\)</span>.</li>
-    <li value="2"><strong class="auto-resultat">Réponse B</strong> : Un produit scalaire nul caractérise l'orthogonalité.</li>
-    <li value="3"><strong class="auto-resultat">Réponse C</strong> : <span class="arithmatex">\(\vec u\cdot\vec u=\)</span><wbr><span class="arithmatex">\(\|\vec u\|^2\)</span>.</li>
-    <li value="4"><strong class="auto-resultat">Réponse C</strong> : Un produit scalaire négatif donne un cosinus négatif.</li>
-    <li value="5"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\(6\times2\times\dfrac12=6\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{0}\)</span></li>
+    <li value="2">Ils sont orthogonaux.</li>
+    <li value="3"><span class="arithmatex">\(\boxed{\|\vec u\|^2}\)</span></li>
+    <li value="4">Obtus.</li>
+    <li value="5"><span class="arithmatex">\(\boxed{6}\)</span></li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Dans un QCM, une formule simple suffit souvent à éliminer deux réponses.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Ne pas répondre au seul souvenir : faire le calcul éclair.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

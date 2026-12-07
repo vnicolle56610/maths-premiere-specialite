@@ -44,10 +44,10 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   },
   {
    "lettre": "D",
-   "theme": "",
-   "duree": "",
-   "consigne": "Choisir la seule réponse correcte. Calculatrice interdite.",
-   "qcm": true,
+   "theme": "Réponses courtes — type épreuve",
+   "duree": "6 min",
+   "consigne": "Écrire seulement le résultat demandé. Aucune justification attendue. Calculatrice interdite.",
+   "qcm": false,
    "figure": ""
   }
  ],
@@ -271,104 +271,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N21-D1",
    "serie": "D",
-   "theme": "",
-   "type": "qcm",
-   "enonce": "Une baisse de <span class=\"arithmatex\">\\(20\\%\\)<\/span> :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Donner le coefficient multiplicateur d'une baisse de <span class=\"arithmatex\">\\(20\\,\\%\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(1{,}2\\)<\/span>",
-    "<span class=\"arithmatex\">\\(0{,}8\\)<\/span>",
-    "<span class=\"arithmatex\">\\(-0{,}2\\)<\/span>",
-    "<span class=\"arithmatex\">\\(20\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "coefficient <span class=\"arithmatex\">\\(0{,}8\\)<\/span>.",
-   "methode": "Identifier discret/continu avant de calculer. Le coefficient multiplicateur est toujours positif."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{0{,}8}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N21-D2",
    "serie": "D",
-   "theme": "",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(f(t)=7e^{-0{,}3t}\\)<\/span> est",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(f(t)=7e^{-0{,}3t}\\)<\/span>. Donner le sens de variation de <span class=\"arithmatex\">\\(f\\)<\/span> sur <span class=\"arithmatex\">\\(\\mathbb R\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "croissante",
-    "décroissante",
-    "constante",
-    "négative"
-   ],
-   "bonne": 1,
-   "corrige": "car <span class=\"arithmatex\">\\(-0{,}3&lt;0\\)<\/span>.",
-   "methode": "Identifier discret/continu avant de calculer. Le coefficient multiplicateur est toujours positif."
+   "choix": [],
+   "bonne": null,
+   "corrige": "Strictement décroissante.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N21-D3",
    "serie": "D",
-   "theme": "",
-   "type": "qcm",
-   "enonce": "Valeur initiale de <span class=\"arithmatex\">\\(N(t)=25e^{0{,}4t}\\)<\/span> :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(N(t)=25e^{0{,}4t}\\)<\/span>. Donner <span class=\"arithmatex\">\\(N(0)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(0{,}4\\)<\/span>",
-    "<span class=\"arithmatex\">\\(e\\)<\/span>",
-    "<span class=\"arithmatex\">\\(25\\)<\/span>",
-    "<span class=\"arithmatex\">\\(25e\\)<\/span>"
-   ],
-   "bonne": 2,
-   "corrige": "car <span class=\"arithmatex\">\\(N(0)=25\\)<\/span>.",
-   "methode": "Identifier discret/continu avant de calculer. Le coefficient multiplicateur est toujours positif."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{25}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N21-D4",
    "serie": "D",
-   "theme": "",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(u_n=6\\times1{,}1^n\\)<\/span> :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(u_n=6\\times1{,}1^n\\)<\/span>, <span class=\"arithmatex\">\\(n\\in\\mathbb N\\)<\/span>. Le temps est-il discret ou continu dans ce modèle ?",
    "contexte": [],
-   "choix": [
-    "discret",
-    "continu",
-    "affine",
-    "constant"
-   ],
-   "bonne": 0,
-   "corrige": "rang entier <span class=\"arithmatex\">\\(n\\)<\/span>.",
-   "methode": "Identifier discret/continu avant de calculer. Le coefficient multiplicateur est toujours positif."
+   "choix": [],
+   "bonne": null,
+   "corrige": "Discret.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N21-D5",
    "serie": "D",
-   "theme": "",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\((e^{2t})'=\\)<\/span>",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(g(t)=e^{2t}\\)<\/span>. Donner <span class=\"arithmatex\">\\(g'(t)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(e^{2t}\\)<\/span>",
-    "<span class=\"arithmatex\">\\(2e^{2t}\\)<\/span>",
-    "<span class=\"arithmatex\">\\(te^{2t}\\)<\/span>",
-    "<span class=\"arithmatex\">\\(2t\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "dérivée de <span class=\"arithmatex\">\\(e^{2t}\\)<\/span>.",
-   "methode": "Identifier discret/continu avant de calculer. Le coefficient multiplicateur est toujours positif."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{g'(t)=2e^{2t}}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N21-D6",
    "serie": "D",
-   "theme": "",
-   "type": "qcm",
-   "enonce": "Croissance continue :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Écrire un modèle exponentiel continu de croissance, de valeur initiale <span class=\"arithmatex\">\\(C&gt;0\\)<\/span> et de paramètre <span class=\"arithmatex\">\\(k&gt;0\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(u_n=u_0q^n\\)<\/span>",
-    "<span class=\"arithmatex\">\\(f(t)=Ce^{kt}\\)<\/span>",
-    "<span class=\"arithmatex\">\\(f(x)=ax+b\\)<\/span>",
-    "<span class=\"arithmatex\">\\(u_{n+1}=u_n+r\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "modèle exponentiel continu.",
-   "methode": "Identifier discret/continu avant de calculer. Le coefficient multiplicateur est toujours positif."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{f(t)=Ce^{kt}}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]
 }

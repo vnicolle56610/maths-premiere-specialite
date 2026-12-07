@@ -44,10 +44,10 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   },
   {
    "lettre": "D",
-   "theme": "",
-   "duree": "",
-   "consigne": "Choisir la seule réponse correcte. Aucune justification demandée.",
-   "qcm": true,
+   "theme": "Réponses courtes — type épreuve",
+   "duree": "6 min",
+   "consigne": "Écrire seulement le résultat demandé. Aucune justification attendue. Calculatrice interdite.",
+   "qcm": false,
    "figure": ""
   }
  ],
@@ -271,104 +271,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N20-D1",
    "serie": "D",
-   "theme": "",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(e^2e^{-5}=\\)<\/span>",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Simplifier <span class=\"arithmatex\">\\(e^2e^{-5}\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(e^{-10}\\)<\/span>",
-    "<span class=\"arithmatex\">\\(e^{-3}\\)<\/span>",
-    "<span class=\"arithmatex\">\\(e^7\\)<\/span>",
-    "<span class=\"arithmatex\">\\(-e^3\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "car <span class=\"arithmatex\">\\(e^2e^{-5}=e^{-3}\\)<\/span>.",
-   "methode": "Réponses rapides : propriété puis décision. Pour une dérivée factorisée par <span class=\"arithmatex\">\\(e^x\\)<\/span>, regarder l'autre facteur."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{e^{-3}}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N20-D2",
    "serie": "D",
-   "theme": "",
-   "type": "qcm",
-   "enonce": "La dérivée de <span class=\"arithmatex\">\\(4e^x-x\\)<\/span> est",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Soit <span class=\"arithmatex\">\\(f(x)=4e^x-x\\)<\/span>. Donner <span class=\"arithmatex\">\\(f'(x)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(4e^x\\)<\/span>",
-    "<span class=\"arithmatex\">\\(4e^x-1\\)<\/span>",
-    "<span class=\"arithmatex\">\\(e^x-1\\)<\/span>",
-    "<span class=\"arithmatex\">\\(4e^{x-1}\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "car <span class=\"arithmatex\">\\((4e^x-x)'=4e^x-1\\)<\/span>.",
-   "methode": "Réponses rapides : propriété puis décision. Pour une dérivée factorisée par <span class=\"arithmatex\">\\(e^x\\)<\/span>, regarder l'autre facteur."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{f'(x)=4e^x-1}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N20-D3",
    "serie": "D",
-   "theme": "",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(e^x&gt;0\\)<\/span> sur <span class=\"arithmatex\">\\(\\mathbb R\\)<\/span> :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Donner le signe de <span class=\"arithmatex\">\\(e^x\\)<\/span> pour tout réel <span class=\"arithmatex\">\\(x\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "vrai",
-    "faux",
-    "seulement si <span class=\"arithmatex\">\\(x&gt;0\\)<\/span>",
-    "seulement si <span class=\"arithmatex\">\\(x\\geqslant0\\)<\/span>"
-   ],
-   "bonne": 0,
-   "corrige": "car <span class=\"arithmatex\">\\(e^x&gt;0\\)<\/span> pour tout réel <span class=\"arithmatex\">\\(x\\)<\/span>.",
-   "methode": "Réponses rapides : propriété puis décision. Pour une dérivée factorisée par <span class=\"arithmatex\">\\(e^x\\)<\/span>, regarder l'autre facteur."
+   "choix": [],
+   "bonne": null,
+   "corrige": "Strictement positif.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N20-D4",
    "serie": "D",
-   "theme": "",
-   "type": "qcm",
-   "enonce": "Si <span class=\"arithmatex\">\\(f'(x)=(x-2)e^x\\)<\/span>, <span class=\"arithmatex\">\\(f\\)<\/span> décroît sur",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(f'(x)=(x-2)e^x\\)<\/span> sur <span class=\"arithmatex\">\\(\\mathbb R\\)<\/span>. Donner l'intervalle maximal où <span class=\"arithmatex\">\\(f\\)<\/span> est décroissante.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(]-\\infty;2]\\)<\/span>",
-    "<span class=\"arithmatex\">\\([2;+\\infty[\\)<\/span>",
-    "<span class=\"arithmatex\">\\(\\mathbb R\\)<\/span>",
-    "<span class=\"arithmatex\">\\(\\varnothing\\)<\/span>"
-   ],
-   "bonne": 0,
-   "corrige": "car le signe est celui de <span class=\"arithmatex\">\\(x-2\\)<\/span>.",
-   "methode": "Réponses rapides : propriété puis décision. Pour une dérivée factorisée par <span class=\"arithmatex\">\\(e^x\\)<\/span>, regarder l'autre facteur."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{]-\\infty;2]}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N20-D5",
    "serie": "D",
-   "theme": "",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(\\dfrac{e^6}{e^8}=\\)<\/span>",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Simplifier <span class=\"arithmatex\">\\(\\dfrac{e^6}{e^8}\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(e^2\\)<\/span>",
-    "<span class=\"arithmatex\">\\(e^{-2}\\)<\/span>",
-    "<span class=\"arithmatex\">\\(e^{48}\\)<\/span>",
-    "<span class=\"arithmatex\">\\(\\dfrac{6}{8}\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "car <span class=\"arithmatex\">\\(\\dfrac{e^6}{e^8}=e^{-2}\\)<\/span>.",
-   "methode": "Réponses rapides : propriété puis décision. Pour une dérivée factorisée par <span class=\"arithmatex\">\\(e^x\\)<\/span>, regarder l'autre facteur."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{e^{-2}}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N20-D6",
    "serie": "D",
-   "theme": "",
-   "type": "qcm",
-   "enonce": "L'équation <span class=\"arithmatex\">\\(e^x=e^4\\)<\/span> a pour solution",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Résoudre <span class=\"arithmatex\">\\(e^x=e^4\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(0\\)<\/span>",
-    "<span class=\"arithmatex\">\\(1\\)<\/span>",
-    "<span class=\"arithmatex\">\\(4\\)<\/span>",
-    "<span class=\"arithmatex\">\\(e^4\\)<\/span>"
-   ],
-   "bonne": 2,
-   "corrige": "car <span class=\"arithmatex\">\\(e^x=e^4\\Longleftrightarrow\\)<\/span><wbr><span class=\"arithmatex\">\\( x=4\\)<\/span>.",
-   "methode": "Réponses rapides : propriété puis décision. Pour une dérivée factorisée par <span class=\"arithmatex\">\\(e^x\\)<\/span>, regarder l'autre facteur."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\mathscr S=\\{4\\}}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]
 }

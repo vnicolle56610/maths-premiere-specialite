@@ -44,10 +44,10 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   },
   {
    "lettre": "D",
-   "theme": "QCM cumulatif N01, N02, N05 et N06",
+   "theme": "Réponses courtes — type épreuve",
    "duree": "7 min",
-   "consigne": "Choisir une seule réponse. Aucune justification n'est demandée.",
-   "qcm": true,
+   "consigne": "Donner le résultat, sans justification.",
+   "qcm": false,
    "figure": ""
   }
  ],
@@ -271,98 +271,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N06-1-D1",
    "serie": "D",
-   "theme": "QCM cumulatif N01, N02, N05 et N06",
-   "type": "qcm",
-   "enonce": "Racines de <span class=\"arithmatex\">\\((x+2)(x-5)\\)<\/span> :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Donner les racines de <span class=\"arithmatex\">\\((x+2)(x-5)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(-2;5\\)<\/span>",
-    "<span class=\"arithmatex\">\\(2;-5\\)<\/span>",
-    "<span class=\"arithmatex\">\\(2;5\\)<\/span>"
-   ],
-   "bonne": 0,
-   "corrige": "Racines <span class=\"arithmatex\">\\(-2\\)<\/span> et <span class=\"arithmatex\">\\(5\\)<\/span>.",
-   "methode": "Lire la structure avant de calculer. Contrôler la cohérence graphique du nombre de racines et du signe."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{-2\\text{ et }5}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N06-1-D2",
    "serie": "D",
-   "theme": "QCM cumulatif N01, N02, N05 et N06",
-   "type": "qcm",
-   "enonce": "Pour <span class=\"arithmatex\">\\(x^2-9x+20\\)<\/span>, somme et produit :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Donner la somme et le produit des racines de <span class=\"arithmatex\">\\(x^2-9x+20\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(9;20\\)<\/span>",
-    "<span class=\"arithmatex\">\\(-9;20\\)<\/span>",
-    "<span class=\"arithmatex\">\\(9;-20\\)<\/span>"
-   ],
-   "bonne": 0,
-   "corrige": "<span class=\"arithmatex\">\\(s=9\\)<\/span>, <span class=\"arithmatex\">\\(p=20\\)<\/span>.",
-   "methode": "Lire la structure avant de calculer. Contrôler la cohérence graphique du nombre de racines et du signe."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{s=9}\\)<\/span> et <span class=\"arithmatex\">\\(\\boxed{p=20}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N06-1-D3",
    "serie": "D",
-   "theme": "QCM cumulatif N01, N02, N05 et N06",
-   "type": "qcm",
-   "enonce": "Si <span class=\"arithmatex\">\\(\\Delta&lt;0\\)<\/span> et <span class=\"arithmatex\">\\(a&gt;0\\)<\/span>, le trinôme est :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Un trinôme vérifie <span class=\"arithmatex\">\\(\\Delta&lt;0\\)<\/span> et <span class=\"arithmatex\">\\(a&gt;0\\)<\/span>. Donner son signe sur <span class=\"arithmatex\">\\(\\mathbb R\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(&gt;0\\)<\/span>",
-    "<span class=\"arithmatex\">\\(&lt;0\\)<\/span>",
-    "de signe variable"
-   ],
-   "bonne": 0,
-   "corrige": "Sans racine et <span class=\"arithmatex\">\\(a&gt;0\\)<\/span>, le trinôme est strictement positif.",
-   "methode": "Lire la structure avant de calculer. Contrôler la cohérence graphique du nombre de racines et du signe."
+   "choix": [],
+   "bonne": null,
+   "corrige": "Strictement positif.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N06-1-D4",
    "serie": "D",
-   "theme": "QCM cumulatif N01, N02, N05 et N06",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(\\Delta\\)<\/span> de <span class=\"arithmatex\">\\(2x^2+x-3\\)<\/span> :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Calculer le discriminant de <span class=\"arithmatex\">\\(2x^2+x-3\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(25\\)<\/span>",
-    "<span class=\"arithmatex\">\\(-23\\)<\/span>",
-    "<span class=\"arithmatex\">\\(7\\)<\/span>"
-   ],
-   "bonne": 0,
-   "corrige": "<span class=\"arithmatex\">\\(\\Delta=\\)<\/span><wbr><span class=\"arithmatex\">\\(1^2-4\\times2\\times(-3)=\\)<\/span><wbr><span class=\"arithmatex\">\\(25\\)<\/span>.",
-   "methode": "Lire la structure avant de calculer. Contrôler la cohérence graphique du nombre de racines et du signe."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\Delta=25}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N06-1-D5",
    "serie": "D",
-   "theme": "QCM cumulatif N01, N02, N05 et N06",
-   "type": "qcm",
-   "enonce": "Sommet de <span class=\"arithmatex\">\\(x\\mapsto-3(x-2)^2+4\\)<\/span> :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Donner le sommet de la parabole <span class=\"arithmatex\">\\(y=-3(x-2)^2+4\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\((2;4)\\)<\/span>",
-    "<span class=\"arithmatex\">\\((-2;4)\\)<\/span>",
-    "<span class=\"arithmatex\">\\((2;-4)\\)<\/span>"
-   ],
-   "bonne": 0,
-   "corrige": "<span class=\"arithmatex\">\\(S(2;4)\\)<\/span>.",
-   "methode": "Lire la structure avant de calculer. Contrôler la cohérence graphique du nombre de racines et du signe."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{S(2;4)}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N06-1-D6",
    "serie": "D",
-   "theme": "QCM cumulatif N01, N02, N05 et N06",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(x^2=4\\Rightarrow x=2\\)<\/span> :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "L'implication <span class=\"arithmatex\">\\(x^2=4\\Rightarrow x=2\\)<\/span> est-elle vraie ou fausse ?",
    "contexte": [],
-   "choix": [
-    "vraie",
-    "fausse",
-    "équivalence"
-   ],
-   "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(x=-2\\)<\/span> est un contre-exemple.",
-   "methode": "Lire la structure avant de calculer. Contrôler la cohérence graphique du nombre de racines et du signe."
+   "choix": [],
+   "bonne": null,
+   "corrige": "Fausse : <span class=\"arithmatex\">\\(x=-2\\)<\/span> est un contre-exemple.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]
 }

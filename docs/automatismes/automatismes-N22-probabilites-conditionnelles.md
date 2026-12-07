@@ -112,38 +112,40 @@ description: "24 questions d'automatismes de Première spécialité (probabilit�
     <div class="auto-methode"><strong>Méthode.</strong> Tableau : choisir le bon total de référence. Intersection : case du tableau sur total général.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Une même case peut servir à plusieurs quotients selon la condition.</div>
 
-## Série D — 
+## Série D — Réponses courtes : type épreuve
+
+<p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir la seule réponse correcte. Aucune justification demandée.
+**Consigne.** Écrire seulement le résultat demandé. Aucune justification attendue. Calculatrice interdite.
 </div>
 
 <ol class="auto-questions">
-<li value="1"><span class="arithmatex">\(P_A(B)=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(\dfrac{P(A)}{P(B)}\)</span></li><li><span class="arithmatex">\(\dfrac{P(A\cap B)}{P(A)}\)</span></li><li><span class="arithmatex">\(P(A)P(B)\)</span></li><li><span class="arithmatex">\(P(A\cup B)\)</span></li></ol></li>
-<li value="2">Si <span class="arithmatex">\(P(A)=0{,}4\)</span>, <span class="arithmatex">\(P_A(B)=0{,}5\)</span>, alors <span class="arithmatex">\(P(A\cap B)=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(0{,}9\)</span></li><li><span class="arithmatex">\(0{,}1\)</span></li><li><span class="arithmatex">\(0{,}2\)</span></li><li><span class="arithmatex">\(0{,}45\)</span></li></ol></li>
-<li value="3">Sur deux branches complémentaires <span class="arithmatex">\(B\)</span> et <span class="arithmatex">\(\overline B\)</span>, les probabilités<ol class="auto-choix" type="A"><li>s'additionnent à <span class="arithmatex">\(1\)</span></li><li>se multiplient</li><li>sont égales</li><li>valent <span class="arithmatex">\(0\)</span></li></ol></li>
-<li value="4"><span class="arithmatex">\(P(A\cap B)\)</span> se lit<ol class="auto-choix" type="A"><li><span class="arithmatex">\(A\)</span> ou <span class="arithmatex">\(B\)</span></li><li><span class="arithmatex">\(A\)</span> sachant <span class="arithmatex">\(B\)</span></li><li><span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span></li><li>ni <span class="arithmatex">\(A\)</span> ni <span class="arithmatex">\(B\)</span></li></ol></li>
-<li value="5">Si <span class="arithmatex">\(P(A\cap B)=0{,}08\)</span>, <span class="arithmatex">\(P(A)=0{,}2\)</span>, alors <span class="arithmatex">\(P_A(B)=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(0{,}016\)</span></li><li><span class="arithmatex">\(0{,}4\)</span></li><li><span class="arithmatex">\(0{,}28\)</span></li><li><span class="arithmatex">\(2{,}5\)</span></li></ol></li>
-<li value="6">Les probabilités totales servent à calculer<ol class="auto-choix" type="A"><li>une intersection</li><li>un complément</li><li>un événement par somme de cas</li><li>une moyenne</li></ol></li>
+<li value="1"><span class="arithmatex">\(P(A)&gt;0\)</span>. Exprimer <span class="arithmatex">\(P_A(B)\)</span> à l'aide de <span class="arithmatex">\(P(A\cap B)\)</span> et <span class="arithmatex">\(P(A)\)</span>.</li>
+<li value="2"><span class="arithmatex">\(P(A)=0{,}4\)</span>, <span class="arithmatex">\(P_A(B)=0{,}5\)</span>. Calculer <span class="arithmatex">\(P(A\cap B)\)</span>.</li>
+<li value="3">Sur les deux branches issues d'un même nœud, on lit <span class="arithmatex">\(B\)</span> et <span class="arithmatex">\(\overline B\)</span>. Que vaut la somme des deux probabilités ?</li>
+<li value="4">Lire <span class="arithmatex">\(P(A\cap B)\)</span> avec les mots « probabilité », « et ».</li>
+<li value="5"><span class="arithmatex">\(P(A\cap B)=0{,}08\)</span>, <span class="arithmatex">\(P(A)=0{,}2\)</span>. Calculer <span class="arithmatex">\(P_A(B)\)</span>.</li>
+<li value="6"><span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(\overline A\)</span> forment un système complet d'événements. Compléter : <span class="arithmatex">\(P(B)=P(A\cap B)+\ldots\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Repérer condition, intersection ou total.</li><li>Contrôler que le résultat est entre <span class="arithmatex">\(0\)</span> et <span class="arithmatex">\(1\)</span>.</li><li>Les QCM de probas se gagnent avec les notations.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>L'ordre de la condition change le calcul.</li><li>Une probabilité supérieure à <span class="arithmatex">\(1\)</span> est impossible.</li></ul>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(\dfrac{P(A\cap B)}{P(A)}\)</span></li>
-    <li value="2"><strong class="auto-resultat">Réponse C</strong> : car <span class="arithmatex">\(0{,}4\times0{,}5=0{,}2\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse A</strong> : s'additionnent à <span class="arithmatex">\(1\)</span></li>
-    <li value="4"><strong class="auto-resultat">Réponse C</strong> : <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span></li>
-    <li value="5"><strong class="auto-resultat">Réponse B</strong> : car <span class="arithmatex">\(0{,}08/0{,}2=0{,}4\)</span>.</li>
-    <li value="6"><strong class="auto-resultat">Réponse C</strong> : un événement par somme de cas</li>
+    <li value="1"><span class="arithmatex">\(\boxed{P_A(B)=\dfrac{P(A\cap B)}{P(A)}}\)</span></li>
+    <li value="2"><span class="arithmatex">\(\boxed{0{,}2}\)</span></li>
+    <li value="3"><span class="arithmatex">\(\boxed{1}\)</span></li>
+    <li value="4">La probabilité que <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span> se réalisent.</li>
+    <li value="5"><span class="arithmatex">\(\boxed{0{,}4}\)</span></li>
+    <li value="6"><span class="arithmatex">\(\boxed{P(\overline A\cap B)}\)</span></li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Formule conditionnelle puis contrôle de cohérence. Sur un arbre : multiplier les chemins, additionner les cas.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Ne pas mélanger union et intersection.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

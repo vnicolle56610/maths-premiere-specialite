@@ -118,36 +118,36 @@ description: "22 questions d'automatismes de Première spécialité (logique, en
     <div class="auto-methode"><strong>Méthode.</strong> Tester séparément une implication et sa réciproque. Une inclusion d'ensembles peut traduire une implication.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Un exemple favorable illustre ; un contre-exemple réfute.</div>
 
-## Série D — QCM : synthèse N01
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 5 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Pour chaque question, une seule réponse est correcte. Aucune justification n'est demandée.
+**Consigne.** Donner le résultat, sans justification.
 </div>
 
 <ol class="auto-questions">
-<li value="1"><span class="arithmatex">\(\{1\}\subset[0;2]\)</span> signifie :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(1\notin[0;2]\)</span></li><li><span class="arithmatex">\(1\in[0;2]\)</span></li><li><span class="arithmatex">\(0\in\{1\}\)</span></li><li><span class="arithmatex">\(2\in\{1\}\)</span></li></ol></li>
-<li value="2"><span class="arithmatex">\(x\in]-\infty;3]\)</span> signifie :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(x&lt;3\)</span></li><li><span class="arithmatex">\(x\leqslant3\)</span></li><li><span class="arithmatex">\(x&gt;3\)</span></li><li><span class="arithmatex">\(x\geqslant3\)</span></li></ol></li>
-<li value="3">La réciproque de <span class="arithmatex">\(P\Rightarrow Q\)</span> est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(P\Rightarrow Q\)</span></li><li><span class="arithmatex">\(Q\Rightarrow P\)</span></li><li><span class="arithmatex">\(P\Leftrightarrow Q\)</span></li><li><span class="arithmatex">\(Q\Leftrightarrow P\)</span></li></ol></li>
-<li value="4">Pour réfuter « <span class="arithmatex">\(x^2\geqslant x\)</span> pour tout réel <span class="arithmatex">\(x\)</span> » :<ol class="auto-choix" type="A"><li>chercher une preuve</li><li>chercher <span class="arithmatex">\(x^2&lt;x\)</span></li><li>tester seulement <span class="arithmatex">\(0\)</span></li><li>tester seulement <span class="arithmatex">\(1\)</span></li></ol></li>
+<li value="1">Traduire <span class="arithmatex">\(\{1\}\subset[0;2]\)</span> avec le symbole <span class="arithmatex">\(\in\)</span>.</li>
+<li value="2">Écrire <span class="arithmatex">\(x\in]-\infty;3]\)</span> sous forme d'une inégalité.</li>
+<li value="3">Écrire la réciproque de <span class="arithmatex">\(P\Rightarrow Q\)</span>.</li>
+<li value="4">Donner un contre-exemple à « <span class="arithmatex">\(x^2\geq x\)</span> pour tout réel <span class="arithmatex">\(x\)</span> ».</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Lire d'abord la nature des objets.</li><li>Repérer « réciproque » et « réfuter ».</li><li>Éliminer les réponses incompatibles avec les notations.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Une seule réponse par question.</li><li>Ne pas remplacer <span class="arithmatex">\(\in\)</span> par <span class="arithmatex">\(\subset\)</span>.</li></ul>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(1\in[0;2]\)</span>.</li>
-    <li value="2"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(x\leqslant3\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(Q\Rightarrow P\)</span>.</li>
-    <li value="4"><strong class="auto-resultat">Réponse B</strong> : chercher <span class="arithmatex">\(x^2&lt;x\)</span>, par exemple <span class="arithmatex">\(x=\tfrac12\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{1\in[0;2]}\)</span></li>
+    <li value="2"><span class="arithmatex">\(\boxed{x\leq3}\)</span></li>
+    <li value="3"><span class="arithmatex">\(\boxed{Q\Rightarrow P}\)</span></li>
+    <li value="4"><span class="arithmatex">\(\boxed{x=\dfrac12\quad\text{(par exemple)}}\)</span></li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> En QCM, identifier d'abord l'objet et la relation : élément/ensemble, implication/réciproque, affirmation/contre-exemple.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Une notation correcte porte déjà une partie du raisonnement.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

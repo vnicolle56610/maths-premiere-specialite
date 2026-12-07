@@ -118,40 +118,40 @@ description: "24 questions d'automatismes de Première spécialité (taux de var
     <div class="auto-methode"><strong>Méthode.</strong> Une pente de sécante est un taux de variation lu géométriquement.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Sur une courbe, la pente de la sécante dépend des deux points choisis.</div>
 
-## Série D — Type épreuve anticipée : QCM
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Une seule réponse correcte. Ne pas justifier.
+**Consigne.** Donner le résultat, sans justification.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Le taux de variation de <span class="arithmatex">\(f\)</span> entre <span class="arithmatex">\(a\)</span> et <span class="arithmatex">\(b\)</span> est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(\dfrac{b-a}{f(b)-f(a)}\)</span></li><li><span class="arithmatex">\(\dfrac{f(b)-f(a)}{b-a}\)</span></li><li><span class="arithmatex">\(f(b)-f(a)\)</span></li><li><span class="arithmatex">\(\dfrac{f(a)}{f(b)}\)</span>.</li></ol></li>
-<li value="2">Pour <span class="arithmatex">\(f(x)=x^2\)</span>, le taux de variation entre <span class="arithmatex">\(2\)</span> et <span class="arithmatex">\(5\)</span> vaut :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(3\)</span></li><li><span class="arithmatex">\(7\)</span></li><li><span class="arithmatex">\(9\)</span></li><li><span class="arithmatex">\(21\)</span>.</li></ol></li>
-<li value="3">La pente de la droite passant par <span class="arithmatex">\(A(0;3)\)</span> et <span class="arithmatex">\(B(4;11)\)</span> vaut :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(2\)</span></li><li><span class="arithmatex">\(4\)</span></li><li><span class="arithmatex">\(8\)</span></li><li><span class="arithmatex">\(\dfrac{11}{4}\)</span>.</li></ol></li>
-<li value="4">Si un taux de variation est négatif entre deux abscisses, alors :<ol class="auto-choix" type="A"><li>la fonction est toujours décroissante ;</li><li>l'accroissement moyen est négatif ;</li><li>les images sont toujours négatives ;</li><li>les abscisses sont négatives.</li></ol></li>
-<li value="5">Pour <span class="arithmatex">\(f(x)=2x-5\)</span>, le taux de variation entre deux abscisses distinctes vaut toujours :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(-5\)</span></li><li><span class="arithmatex">\(2\)</span></li><li><span class="arithmatex">\(2x-5\)</span></li><li><span class="arithmatex">\(0\)</span>.</li></ol></li>
-<li value="6">Si <span class="arithmatex">\(\dfrac{f(4)-f(1)}{4-1}=5\)</span>, alors <span class="arithmatex">\(f(4)-f(1)\)</span> vaut :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(\dfrac53\)</span></li><li><span class="arithmatex">\(5\)</span></li><li><span class="arithmatex">\(15\)</span></li><li><span class="arithmatex">\(20\)</span>.</li></ol></li>
+<li value="1"><span class="arithmatex">\(a&lt;b\)</span>. Écrire le taux de variation de <span class="arithmatex">\(f\)</span> entre <span class="arithmatex">\(a\)</span> et <span class="arithmatex">\(b\)</span>.</li>
+<li value="2"><span class="arithmatex">\(f(x)=x^2\)</span>. Calculer le taux de variation entre <span class="arithmatex">\(2\)</span> et <span class="arithmatex">\(5\)</span>.</li>
+<li value="3">Calculer la pente de la droite passant par <span class="arithmatex">\(A(0;3)\)</span> et <span class="arithmatex">\(B(4;11)\)</span>.</li>
+<li value="4">Le taux de variation entre <span class="arithmatex">\(a&lt;b\)</span> est négatif. Comparer <span class="arithmatex">\(f(a)\)</span> et <span class="arithmatex">\(f(b)\)</span>.</li>
+<li value="5"><span class="arithmatex">\(f(x)=2x-5\)</span>. Donner son taux de variation entre deux réels distincts.</li>
+<li value="6"><span class="arithmatex">\(\dfrac{f(4)-f(1)}{4-1}=5\)</span>. Calculer <span class="arithmatex">\(f(4)-f(1)\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Identifier la formule avant de calculer.</li><li>Éliminer les réponses impossibles.</li><li>Garder le lien : taux = pente.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Une information moyenne ne décrit pas forcément tout l'intervalle.</li><li>Attention aux phrases trop fortes.</li></ul>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(\dfrac{f(b)-f(a)}{b-a}\)</span>.</li>
-    <li value="2"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(\dfrac{25-4}{5-2}=\)</span><wbr><span class="arithmatex">\(\dfrac{21}{3}=\)</span><wbr><span class="arithmatex">\(7\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\(\dfrac{11-3}{4-0}=\)</span><wbr><span class="arithmatex">\(\dfrac84=\)</span><wbr><span class="arithmatex">\(2\)</span>.</li>
-    <li value="4"><strong class="auto-resultat">Réponse B</strong> : l'accroissement moyen est négatif.</li>
-    <li value="5"><strong class="auto-resultat">Réponse B</strong> : une fonction affine <span class="arithmatex">\(x\mapsto mx+p\)</span> a pour taux constant <span class="arithmatex">\(m\)</span>.</li>
-    <li value="6"><strong class="auto-resultat">Réponse C</strong> : <span class="arithmatex">\(f(4)-f(1)=\)</span><wbr><span class="arithmatex">\(5\times(4-1)=\)</span><wbr><span class="arithmatex">\(15\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{\dfrac{f(b)-f(a)}{b-a}}\)</span></li>
+    <li value="2"><span class="arithmatex">\(\boxed{7}\)</span></li>
+    <li value="3"><span class="arithmatex">\(\boxed{2}\)</span></li>
+    <li value="4"><span class="arithmatex">\(\boxed{f(a)&gt;f(b)}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{2}\)</span></li>
+    <li value="6"><span class="arithmatex">\(\boxed{15}\)</span></li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> En QCM, chercher d'abord la formule ou l'interprétation attendue, puis calculer seulement ce qui est nécessaire.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Une pente moyenne négative ne prouve pas que la fonction décroît partout entre les deux abscisses.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

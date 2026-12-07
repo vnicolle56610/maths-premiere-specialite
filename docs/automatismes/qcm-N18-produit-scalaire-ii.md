@@ -44,10 +44,10 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   },
   {
    "lettre": "D",
-   "theme": "QCM — Produit scalaire II",
+   "theme": "Réponses courtes — type épreuve",
    "duree": "6 min",
-   "consigne": "Choisir la bonne réponse. Une seule réponse est correcte.",
-   "qcm": true,
+   "consigne": "Écrire seulement le résultat demandé. Aucune justification attendue. Calculatrice interdite.",
+   "qcm": false,
    "figure": ""
   }
  ],
@@ -279,82 +279,62 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N18-D1",
    "serie": "D",
-   "theme": "QCM — Produit scalaire II",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(\\|\\vec u-\\vec v\\|^2=\\)<\/span>",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Développer <span class=\"arithmatex\">\\(\\|\\vec u-\\vec v\\|^2\\)<\/span> avec le produit scalaire.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(\\|\\vec u\\|^2+\\|\\vec v\\|^2\\)<\/span>",
-    "<span class=\"arithmatex\">\\(\\|\\vec u\\|^2-2\\vec u\\cdot\\vec v+\\|\\vec v\\|^2\\)<\/span>",
-    "<span class=\"arithmatex\">\\(\\|\\vec u\\|-\\|\\vec v\\|\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "C'est l'identité de la différence.",
-   "methode": "Les QCM de géométrie se traitent mieux en identifiant la figure mentale associée."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\|\\vec u\\|^2-2\\vec u\\cdot\\vec v+\\|\\vec v\\|^2}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N18-D2",
    "serie": "D",
-   "theme": "QCM — Produit scalaire II",
-   "type": "qcm",
-   "enonce": "Dans Al-Kashi, si l'angle est droit, on retrouve",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Quel théorème retrouve-t-on dans Al-Kashi lorsque l'angle est droit ?",
    "contexte": [],
-   "choix": [
-    "Thalès",
-    "Pythagore",
-    "la médiane"
-   ],
-   "bonne": 1,
-   "corrige": "Avec un angle droit, <span class=\"arithmatex\">\\(\\cos90^\\circ=0\\)<\/span>.",
-   "methode": "Les QCM de géométrie se traitent mieux en identifiant la figure mentale associée."
+   "choix": [],
+   "bonne": null,
+   "corrige": "Le théorème de Pythagore.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N18-D3",
    "serie": "D",
-   "theme": "QCM — Produit scalaire II",
-   "type": "qcm",
-   "enonce": "Le lieu <span class=\"arithmatex\">\\(\\overrightarrow{MA}\\cdot\\overrightarrow{MB}=\\)<\/span><wbr><span class=\"arithmatex\">\\(0\\)<\/span> est",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(A\\ne B\\)<\/span>. Donner le lieu des points <span class=\"arithmatex\">\\(M\\)<\/span> tels que <span class=\"arithmatex\">\\(\\overrightarrow{MA}\\cdot\\overrightarrow{MB}=\\)<\/span><wbr><span class=\"arithmatex\">\\(0\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "une droite",
-    "un cercle de diamètre <span class=\"arithmatex\">\\([AB]\\)<\/span>",
-    "une parabole"
-   ],
-   "bonne": 1,
-   "corrige": "L'angle <span class=\"arithmatex\">\\(\\widehat{AMB}\\)<\/span> est droit.",
-   "methode": "Les QCM de géométrie se traitent mieux en identifiant la figure mentale associée."
+   "choix": [],
+   "bonne": null,
+   "corrige": "Le cercle de diamètre <span class=\"arithmatex\">\\([AB]\\)<\/span>, extrémités incluses.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N18-D4",
    "serie": "D",
-   "theme": "QCM — Produit scalaire II",
-   "type": "qcm",
-   "enonce": "Si <span class=\"arithmatex\">\\(\\cos A&lt;0\\)<\/span>, alors <span class=\"arithmatex\">\\(A\\)<\/span> est",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Un angle <span class=\"arithmatex\">\\(\\alpha\\in]0;\\pi[\\)<\/span> vérifie <span class=\"arithmatex\">\\(\\cos\\alpha&lt;0\\)<\/span>. Qualifier cet angle.",
    "contexte": [],
-   "choix": [
-    "aigu",
-    "droit",
-    "obtus"
-   ],
-   "bonne": 2,
-   "corrige": "Un cosinus négatif correspond à un angle obtus.",
-   "methode": "Les QCM de géométrie se traitent mieux en identifiant la figure mentale associée."
+   "choix": [],
+   "bonne": null,
+   "corrige": "Obtus.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N18-D5",
    "serie": "D",
-   "theme": "QCM — Produit scalaire II",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\((\\vec u+\\vec v)\\cdot(\\vec u-\\vec v)=\\)<\/span>",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Simplifier <span class=\"arithmatex\">\\((\\vec u+\\vec v)\\cdot(\\vec u-\\vec v)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(\\|\\vec u\\|^2-\\|\\vec v\\|^2\\)<\/span>",
-    "<span class=\"arithmatex\">\\(2\\vec u\\cdot\\vec v\\)<\/span>",
-    "<span class=\"arithmatex\">\\(0\\)<\/span>"
-   ],
-   "bonne": 0,
-   "corrige": "Les termes croisés s'annulent.",
-   "methode": "Les QCM de géométrie se traitent mieux en identifiant la figure mentale associée."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\|\\vec u\\|^2-\\|\\vec v\\|^2}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]
 }

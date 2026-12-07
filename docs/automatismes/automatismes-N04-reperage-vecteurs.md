@@ -59,7 +59,7 @@ description: "24 questions d'automatismes de Première spécialité (repérage e
 <ol class="auto-questions">
 <li value="1">Avec <span class="arithmatex">\(A(-2;3)\)</span> et <span class="arithmatex">\(B(4;1)\)</span>, calculer <span class="arithmatex">\(\overrightarrow{AB}\)</span>.</li>
 <li value="2">Avec <span class="arithmatex">\(A(-1;2)\)</span>, trouver le point <span class="arithmatex">\(E\)</span> tel que <span class="arithmatex">\(\overrightarrow{AE}\left(\begin{smallmatrix}5\\-4\end{smallmatrix}\right)\)</span>.</li>
-<li value="3">Donner le milieu de <span class="arithmatex">\([CD]\)</span> avec <span class="arithmatex">\(C(-3;-1)\)</span> et <span class="arithmatex">\(D(5;7)\)</span>.</li>
+<li value="3">Donner les coordonnées du milieu de <span class="arithmatex">\([CD]\)</span>, avec <span class="arithmatex">\(C(-3;-1)\)</span> et <span class="arithmatex">\(D(5;7)\)</span>.</li>
 <li value="4">Avec <span class="arithmatex">\(\vec u\left(\begin{smallmatrix}2\\-3\end{smallmatrix}\right)\)</span> et <span class="arithmatex">\(\vec v\left(\begin{smallmatrix}-1\\4\end{smallmatrix}\right)\)</span>, calculer <span class="arithmatex">\(2\vec u-\vec v\)</span>.</li>
 <li value="5">Les vecteurs <span class="arithmatex">\(\vec u\left(\begin{smallmatrix}3\\-2\end{smallmatrix}\right)\)</span> et <span class="arithmatex">\(\vec v\left(\begin{smallmatrix}-6\\4\end{smallmatrix}\right)\)</span> sont-ils colinéaires ?</li>
 <li value="6">Les points <span class="arithmatex">\(A(1;2)\)</span>, <span class="arithmatex">\(B(4;5)\)</span> et <span class="arithmatex">\(C(7;8)\)</span> sont-ils alignés ?</li>
@@ -118,40 +118,40 @@ description: "24 questions d'automatismes de Première spécialité (repérage e
     <div class="auto-methode"><strong>Méthode.</strong> Une configuration géométrique se traduit souvent par une égalité ou une colinéarité de vecteurs.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Ne pas conclure trop vite sur un dessin : les coordonnées permettent de justifier.</div>
 
-## Série D — Mélange : QCM et choix rapide
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** QCM : une seule réponse correcte. Aucune justification demandée.
+**Consigne.** Donner le résultat, sans justification.
 </div>
 
 <ol class="auto-questions">
-<li value="1"><span class="arithmatex">\(\overrightarrow{AB}\)</span> avec <span class="arithmatex">\(A(-1;4)\)</span>, <span class="arithmatex">\(B(2;-3)\)</span>.<ol class="auto-choix" type="A"><li><span class="arithmatex">\(\left(\begin{smallmatrix}1\\-1\end{smallmatrix}\right)\)</span></li><li><span class="arithmatex">\(\left(\begin{smallmatrix}3\\-7\end{smallmatrix}\right)\)</span></li><li><span class="arithmatex">\(\left(\begin{smallmatrix}-3\\7\end{smallmatrix}\right)\)</span></li><li><span class="arithmatex">\(\left(\begin{smallmatrix}2\\-3\end{smallmatrix}\right)\)</span></li></ol></li>
-<li value="2"><span class="arithmatex">\(\vec u\left(\begin{smallmatrix}2\\5\end{smallmatrix}\right)\)</span>, <span class="arithmatex">\(\vec v\left(\begin{smallmatrix}-4\\-10\end{smallmatrix}\right)\)</span>.<ol class="auto-choix" type="A"><li>non colinéaires</li><li>colinéaires</li><li>égaux</li><li>opposés à coefficient <span class="arithmatex">\(1\)</span></li></ol></li>
-<li value="3">Milieu de <span class="arithmatex">\(A(1;-5)\)</span> et <span class="arithmatex">\(B(7;3)\)</span>.<ol class="auto-choix" type="A"><li><span class="arithmatex">\((3;-1)\)</span></li><li><span class="arithmatex">\((4;1)\)</span></li><li><span class="arithmatex">\((4;-1)\)</span></li><li><span class="arithmatex">\((8;-2)\)</span></li></ol></li>
-<li value="4">Pour que <span class="arithmatex">\(\left(\begin{smallmatrix}x\\6\end{smallmatrix}\right)\)</span> et <span class="arithmatex">\(\left(\begin{smallmatrix}2\\3\end{smallmatrix}\right)\)</span> soient colinéaires :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(x=1\)</span></li><li><span class="arithmatex">\(x=2\)</span></li><li><span class="arithmatex">\(x=3\)</span></li><li><span class="arithmatex">\(x=4\)</span></li></ol></li>
-<li value="5">Si <span class="arithmatex">\(\overrightarrow{AB}=\)</span><wbr><span class="arithmatex">\(\overrightarrow{DC}\)</span>, alors <span class="arithmatex">\(ABCD\)</span> est :<ol class="auto-choix" type="A"><li>un rectangle</li><li>un parallélogramme</li><li>un triangle</li><li>quelconque</li></ol></li>
-<li value="6">Pour <span class="arithmatex">\(f(x)=-x+4\)</span>, l'antécédent de <span class="arithmatex">\(1\)</span> est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(2\)</span></li><li><span class="arithmatex">\(3\)</span></li><li><span class="arithmatex">\(4\)</span></li><li><span class="arithmatex">\(5\)</span></li></ol></li>
+<li value="1"><span class="arithmatex">\(A(-1;4)\)</span>, <span class="arithmatex">\(B(2;-3)\)</span>. Donner les coordonnées de <span class="arithmatex">\(\overrightarrow{AB}\)</span>.</li>
+<li value="2"><span class="arithmatex">\(\vec u\left(\begin{smallmatrix}2\\5\end{smallmatrix}\right)\)</span>, <span class="arithmatex">\(\vec v\left(\begin{smallmatrix}-4\\-10\end{smallmatrix}\right)\)</span>. Sont-ils colinéaires ?</li>
+<li value="3">Donner les coordonnées du milieu de <span class="arithmatex">\([AB]\)</span>, avec <span class="arithmatex">\(A(1;-5)\)</span> et <span class="arithmatex">\(B(7;3)\)</span>.</li>
+<li value="4">Déterminer <span class="arithmatex">\(x\)</span> pour que <span class="arithmatex">\(\left(\begin{smallmatrix}x\\6\end{smallmatrix}\right)\)</span> et <span class="arithmatex">\(\left(\begin{smallmatrix}2\\3\end{smallmatrix}\right)\)</span> soient colinéaires.</li>
+<li value="5">Un quadrilatère non aplati <span class="arithmatex">\(ABCD\)</span> vérifie <span class="arithmatex">\(\overrightarrow{AB}=\)</span><wbr><span class="arithmatex">\(\overrightarrow{DC}\)</span>. Donner sa nature.</li>
+<li value="6"><span class="arithmatex">\(f(x)=-x+4\)</span>. Donner l'antécédent de <span class="arithmatex">\(1\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Éliminer les réponses impossibles par signe ou ordre des coordonnées.</li><li>Pour un milieu, penser moyenne.</li><li>Pour une colinéarité, chercher le même coefficient.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>En QCM, ne pas se précipiter sur une réponse qui ressemble seulement.</li><li>Une figure particulière demande une condition précise.</li></ul>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(\overrightarrow{AB}\left(\begin{smallmatrix}2-(-1)\\-3-4\end{smallmatrix}\right)=\)</span><wbr><span class="arithmatex">\(\left(\begin{smallmatrix}3\\-7\end{smallmatrix}\right)\)</span>.</li>
-    <li value="2"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(\vec v\left(\begin{smallmatrix}-4\\-10\end{smallmatrix}\right)=\)</span><wbr><span class="arithmatex">\(-2\vec u\)</span>. Les vecteurs sont colinéaires.</li>
-    <li value="3"><strong class="auto-resultat">Réponse C</strong> : <span class="arithmatex">\(M\left(\dfrac{1+7}{2};\dfrac{-5+3}{2}\right)=\)</span><wbr><span class="arithmatex">\((4;-1)\)</span>.</li>
-    <li value="4"><strong class="auto-resultat">Réponse D</strong> : Colinéarité : <span class="arithmatex">\(x\times 3-6\times 2=0\)</span>, donc <span class="arithmatex">\(3x-12=0\)</span>, d'où <span class="arithmatex">\(x=4\)</span>.</li>
-    <li value="5"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(\overrightarrow{AB}=\)</span><wbr><span class="arithmatex">\(\overrightarrow{DC}\)</span> caractérise un parallélogramme <span class="arithmatex">\(ABCD\)</span>.</li>
-    <li value="6"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(-x+4=1\Longleftrightarrow\)</span><wbr><span class="arithmatex">\( -x=-3\Longleftrightarrow\)</span><wbr><span class="arithmatex">\( x=3\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{\overrightarrow{AB}\begin{pmatrix}3\\-7\end{pmatrix}}\)</span></li>
+    <li value="2">Oui : <span class="arithmatex">\(\vec v=-2\vec u\)</span>.</li>
+    <li value="3"><span class="arithmatex">\(\boxed{M(4;-1)}\)</span></li>
+    <li value="4"><span class="arithmatex">\(\boxed{x=4}\)</span></li>
+    <li value="5">Un parallélogramme.</li>
+    <li value="6"><span class="arithmatex">\(\boxed{3}\)</span></li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> En QCM, refaire mentalement le calcul essentiel suffit : coordonnées, moyenne, coefficient ou équation courte.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Une réponse juste par hasard ne construit pas l'automatisme : il faut repérer la méthode rapide associée.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

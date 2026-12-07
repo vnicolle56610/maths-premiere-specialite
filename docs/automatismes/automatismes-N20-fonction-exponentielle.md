@@ -112,38 +112,40 @@ description: "24 questions d'automatismes de Première spécialité (fonction ex
     <div class="auto-methode"><strong>Méthode.</strong> Factoriser par <span class="arithmatex">\(e^x\)</span>, toujours positif. Lire le signe du facteur restant.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Un extremum peut apparaître quand la dérivée change de signe.</div>
 
-## Série D — 
+## Série D — Réponses courtes : type épreuve
+
+<p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir la seule réponse correcte. Aucune justification demandée.
+**Consigne.** Écrire seulement le résultat demandé. Aucune justification attendue. Calculatrice interdite.
 </div>
 
 <ol class="auto-questions">
-<li value="1"><span class="arithmatex">\(e^2e^{-5}=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(e^{-10}\)</span></li><li><span class="arithmatex">\(e^{-3}\)</span></li><li><span class="arithmatex">\(e^7\)</span></li><li><span class="arithmatex">\(-e^3\)</span></li></ol></li>
-<li value="2">La dérivée de <span class="arithmatex">\(4e^x-x\)</span> est<ol class="auto-choix" type="A"><li><span class="arithmatex">\(4e^x\)</span></li><li><span class="arithmatex">\(4e^x-1\)</span></li><li><span class="arithmatex">\(e^x-1\)</span></li><li><span class="arithmatex">\(4e^{x-1}\)</span></li></ol></li>
-<li value="3"><span class="arithmatex">\(e^x&gt;0\)</span> sur <span class="arithmatex">\(\mathbb R\)</span> :<ol class="auto-choix" type="A"><li>vrai</li><li>faux</li><li>seulement si <span class="arithmatex">\(x&gt;0\)</span></li><li>seulement si <span class="arithmatex">\(x\geqslant0\)</span></li></ol></li>
-<li value="4">Si <span class="arithmatex">\(f'(x)=(x-2)e^x\)</span>, <span class="arithmatex">\(f\)</span> décroît sur<ol class="auto-choix" type="A"><li><span class="arithmatex">\(]-\infty;2]\)</span></li><li><span class="arithmatex">\([2;+\infty[\)</span></li><li><span class="arithmatex">\(\mathbb R\)</span></li><li><span class="arithmatex">\(\varnothing\)</span></li></ol></li>
-<li value="5"><span class="arithmatex">\(\dfrac{e^6}{e^8}=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(e^2\)</span></li><li><span class="arithmatex">\(e^{-2}\)</span></li><li><span class="arithmatex">\(e^{48}\)</span></li><li><span class="arithmatex">\(\dfrac{6}{8}\)</span></li></ol></li>
-<li value="6">L'équation <span class="arithmatex">\(e^x=e^4\)</span> a pour solution<ol class="auto-choix" type="A"><li><span class="arithmatex">\(0\)</span></li><li><span class="arithmatex">\(1\)</span></li><li><span class="arithmatex">\(4\)</span></li><li><span class="arithmatex">\(e^4\)</span></li></ol></li>
+<li value="1">Simplifier <span class="arithmatex">\(e^2e^{-5}\)</span>.</li>
+<li value="2">Soit <span class="arithmatex">\(f(x)=4e^x-x\)</span>. Donner <span class="arithmatex">\(f'(x)\)</span>.</li>
+<li value="3">Donner le signe de <span class="arithmatex">\(e^x\)</span> pour tout réel <span class="arithmatex">\(x\)</span>.</li>
+<li value="4"><span class="arithmatex">\(f'(x)=(x-2)e^x\)</span> sur <span class="arithmatex">\(\mathbb R\)</span>. Donner l'intervalle maximal où <span class="arithmatex">\(f\)</span> est décroissante.</li>
+<li value="5">Simplifier <span class="arithmatex">\(\dfrac{e^6}{e^8}\)</span>.</li>
+<li value="6">Résoudre <span class="arithmatex">\(e^x=e^4\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Repérer la propriété utile avant de calculer.</li><li>Éliminer les réponses impossibles.</li><li>Toujours penser à <span class="arithmatex">\(e^x&gt;0\)</span>.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Une seule réponse correcte.</li><li>Le signe de <span class="arithmatex">\(e^x\)</span> ne dépend pas de <span class="arithmatex">\(x\)</span>.</li></ul>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : car <span class="arithmatex">\(e^2e^{-5}=e^{-3}\)</span>.</li>
-    <li value="2"><strong class="auto-resultat">Réponse B</strong> : car <span class="arithmatex">\((4e^x-x)'=4e^x-1\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse A</strong> : car <span class="arithmatex">\(e^x&gt;0\)</span> pour tout réel <span class="arithmatex">\(x\)</span>.</li>
-    <li value="4"><strong class="auto-resultat">Réponse A</strong> : car le signe est celui de <span class="arithmatex">\(x-2\)</span>.</li>
-    <li value="5"><strong class="auto-resultat">Réponse B</strong> : car <span class="arithmatex">\(\dfrac{e^6}{e^8}=e^{-2}\)</span>.</li>
-    <li value="6"><strong class="auto-resultat">Réponse C</strong> : car <span class="arithmatex">\(e^x=e^4\Longleftrightarrow\)</span><wbr><span class="arithmatex">\( x=4\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{e^{-3}}\)</span></li>
+    <li value="2"><span class="arithmatex">\(\boxed{f'(x)=4e^x-1}\)</span></li>
+    <li value="3">Strictement positif.</li>
+    <li value="4"><span class="arithmatex">\(\boxed{]-\infty;2]}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{e^{-2}}\)</span></li>
+    <li value="6"><span class="arithmatex">\(\boxed{\mathscr S=\{4\}}\)</span></li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Réponses rapides : propriété puis décision. Pour une dérivée factorisée par <span class="arithmatex">\(e^x\)</span>, regarder l'autre facteur.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Ne jamais remplacer <span class="arithmatex">\(e^x\)</span> par <span class="arithmatex">\(x\)</span>.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

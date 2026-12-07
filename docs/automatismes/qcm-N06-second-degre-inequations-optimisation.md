@@ -44,10 +44,10 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   },
   {
    "lettre": "D",
-   "theme": "QCM cumulatif N01, N02, N05 et N06",
+   "theme": "Réponses courtes — type épreuve",
    "duree": "7 min",
-   "consigne": "Choisir une seule réponse.",
-   "qcm": true,
+   "consigne": "Donner le résultat, sans justification.",
+   "qcm": false,
    "figure": ""
   }
  ],
@@ -276,98 +276,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N06-2-D1",
    "serie": "D",
-   "theme": "QCM cumulatif N01, N02, N05 et N06",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\((x-2)(x-7)\\geqslant0\\)<\/span> :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Résoudre <span class=\"arithmatex\">\\((x-2)(x-7)\\geq0\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\([2;7]\\)<\/span>",
-    "<span class=\"arithmatex\">\\(]-\\infty;2]\\cup[7;+\\infty[\\)<\/span>",
-    "<span class=\"arithmatex\">\\(]2;7[\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "Signe positif à l'extérieur.",
-   "methode": "Le QCM vérifie des réflexes : signe, forme canonique, comparaison, domaine et inégalité stricte."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\mathscr S=]-\\infty;2]\\cup[7;+\\infty[}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N06-2-D2",
    "serie": "D",
-   "theme": "QCM cumulatif N01, N02, N05 et N06",
-   "type": "qcm",
-   "enonce": "Maximum de <span class=\"arithmatex\">\\(-2(x-3)^2+8\\)<\/span> :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Donner le maximum de <span class=\"arithmatex\">\\(x\\mapsto-2(x-3)^2+8\\)<\/span> sur <span class=\"arithmatex\">\\(\\mathbb R\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(-2\\)<\/span>",
-    "<span class=\"arithmatex\">\\(3\\)<\/span>",
-    "<span class=\"arithmatex\">\\(8\\)<\/span>"
-   ],
-   "bonne": 2,
-   "corrige": "Le maximum vaut <span class=\"arithmatex\">\\(8\\)<\/span>.",
-   "methode": "Le QCM vérifie des réflexes : signe, forme canonique, comparaison, domaine et inégalité stricte."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{8}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N06-2-D3",
    "serie": "D",
-   "theme": "QCM cumulatif N01, N02, N05 et N06",
-   "type": "qcm",
-   "enonce": "Si <span class=\"arithmatex\">\\(\\Delta&lt;0\\)<\/span> et <span class=\"arithmatex\">\\(a&lt;0\\)<\/span>, le trinôme est :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Un trinôme vérifie <span class=\"arithmatex\">\\(\\Delta&lt;0\\)<\/span> et <span class=\"arithmatex\">\\(a&lt;0\\)<\/span>. Donner son signe sur <span class=\"arithmatex\">\\(\\mathbb R\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(&gt;0\\)<\/span>",
-    "<span class=\"arithmatex\">\\(&lt;0\\)<\/span>",
-    "variable"
-   ],
-   "bonne": 1,
-   "corrige": "Le trinôme garde le signe négatif de <span class=\"arithmatex\">\\(a\\)<\/span>.",
-   "methode": "Le QCM vérifie des réflexes : signe, forme canonique, comparaison, domaine et inégalité stricte."
+   "choix": [],
+   "bonne": null,
+   "corrige": "Strictement négatif.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N06-2-D4",
    "serie": "D",
-   "theme": "QCM cumulatif N01, N02, N05 et N06",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(f\\leqslant g\\)<\/span> équivaut à :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Compléter : <span class=\"arithmatex\">\\(f(x)\\leq g(x)\\Longleftrightarrow\\)<\/span><wbr><span class=\"arithmatex\">\\( f(x)-g(x)\\ldots0\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(f-g\\leqslant0\\)<\/span>",
-    "<span class=\"arithmatex\">\\(f+g\\leqslant0\\)<\/span>",
-    "<span class=\"arithmatex\">\\(f-g\\geqslant0\\)<\/span>"
-   ],
-   "bonne": 0,
-   "corrige": "On étudie <span class=\"arithmatex\">\\(f-g\\)<\/span>.",
-   "methode": "Le QCM vérifie des réflexes : signe, forme canonique, comparaison, domaine et inégalité stricte."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{f(x)-g(x)\\leq0}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N06-2-D5",
    "serie": "D",
-   "theme": "QCM cumulatif N01, N02, N05 et N06",
-   "type": "qcm",
-   "enonce": "Domaine de <span class=\"arithmatex\">\\(x(20-2x)\\)<\/span> pour deux longueurs positives :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Donner les valeurs de <span class=\"arithmatex\">\\(x\\)<\/span> pour lesquelles les longueurs <span class=\"arithmatex\">\\(x\\)<\/span> et <span class=\"arithmatex\">\\(20-2x\\)<\/span> sont strictement positives.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\([0;10]\\)<\/span>",
-    "<span class=\"arithmatex\">\\(]0;10[\\)<\/span>",
-    "<span class=\"arithmatex\">\\(\\mathbb R\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(x&gt;0\\)<\/span> et <span class=\"arithmatex\">\\(20-2x&gt;0\\)<\/span>.",
-   "methode": "Le QCM vérifie des réflexes : signe, forme canonique, comparaison, domaine et inégalité stricte."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x\\in]0;10[}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N06-2-D6",
    "serie": "D",
-   "theme": "QCM cumulatif N01, N02, N05 et N06",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\((x-1)^2&gt;0\\)<\/span> :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Résoudre <span class=\"arithmatex\">\\((x-1)^2&gt;0\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(\\mathbb R\\)<\/span>",
-    "<span class=\"arithmatex\">\\(\\mathbb R\\setminus\\{1\\}\\)<\/span>",
-    "<span class=\"arithmatex\">\\(\\varnothing\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "Le carré s'annule seulement en <span class=\"arithmatex\">\\(1\\)<\/span>.",
-   "methode": "Le QCM vérifie des réflexes : signe, forme canonique, comparaison, domaine et inégalité stricte."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\mathscr S=\\mathbb R\\setminus\\{1\\}}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]
 }

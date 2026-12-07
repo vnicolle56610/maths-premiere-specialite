@@ -44,10 +44,10 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   },
   {
    "lettre": "D",
-   "theme": "QCM : trigonométrie",
+   "theme": "Réponses courtes — type épreuve",
    "duree": "6 min",
-   "consigne": "Choisir la seule réponse correcte.",
-   "qcm": true,
+   "consigne": "Écrire seulement le résultat demandé. Aucune justification attendue. Calculatrice interdite.",
+   "qcm": false,
    "figure": ""
   }
  ],
@@ -271,98 +271,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N16-D1",
    "serie": "D",
-   "theme": "QCM : trigonométrie",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(\\cos(\\pi)\\)<\/span> vaut",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Calculer <span class=\"arithmatex\">\\(\\cos(\\pi)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(1\\)<\/span>",
-    "<span class=\"arithmatex\">\\(0\\)<\/span>",
-    "<span class=\"arithmatex\">\\(-1\\)<\/span>"
-   ],
-   "bonne": 2,
-   "corrige": "<span class=\"arithmatex\">\\(\\cos(\\pi)=-1\\)<\/span>.",
-   "methode": "La trigonométrie rapide repose sur trois réflexes : réduire, placer, lire les coordonnées."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{-1}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N16-D2",
    "serie": "D",
-   "theme": "QCM : trigonométrie",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(\\sin(\\pi)\\)<\/span> vaut",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Calculer <span class=\"arithmatex\">\\(\\sin(\\pi)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(0\\)<\/span>",
-    "<span class=\"arithmatex\">\\(1\\)<\/span>",
-    "<span class=\"arithmatex\">\\(-1\\)<\/span>"
-   ],
-   "bonne": 0,
-   "corrige": "<span class=\"arithmatex\">\\(\\sin(\\pi)=0\\)<\/span>.",
-   "methode": "La trigonométrie rapide repose sur trois réflexes : réduire, placer, lire les coordonnées."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{0}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N16-D3",
    "serie": "D",
-   "theme": "QCM : trigonométrie",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(\\dfrac{3\\pi}{2}\\)<\/span> correspond à",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Convertir <span class=\"arithmatex\">\\(\\dfrac{3\\pi}{2}\\)<\/span> radians en degrés.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(180^\\circ\\)<\/span>",
-    "<span class=\"arithmatex\">\\(270^\\circ\\)<\/span>",
-    "<span class=\"arithmatex\">\\(360^\\circ\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(\\dfrac{3\\pi}{2}=\\)<\/span><wbr><span class=\"arithmatex\">\\(270^\\circ\\)<\/span>.",
-   "methode": "La trigonométrie rapide repose sur trois réflexes : réduire, placer, lire les coordonnées."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{270^\\circ}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N16-D4",
    "serie": "D",
-   "theme": "QCM : trigonométrie",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(\\cos\\left(\\dfrac{\\pi}{3}\\right)\\)<\/span> vaut",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Calculer <span class=\"arithmatex\">\\(\\cos\\left(\\dfrac\\pi3\\right)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(\\dfrac12\\)<\/span>",
-    "<span class=\"arithmatex\">\\(\\dfrac{\\sqrt2}{2}\\)<\/span>",
-    "<span class=\"arithmatex\">\\(\\dfrac{\\sqrt3}{2}\\)<\/span>"
-   ],
-   "bonne": 0,
-   "corrige": "<span class=\"arithmatex\">\\(\\cos\\left(\\dfrac{\\pi}{3}\\right)=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\dfrac12\\)<\/span>.",
-   "methode": "La trigonométrie rapide repose sur trois réflexes : réduire, placer, lire les coordonnées."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\dfrac12}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N16-D5",
    "serie": "D",
-   "theme": "QCM : trigonométrie",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(\\sin\\left(-\\dfrac{\\pi}{6}\\right)\\)<\/span> vaut",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Calculer <span class=\"arithmatex\">\\(\\sin\\left(-\\dfrac\\pi6\\right)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(\\dfrac12\\)<\/span>",
-    "<span class=\"arithmatex\">\\(-\\dfrac12\\)<\/span>",
-    "<span class=\"arithmatex\">\\(-\\dfrac{\\sqrt3}{2}\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(\\sin\\left(-\\dfrac{\\pi}{6}\\right)=\\)<\/span><wbr><span class=\"arithmatex\">\\(-\\dfrac12\\)<\/span>.",
-   "methode": "La trigonométrie rapide repose sur trois réflexes : réduire, placer, lire les coordonnées."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{-\\dfrac12}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N16-D6",
    "serie": "D",
-   "theme": "QCM : trigonométrie",
-   "type": "qcm",
-   "enonce": "Un angle associé à <span class=\"arithmatex\">\\(\\dfrac{11\\pi}{6}\\)<\/span> dans <span class=\"arithmatex\">\\(\\left]-\\pi;\\pi\\right]\\)<\/span> est",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Donner le représentant de <span class=\"arithmatex\">\\(\\dfrac{11\\pi}{6}\\)<\/span> dans <span class=\"arithmatex\">\\(]-\\pi;\\pi]\\)<\/span>, modulo <span class=\"arithmatex\">\\(2\\pi\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(-\\dfrac{\\pi}{6}\\)<\/span>",
-    "<span class=\"arithmatex\">\\(\\dfrac{\\pi}{6}\\)<\/span>",
-    "<span class=\"arithmatex\">\\(\\dfrac{5\\pi}{6}\\)<\/span>"
-   ],
-   "bonne": 0,
-   "corrige": "<span class=\"arithmatex\">\\(\\dfrac{11\\pi}{6}-2\\pi=\\)<\/span><wbr><span class=\"arithmatex\">\\(-\\dfrac{\\pi}{6}\\)<\/span>.",
-   "methode": "La trigonométrie rapide repose sur trois réflexes : réduire, placer, lire les coordonnées."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{-\\dfrac\\pi6}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]
 }

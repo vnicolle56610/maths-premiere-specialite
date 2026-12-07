@@ -44,10 +44,10 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   },
   {
    "lettre": "D",
-   "theme": "QCM — synthèse N01",
+   "theme": "Réponses courtes — type épreuve",
    "duree": "5 min",
-   "consigne": "Pour chaque question, une seule réponse est correcte. Aucune justification n'est demandée.",
-   "qcm": true,
+   "consigne": "Donner le résultat, sans justification.",
+   "qcm": false,
    "figure": ""
   }
  ],
@@ -273,70 +273,50 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N01-D1",
    "serie": "D",
-   "theme": "QCM — synthèse N01",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(\\{1\\}\\subset[0;2]\\)<\/span> signifie :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Traduire <span class=\"arithmatex\">\\(\\{1\\}\\subset[0;2]\\)<\/span> avec le symbole <span class=\"arithmatex\">\\(\\in\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(1\\notin[0;2]\\)<\/span>",
-    "<span class=\"arithmatex\">\\(1\\in[0;2]\\)<\/span>",
-    "<span class=\"arithmatex\">\\(0\\in\\{1\\}\\)<\/span>",
-    "<span class=\"arithmatex\">\\(2\\in\\{1\\}\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(1\\in[0;2]\\)<\/span>.",
-   "methode": "En QCM, identifier d'abord l'objet et la relation : élément/ensemble, implication/réciproque, affirmation/contre-exemple."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{1\\in[0;2]}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N01-D2",
    "serie": "D",
-   "theme": "QCM — synthèse N01",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(x\\in]-\\infty;3]\\)<\/span> signifie :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Écrire <span class=\"arithmatex\">\\(x\\in]-\\infty;3]\\)<\/span> sous forme d'une inégalité.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(x&lt;3\\)<\/span>",
-    "<span class=\"arithmatex\">\\(x\\leqslant3\\)<\/span>",
-    "<span class=\"arithmatex\">\\(x&gt;3\\)<\/span>",
-    "<span class=\"arithmatex\">\\(x\\geqslant3\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(x\\leqslant3\\)<\/span>.",
-   "methode": "En QCM, identifier d'abord l'objet et la relation : élément/ensemble, implication/réciproque, affirmation/contre-exemple."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x\\leq3}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N01-D3",
    "serie": "D",
-   "theme": "QCM — synthèse N01",
-   "type": "qcm",
-   "enonce": "La réciproque de <span class=\"arithmatex\">\\(P\\Rightarrow Q\\)<\/span> est :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Écrire la réciproque de <span class=\"arithmatex\">\\(P\\Rightarrow Q\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(P\\Rightarrow Q\\)<\/span>",
-    "<span class=\"arithmatex\">\\(Q\\Rightarrow P\\)<\/span>",
-    "<span class=\"arithmatex\">\\(P\\Leftrightarrow Q\\)<\/span>",
-    "<span class=\"arithmatex\">\\(Q\\Leftrightarrow P\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(Q\\Rightarrow P\\)<\/span>.",
-   "methode": "En QCM, identifier d'abord l'objet et la relation : élément/ensemble, implication/réciproque, affirmation/contre-exemple."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{Q\\Rightarrow P}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N01-D4",
    "serie": "D",
-   "theme": "QCM — synthèse N01",
-   "type": "qcm",
-   "enonce": "Pour réfuter « <span class=\"arithmatex\">\\(x^2\\geqslant x\\)<\/span> pour tout réel <span class=\"arithmatex\">\\(x\\)<\/span> » :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Donner un contre-exemple à « <span class=\"arithmatex\">\\(x^2\\geq x\\)<\/span> pour tout réel <span class=\"arithmatex\">\\(x\\)<\/span> ».",
    "contexte": [],
-   "choix": [
-    "chercher une preuve",
-    "chercher <span class=\"arithmatex\">\\(x^2&lt;x\\)<\/span>",
-    "tester seulement <span class=\"arithmatex\">\\(0\\)<\/span>",
-    "tester seulement <span class=\"arithmatex\">\\(1\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "chercher <span class=\"arithmatex\">\\(x^2&lt;x\\)<\/span>, par exemple <span class=\"arithmatex\">\\(x=\\tfrac12\\)<\/span>.",
-   "methode": "En QCM, identifier d'abord l'objet et la relation : élément/ensemble, implication/réciproque, affirmation/contre-exemple."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x=\\dfrac12\\quad\\text{(par exemple)}}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]
 }

@@ -44,10 +44,10 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   },
   {
    "lettre": "D",
-   "theme": "Type épreuve anticipée — QCM",
+   "theme": "Réponses courtes — type épreuve",
    "duree": "5 min",
-   "consigne": "Choisir une seule réponse. Aucune justification n'est demandée.",
-   "qcm": true,
+   "consigne": "Écrire seulement le résultat demandé. Aucune justification attendue. Calculatrice interdite.",
+   "qcm": false,
    "figure": ""
   }
  ],
@@ -271,104 +271,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N13-D1",
    "serie": "D",
-   "theme": "Type épreuve anticipée — QCM",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(1+2+\\cdots+10=\\)<\/span>",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Calculer <span class=\"arithmatex\">\\(1+2+\\cdots+10\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(10\\)<\/span>",
-    "<span class=\"arithmatex\">\\(45\\)<\/span>",
-    "<span class=\"arithmatex\">\\(55\\)<\/span>",
-    "<span class=\"arithmatex\">\\(100\\)<\/span>"
-   ],
-   "bonne": 2,
-   "corrige": "<span class=\"arithmatex\">\\(\\dfrac{10\\times11}{2}=55\\)<\/span>.",
-   "methode": "Développer mentalement les premiers termes permet d'éviter la plupart des erreurs de somme."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{55}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N13-D2",
    "serie": "D",
-   "theme": "Type épreuve anticipée — QCM",
-   "type": "qcm",
-   "enonce": "Somme <span class=\"arithmatex\">\\(4+7+\\cdots+22\\)<\/span>. Nombre de termes :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Combien de termes compte la somme arithmétique <span class=\"arithmatex\">\\(4+7+\\cdots+22\\)<\/span> ?",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(6\\)<\/span>",
-    "<span class=\"arithmatex\">\\(7\\)<\/span>",
-    "<span class=\"arithmatex\">\\(18\\)<\/span>",
-    "<span class=\"arithmatex\">\\(22\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(4;7;10;13;16;19;22\\)<\/span> : <span class=\"arithmatex\">\\(7\\)<\/span> termes.",
-   "methode": "Développer mentalement les premiers termes permet d'éviter la plupart des erreurs de somme."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{7}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N13-D3",
    "serie": "D",
-   "theme": "Type épreuve anticipée — QCM",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(2+4+8+16=\\)<\/span>",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Calculer <span class=\"arithmatex\">\\(2+4+8+16\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(16\\)<\/span>",
-    "<span class=\"arithmatex\">\\(24\\)<\/span>",
-    "<span class=\"arithmatex\">\\(30\\)<\/span>",
-    "<span class=\"arithmatex\">\\(32\\)<\/span>"
-   ],
-   "bonne": 2,
-   "corrige": "<span class=\"arithmatex\">\\(2+4+8+16=30\\)<\/span>.",
-   "methode": "Développer mentalement les premiers termes permet d'éviter la plupart des erreurs de somme."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{30}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N13-D4",
    "serie": "D",
-   "theme": "Type épreuve anticipée — QCM",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(\\sum_{k=0}^{3}(2k+1)=\\)<\/span>",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Calculer <span class=\"arithmatex\">\\(\\displaystyle\\sum_{k=0}^{3}(2k+1)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(4\\)<\/span>",
-    "<span class=\"arithmatex\">\\(8\\)<\/span>",
-    "<span class=\"arithmatex\">\\(12\\)<\/span>",
-    "<span class=\"arithmatex\">\\(16\\)<\/span>"
-   ],
-   "bonne": 3,
-   "corrige": "<span class=\"arithmatex\">\\(1+3+5+7=16\\)<\/span>.",
-   "methode": "Développer mentalement les premiers termes permet d'éviter la plupart des erreurs de somme."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{16}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N13-D5",
    "serie": "D",
-   "theme": "Type épreuve anticipée — QCM",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(u_0=10\\)<\/span>, <span class=\"arithmatex\">\\(u_{n+1}=u_n+5\\)<\/span>. <span class=\"arithmatex\">\\(u_0+\\cdots+u_3=\\)<\/span>",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(u_0=10\\)<\/span> et <span class=\"arithmatex\">\\(u_{n+1}=u_n+5\\)<\/span>. Calculer <span class=\"arithmatex\">\\(u_0+u_1+u_2+u_3\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(25\\)<\/span>",
-    "<span class=\"arithmatex\">\\(40\\)<\/span>",
-    "<span class=\"arithmatex\">\\(70\\)<\/span>",
-    "<span class=\"arithmatex\">\\(100\\)<\/span>"
-   ],
-   "bonne": 2,
-   "corrige": "<span class=\"arithmatex\">\\(10+15+20+25=70\\)<\/span>.",
-   "methode": "Développer mentalement les premiers termes permet d'éviter la plupart des erreurs de somme."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{70}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N13-D6",
    "serie": "D",
-   "theme": "Type épreuve anticipée — QCM",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(100;120;144;\\ldots\\)<\/span>. Modèle :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Un modèle reproduit <span class=\"arithmatex\">\\(100;120;144\\)<\/span> par un même coefficient multiplicateur. Donner sa nature.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(arithmétique\\)<\/span>",
-    "<span class=\"arithmatex\">\\(géométrique\\)<\/span>",
-    "<span class=\"arithmatex\">\\(constant\\)<\/span>",
-    "<span class=\"arithmatex\">\\(impossible\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "On multiplie par <span class=\"arithmatex\">\\(1{,}2\\)<\/span>.",
-   "methode": "Développer mentalement les premiers termes permet d'éviter la plupart des erreurs de somme."
+   "choix": [],
+   "bonne": null,
+   "corrige": "Géométrique, de raison <span class=\"arithmatex\">\\(1{,}2\\)<\/span>.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]
 }

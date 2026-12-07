@@ -44,10 +44,10 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   },
   {
    "lettre": "D",
-   "theme": "",
-   "duree": "",
-   "consigne": "Choisir la seule réponse correcte. Aucune justification demandée.",
-   "qcm": true,
+   "theme": "Réponses courtes — type épreuve",
+   "duree": "6 min",
+   "consigne": "Écrire seulement le résultat demandé. Aucune justification attendue. Calculatrice interdite.",
+   "qcm": false,
    "figure": ""
   }
  ],
@@ -292,104 +292,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N22-D1",
    "serie": "D",
-   "theme": "",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(P_A(B)=\\)<\/span>",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(P(A)&gt;0\\)<\/span>. Exprimer <span class=\"arithmatex\">\\(P_A(B)\\)<\/span> à l'aide de <span class=\"arithmatex\">\\(P(A\\cap B)\\)<\/span> et <span class=\"arithmatex\">\\(P(A)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(\\dfrac{P(A)}{P(B)}\\)<\/span>",
-    "<span class=\"arithmatex\">\\(\\dfrac{P(A\\cap B)}{P(A)}\\)<\/span>",
-    "<span class=\"arithmatex\">\\(P(A)P(B)\\)<\/span>",
-    "<span class=\"arithmatex\">\\(P(A\\cup B)\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(\\dfrac{P(A\\cap B)}{P(A)}\\)<\/span>",
-   "methode": "Formule conditionnelle puis contrôle de cohérence. Sur un arbre : multiplier les chemins, additionner les cas."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{P_A(B)=\\dfrac{P(A\\cap B)}{P(A)}}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N22-D2",
    "serie": "D",
-   "theme": "",
-   "type": "qcm",
-   "enonce": "Si <span class=\"arithmatex\">\\(P(A)=0{,}4\\)<\/span>, <span class=\"arithmatex\">\\(P_A(B)=0{,}5\\)<\/span>, alors <span class=\"arithmatex\">\\(P(A\\cap B)=\\)<\/span>",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(P(A)=0{,}4\\)<\/span>, <span class=\"arithmatex\">\\(P_A(B)=0{,}5\\)<\/span>. Calculer <span class=\"arithmatex\">\\(P(A\\cap B)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(0{,}9\\)<\/span>",
-    "<span class=\"arithmatex\">\\(0{,}1\\)<\/span>",
-    "<span class=\"arithmatex\">\\(0{,}2\\)<\/span>",
-    "<span class=\"arithmatex\">\\(0{,}45\\)<\/span>"
-   ],
-   "bonne": 2,
-   "corrige": "car <span class=\"arithmatex\">\\(0{,}4\\times0{,}5=0{,}2\\)<\/span>.",
-   "methode": "Formule conditionnelle puis contrôle de cohérence. Sur un arbre : multiplier les chemins, additionner les cas."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{0{,}2}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N22-D3",
    "serie": "D",
-   "theme": "",
-   "type": "qcm",
-   "enonce": "Sur deux branches complémentaires <span class=\"arithmatex\">\\(B\\)<\/span> et <span class=\"arithmatex\">\\(\\overline B\\)<\/span>, les probabilités",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Sur les deux branches issues d'un même nœud, on lit <span class=\"arithmatex\">\\(B\\)<\/span> et <span class=\"arithmatex\">\\(\\overline B\\)<\/span>. Que vaut la somme des deux probabilités ?",
    "contexte": [],
-   "choix": [
-    "s'additionnent à <span class=\"arithmatex\">\\(1\\)<\/span>",
-    "se multiplient",
-    "sont égales",
-    "valent <span class=\"arithmatex\">\\(0\\)<\/span>"
-   ],
-   "bonne": 0,
-   "corrige": "s'additionnent à <span class=\"arithmatex\">\\(1\\)<\/span>",
-   "methode": "Formule conditionnelle puis contrôle de cohérence. Sur un arbre : multiplier les chemins, additionner les cas."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{1}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N22-D4",
    "serie": "D",
-   "theme": "",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(P(A\\cap B)\\)<\/span> se lit",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Lire <span class=\"arithmatex\">\\(P(A\\cap B)\\)<\/span> avec les mots « probabilité », « et ».",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(A\\)<\/span> ou <span class=\"arithmatex\">\\(B\\)<\/span>",
-    "<span class=\"arithmatex\">\\(A\\)<\/span> sachant <span class=\"arithmatex\">\\(B\\)<\/span>",
-    "<span class=\"arithmatex\">\\(A\\)<\/span> et <span class=\"arithmatex\">\\(B\\)<\/span>",
-    "ni <span class=\"arithmatex\">\\(A\\)<\/span> ni <span class=\"arithmatex\">\\(B\\)<\/span>"
-   ],
-   "bonne": 2,
-   "corrige": "<span class=\"arithmatex\">\\(A\\)<\/span> et <span class=\"arithmatex\">\\(B\\)<\/span>",
-   "methode": "Formule conditionnelle puis contrôle de cohérence. Sur un arbre : multiplier les chemins, additionner les cas."
+   "choix": [],
+   "bonne": null,
+   "corrige": "La probabilité que <span class=\"arithmatex\">\\(A\\)<\/span> et <span class=\"arithmatex\">\\(B\\)<\/span> se réalisent.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N22-D5",
    "serie": "D",
-   "theme": "",
-   "type": "qcm",
-   "enonce": "Si <span class=\"arithmatex\">\\(P(A\\cap B)=0{,}08\\)<\/span>, <span class=\"arithmatex\">\\(P(A)=0{,}2\\)<\/span>, alors <span class=\"arithmatex\">\\(P_A(B)=\\)<\/span>",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(P(A\\cap B)=0{,}08\\)<\/span>, <span class=\"arithmatex\">\\(P(A)=0{,}2\\)<\/span>. Calculer <span class=\"arithmatex\">\\(P_A(B)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(0{,}016\\)<\/span>",
-    "<span class=\"arithmatex\">\\(0{,}4\\)<\/span>",
-    "<span class=\"arithmatex\">\\(0{,}28\\)<\/span>",
-    "<span class=\"arithmatex\">\\(2{,}5\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "car <span class=\"arithmatex\">\\(0{,}08/0{,}2=0{,}4\\)<\/span>.",
-   "methode": "Formule conditionnelle puis contrôle de cohérence. Sur un arbre : multiplier les chemins, additionner les cas."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{0{,}4}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N22-D6",
    "serie": "D",
-   "theme": "",
-   "type": "qcm",
-   "enonce": "Les probabilités totales servent à calculer",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(A\\)<\/span> et <span class=\"arithmatex\">\\(\\overline A\\)<\/span> forment un système complet d'événements. Compléter : <span class=\"arithmatex\">\\(P(B)=P(A\\cap B)+\\ldots\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "une intersection",
-    "un complément",
-    "un événement par somme de cas",
-    "une moyenne"
-   ],
-   "bonne": 2,
-   "corrige": "un événement par somme de cas",
-   "methode": "Formule conditionnelle puis contrôle de cohérence. Sur un arbre : multiplier les chemins, additionner les cas."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{P(\\overline A\\cap B)}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]
 }

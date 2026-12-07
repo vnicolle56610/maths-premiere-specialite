@@ -118,40 +118,40 @@ description: "24 questions d'automatismes de Première spécialité (droites et 
     <div class="auto-methode"><strong>Méthode.</strong> Pour trouver une intersection, on résout une équation puis on calcule l'autre coordonnée.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Ne pas s'arrêter à <span class="arithmatex">\(x=2\)</span> si l'on demande un point.</div>
 
-## Série D — QCM : droites
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir la seule réponse correcte.
+**Consigne.** Écrire seulement le résultat demandé. Aucune justification attendue. Calculatrice interdite.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Un vecteur directeur de <span class="arithmatex">\(y=-4x+1\)</span> est<ol class="auto-choix" type="A"><li><span class="arithmatex">\((1;-4)\)</span></li><li><span class="arithmatex">\((-4;1)\)</span></li><li><span class="arithmatex">\((1;1)\)</span></li></ol></li>
-<li value="2">La droite <span class="arithmatex">\(2x+5=0\)</span> a pour équation<ol class="auto-choix" type="A"><li><span class="arithmatex">\(x=-\dfrac52\)</span></li><li><span class="arithmatex">\(y=-\dfrac52\)</span></li><li><span class="arithmatex">\(x=\dfrac52\)</span></li></ol></li>
-<li value="3"><span class="arithmatex">\(A(1;4)\)</span> est sur <span class="arithmatex">\(y=3x+1\)</span> ?<ol class="auto-choix" type="A"><li>oui</li><li>non</li><li>impossible à savoir</li></ol></li>
-<li value="4">Deux droites de coefficients directeurs <span class="arithmatex">\(5\)</span> et <span class="arithmatex">\(5\)</span> sont<ol class="auto-choix" type="A"><li>sécantes</li><li>parallèles</li><li>perpendiculaires</li></ol></li>
-<li value="5">Un vecteur normal à <span class="arithmatex">\(x+2y-3=0\)</span> est<ol class="auto-choix" type="A"><li><span class="arithmatex">\((1;2)\)</span></li><li><span class="arithmatex">\((2;-1)\)</span></li><li><span class="arithmatex">\((1;-3)\)</span></li></ol></li>
-<li value="6">La droite <span class="arithmatex">\(y=-2\)</span> est<ol class="auto-choix" type="A"><li>verticale</li><li>horizontale</li><li>oblique</li></ol></li>
+<li value="1">Donner les coordonnées d'un vecteur directeur de <span class="arithmatex">\(y=-4x+1\)</span>.</li>
+<li value="2">Écrire <span class="arithmatex">\(2x+5=0\)</span> sous la forme <span class="arithmatex">\(x=\ldots\)</span>.</li>
+<li value="3">Le point <span class="arithmatex">\(A(1;4)\)</span> appartient-il à la droite <span class="arithmatex">\(y=3x+1\)</span> ?</li>
+<li value="4">Deux droites ont pour coefficient directeur <span class="arithmatex">\(5\)</span>. Quelle est leur position relative ?</li>
+<li value="5">Donner les coordonnées d'un vecteur normal à <span class="arithmatex">\(x+2y-3=0\)</span>.</li>
+<li value="6">Donner les coordonnées d'un vecteur directeur de la droite <span class="arithmatex">\(y=-2\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Identifier d'abord la forme de l'équation.</li><li>Tester les propositions rapidement.</li><li>Distinguer vecteur normal et vecteur directeur.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Une droite <span class="arithmatex">\(x=a\)</span> est verticale.</li><li>Une droite <span class="arithmatex">\(y=b\)</span> est horizontale.</li></ul>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse A</strong> : Pour <span class="arithmatex">\(m=-4\)</span>, un vecteur directeur est <span class="arithmatex">\((1;-4)\)</span>.</li>
-    <li value="2"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\(2x+5=0 \Longleftrightarrow\)</span><wbr><span class="arithmatex">\( x=-\dfrac52\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\(3\times1+1=4\)</span>, donc oui.</li>
-    <li value="4"><strong class="auto-resultat">Réponse B</strong> : Même coefficient directeur : droites parallèles ou confondues.</li>
-    <li value="5"><strong class="auto-resultat">Réponse A</strong> : Pour <span class="arithmatex">\(x+2y-3=0\)</span>, un vecteur normal est <span class="arithmatex">\((1;2)\)</span>.</li>
-    <li value="6"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(y=-2\)</span> est horizontale.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{\vec u\left(\begin{smallmatrix}1\\-4\end{smallmatrix}\right)}\)</span></li>
+    <li value="2"><span class="arithmatex">\(\boxed{x=-\dfrac52}\)</span></li>
+    <li value="3">Oui.</li>
+    <li value="4">Parallèles, éventuellement confondues.</li>
+    <li value="5"><span class="arithmatex">\(\boxed{\vec n\left(\begin{smallmatrix}1\\2\end{smallmatrix}\right)}\)</span></li>
+    <li value="6"><span class="arithmatex">\(\boxed{\vec u\left(\begin{smallmatrix}1\\0\end{smallmatrix}\right)}\)</span></li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Le QCM se traite en repérant les invariants : coefficient directeur, point, vecteur normal.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Même coefficient directeur ne signifie pas forcément même droite.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

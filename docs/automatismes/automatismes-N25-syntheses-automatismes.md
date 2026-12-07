@@ -112,38 +112,40 @@ description: "24 questions d'automatismes de Première spécialité (synthèses 
     <div class="auto-methode"><strong>Méthode.</strong> Calculer, interpréter, conclure. Relier signe de la dérivée et variations.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Une conclusion de variation doit mentionner les intervalles.</div>
 
-## Série D — 
+## Série D — Réponses courtes : type épreuve
+
+<p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** QCM cumulatif type automatismes. Une seule réponse correcte.
+**Consigne.** Écrire seulement le résultat demandé. Aucune justification attendue. Calculatrice interdite.
 </div>
 
 <ol class="auto-questions">
-<li value="1"><span class="arithmatex">\((2x)^2=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(2x^2\)</span></li><li><span class="arithmatex">\(4x^2\)</span></li><li><span class="arithmatex">\(4x\)</span></li><li><span class="arithmatex">\(x^2+4\)</span></li></ol></li>
-<li value="2">La dérivée de <span class="arithmatex">\(\mathrm e^x+5x\)</span> est<ol class="auto-choix" type="A"><li><span class="arithmatex">\(\mathrm e^x+5\)</span></li><li><span class="arithmatex">\(\mathrm e^x\)</span></li><li><span class="arithmatex">\(x\mathrm e^{x-1}\)</span></li><li><span class="arithmatex">\(5\mathrm e^x\)</span></li></ol></li>
-<li value="3">Si <span class="arithmatex">\(P(A)=0{,}25\)</span>, alors <span class="arithmatex">\(P(\overline A)=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(0{,}25\)</span></li><li><span class="arithmatex">\(0{,}5\)</span></li><li><span class="arithmatex">\(0{,}75\)</span></li><li><span class="arithmatex">\(1{,}25\)</span></li></ol></li>
-<li value="4">Une suite arithmétique de raison <span class="arithmatex">\(-2\)</span> est<ol class="auto-choix" type="A"><li>croissante</li><li>décroissante</li><li>géométrique</li><li>constante</li></ol></li>
-<li value="5"><span class="arithmatex">\(\mathrm e^{3}/\mathrm e=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(\mathrm e^3\)</span></li><li><span class="arithmatex">\(\mathrm e^4\)</span></li><li><span class="arithmatex">\(\mathrm e^2\)</span></li><li><span class="arithmatex">\(3\)</span></li></ol></li>
-<li value="6">Si <span class="arithmatex">\(E(G)=-1{,}5\)</span>, le jeu est<ol class="auto-choix" type="A"><li>favorable au joueur</li><li>équilibré</li><li>défavorable au joueur</li><li>impossible</li></ol></li>
+<li value="1">Développer <span class="arithmatex">\((2x)^2\)</span>.</li>
+<li value="2"><span class="arithmatex">\(f(x)=e^x+5x\)</span>. Donner <span class="arithmatex">\(f'(x)\)</span>.</li>
+<li value="3"><span class="arithmatex">\(P(A)=0{,}25\)</span>. Calculer <span class="arithmatex">\(P(\overline A)\)</span>.</li>
+<li value="4">Donner le sens de variation d'une suite arithmétique de raison <span class="arithmatex">\(-2\)</span>.</li>
+<li value="5">Simplifier <span class="arithmatex">\(\dfrac{e^3}{e}\)</span>.</li>
+<li value="6"><span class="arithmatex">\(G\)</span> est le gain net du joueur et <span class="arithmatex">\(E(G)=-1{,}5\)</span>. Qualifier le jeu pour ce joueur.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Le QCM final mélange les thèmes.</li><li>Repérer la formule cachée avant de choisir.</li><li>Vérifier les ordres de grandeur.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Les puissances s'appliquent aussi aux coefficients.</li><li>Un signe négatif d'espérance a un sens.</li></ul>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(4x^2\)</span></li>
-    <li value="2"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\(\mathrm e^x+5\)</span></li>
-    <li value="3"><strong class="auto-resultat">Réponse C</strong> : <span class="arithmatex">\(0{,}75\)</span></li>
-    <li value="4"><strong class="auto-resultat">Réponse B</strong> : décroissante</li>
-    <li value="5"><strong class="auto-resultat">Réponse C</strong> : <span class="arithmatex">\(\mathrm e^2\)</span></li>
-    <li value="6"><strong class="auto-resultat">Réponse C</strong> : défavorable au joueur</li>
+    <li value="1"><span class="arithmatex">\(\boxed{4x^2}\)</span></li>
+    <li value="2"><span class="arithmatex">\(\boxed{f'(x)=e^x+5}\)</span></li>
+    <li value="3"><span class="arithmatex">\(\boxed{0{,}75}\)</span></li>
+    <li value="4">Strictement décroissante.</li>
+    <li value="5"><span class="arithmatex">\(\boxed{e^2}\)</span></li>
+    <li value="6">Défavorable.</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Dans un QCM cumulatif, identifier le chapitre n'est qu'une étape. Utiliser les réponses proposées pour vérifier la cohérence.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> La rapidité ne remplace pas le contrôle mathématique.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

@@ -118,40 +118,40 @@ description: "24 questions d'automatismes de Première spécialité (variations 
     <div class="auto-methode"><strong>Méthode.</strong> Sur un segment, comparer les valeurs aux points critiques et aux bornes.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> L'abscisse d'un extremum et la valeur de l'extremum sont deux nombres différents.</div>
 
-## Série D — Type épreuve anticipée : QCM
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 5 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir une seule réponse. Aucune justification n'est demandée.
+**Consigne.** Écrire seulement le résultat demandé. Aucune justification attendue. Calculatrice interdite.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Signe de <span class="arithmatex">\(f'\)</span> : <span class="arithmatex">\(+\)</span> puis <span class="arithmatex">\(-\)</span>. Extremum ?<ol class="auto-choix" type="A"><li>minimum ;</li><li>maximum ;</li><li>aucun ;</li><li>horizontal.</li></ol></li>
-<li value="2"><span class="arithmatex">\(f'(x)=x-5\)</span>. L'extremum possible est en :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(-5\)</span></li><li><span class="arithmatex">\(0\)</span></li><li><span class="arithmatex">\(5\)</span></li><li><span class="arithmatex">\(1\)</span></li></ol></li>
-<li value="3"><span class="arithmatex">\(f(x)=x^2+2x\)</span>. Le minimum sur <span class="arithmatex">\(\mathbb R\)</span> est atteint en :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(-2\)</span></li><li><span class="arithmatex">\(-1\)</span></li><li><span class="arithmatex">\(0\)</span></li><li><span class="arithmatex">\(1\)</span></li></ol></li>
-<li value="4">Si <span class="arithmatex">\(f'(x)&lt;0\)</span> sur un intervalle <span class="arithmatex">\(I\)</span>, alors <span class="arithmatex">\(f\)</span> est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(croissante\)</span></li><li><span class="arithmatex">\(décroissante\)</span></li><li><span class="arithmatex">\(constante\)</span></li><li><span class="arithmatex">\(positive\)</span></li></ol></li>
-<li value="5">Sur <span class="arithmatex">\([0;3]\)</span>, <span class="arithmatex">\(x^2\)</span> a pour maximum :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(0\)</span></li><li><span class="arithmatex">\(3\)</span></li><li><span class="arithmatex">\(6\)</span></li><li><span class="arithmatex">\(9\)</span></li></ol></li>
-<li value="6"><span class="arithmatex">\(f'(x)=3x^2\)</span>. Sur <span class="arithmatex">\(\mathbb R\)</span>, <span class="arithmatex">\(f\)</span> est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(décroissante\)</span></li><li><span class="arithmatex">\(croissante\)</span></li><li><span class="arithmatex">\(constante\)</span></li><li><span class="arithmatex">\(non définie\)</span></li></ol></li>
+<li value="1"><span class="arithmatex">\(f'\)</span> passe du signe <span class="arithmatex">\(+\)</span> au signe <span class="arithmatex">\(-\)</span> en <span class="arithmatex">\(a\)</span>. Quel extremum <span class="arithmatex">\(f\)</span> admet-elle en <span class="arithmatex">\(a\)</span> ?</li>
+<li value="2"><span class="arithmatex">\(f'(x)=x-5\)</span>. Pour quelle valeur de <span class="arithmatex">\(x\)</span> a-t-on <span class="arithmatex">\(f'(x)=0\)</span> ?</li>
+<li value="3"><span class="arithmatex">\(f(x)=x^2+2x\)</span>. Pour quelle valeur de <span class="arithmatex">\(x\)</span> son minimum est-il atteint ?</li>
+<li value="4"><span class="arithmatex">\(f'(x)&lt;0\)</span> sur un intervalle <span class="arithmatex">\(I\)</span>. Donner le sens de variation de <span class="arithmatex">\(f\)</span> sur <span class="arithmatex">\(I\)</span>.</li>
+<li value="5">Donner le maximum de <span class="arithmatex">\(x\mapsto x^2\)</span> sur <span class="arithmatex">\([0;3]\)</span>.</li>
+<li value="6"><span class="arithmatex">\(f'(x)=3x^2\)</span> sur <span class="arithmatex">\(\mathbb R\)</span>. Donner le sens de variation de <span class="arithmatex">\(f\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Lier signe de <span class="arithmatex">\(f'\)</span> et variation de <span class="arithmatex">\(f\)</span>.</li><li>Un changement <span class="arithmatex">\(+\)</span> vers <span class="arithmatex">\(-\)</span> donne un maximum.</li><li>Sur un segment, comparer les bornes.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Le signe de <span class="arithmatex">\(f'\)</span> ne donne pas le signe de <span class="arithmatex">\(f\)</span>.</li><li>Un QCM peut se traiter par élimination.</li></ul>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : La fonction croît puis décroît : maximum.</li>
-    <li value="2"><strong class="auto-resultat">Réponse C</strong> : <span class="arithmatex">\(x-5=0\iff x=5\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(x^2+2x=(x+1)^2-1\)</span>.</li>
-    <li value="4"><strong class="auto-resultat">Réponse B</strong> : Si <span class="arithmatex">\(f'&lt;0\)</span>, alors <span class="arithmatex">\(f\)</span> décroît.</li>
-    <li value="5"><strong class="auto-resultat">Réponse D</strong> : Sur <span class="arithmatex">\([0;3]\)</span>, <span class="arithmatex">\(x^2\)</span> est croissante et <span class="arithmatex">\(3^2=9\)</span>.</li>
-    <li value="6"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(3x^2\geq0\)</span> et ne s'annule qu'en <span class="arithmatex">\(0\)</span>.</li>
+    <li value="1">Un maximum local.</li>
+    <li value="2"><span class="arithmatex">\(\boxed{x=5}\)</span></li>
+    <li value="3"><span class="arithmatex">\(\boxed{x=-1}\)</span></li>
+    <li value="4">Strictement décroissante sur <span class="arithmatex">\(I\)</span>.</li>
+    <li value="5"><span class="arithmatex">\(\boxed{9}\)</span></li>
+    <li value="6">Croissante sur <span class="arithmatex">\(\mathbb R\)</span> (et même strictement).</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Les variations se lisent sur le signe de <span class="arithmatex">\(f'\)</span>. Pour un extremum, préciser l'abscisse et la valeur lorsque c'est demandé.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> La proposition choisie doit répondre exactement à la question posée.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

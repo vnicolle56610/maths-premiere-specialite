@@ -118,38 +118,38 @@ description: "23 questions d'automatismes de Première spécialité (géométrie
     <div class="auto-methode"><strong>Méthode.</strong> Dans une configuration, identifier d'abord l'objet : droite, cercle, intersection ou projection.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Le résultat doit satisfaire toutes les équations utilisées.</div>
 
-## Série D — QCM : Géométrie repérée
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir la bonne réponse. Une seule réponse est correcte.
+**Consigne.** Écrire seulement le résultat demandé. Aucune justification attendue. Calculatrice interdite.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Le centre du cercle <span class="arithmatex">\((x+2)^2+(y-5)^2=16\)</span> est<ol class="auto-choix" type="A"><li><span class="arithmatex">\((2;-5)\)</span></li><li><span class="arithmatex">\((-2;5)\)</span></li><li><span class="arithmatex">\((-2;-5)\)</span></li></ol></li>
-<li value="2">Un vecteur normal à <span class="arithmatex">\(4x+y-1=0\)</span> est<ol class="auto-choix" type="A"><li><span class="arithmatex">\((4;1)\)</span></li><li><span class="arithmatex">\((1;-4)\)</span></li><li><span class="arithmatex">\((4;-1)\)</span></li></ol></li>
-<li value="3">La droite <span class="arithmatex">\(x=3\)</span> est<ol class="auto-choix" type="A"><li>horizontale</li><li>verticale</li><li>oblique</li></ol></li>
-<li value="4">Le milieu de <span class="arithmatex">\(A(2;-1)\)</span> et <span class="arithmatex">\(B(6;5)\)</span> est<ol class="auto-choix" type="A"><li><span class="arithmatex">\((4;2)\)</span></li><li><span class="arithmatex">\((8;4)\)</span></li><li><span class="arithmatex">\((2;3)\)</span></li></ol></li>
-<li value="5">Si deux droites de coefficients directeurs <span class="arithmatex">\(2\)</span> et <span class="arithmatex">\(-\dfrac12\)</span> se coupent, elles sont<ol class="auto-choix" type="A"><li>parallèles</li><li>perpendiculaires</li><li>confondues</li></ol></li>
+<li value="1">Donner le centre du cercle <span class="arithmatex">\((x+2)^2+(y-5)^2=16\)</span>.</li>
+<li value="2">Donner un vecteur normal à <span class="arithmatex">\(4x+y-1=0\)</span>.</li>
+<li value="3">Donner les coordonnées d'un vecteur directeur de la droite <span class="arithmatex">\(x=3\)</span>.</li>
+<li value="4">Donner les coordonnées du milieu <span class="arithmatex">\(I\)</span> de <span class="arithmatex">\([AB]\)</span>, avec <span class="arithmatex">\(A(2;-1)\)</span> et <span class="arithmatex">\(B(6;5)\)</span>.</li>
+<li value="5">Dans un repère orthonormé, deux droites ont pour coefficients directeurs <span class="arithmatex">\(2\)</span> et <span class="arithmatex">\(-\dfrac12\)</span>. Quelle est leur position relative ?</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Lire les signes dans l'équation du cercle.</li><li>Pour <span class="arithmatex">\(ax+by+c=0\)</span>, le normal est <span class="arithmatex">\((a;b)\)</span>.</li><li>Produit des pentes <span class="arithmatex">\(-1\)</span> : perpendicularité.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li><span class="arithmatex">\(x=3\)</span> impose l'abscisse, pas l'ordonnée.</li><li>Le milieu utilise deux moyennes.</li></ul>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\((x+2)^2=(x-(-2))^2\)</span> et <span class="arithmatex">\((y-5)^2\)</span>.</li>
-    <li value="2"><strong class="auto-resultat">Réponse A</strong> : Pour <span class="arithmatex">\(ax+by+c=0\)</span>, un normal est <span class="arithmatex">\((a;b)\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(x=3\)</span> est une droite verticale.</li>
-    <li value="4"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\(\left(\dfrac{2+6}{2};\dfrac{-1+5}{2}\right)=\)</span><wbr><span class="arithmatex">\((4;2)\)</span>.</li>
-    <li value="5"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(2\times\left(-\dfrac12\right)=\)</span><wbr><span class="arithmatex">\(-1\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{\Omega(-2;5)}\)</span></li>
+    <li value="2"><span class="arithmatex">\(\boxed{\vec n\left(\begin{smallmatrix}4\\1\end{smallmatrix}\right)}\)</span></li>
+    <li value="3"><span class="arithmatex">\(\boxed{\vec u\left(\begin{smallmatrix}0\\1\end{smallmatrix}\right)}\)</span></li>
+    <li value="4"><span class="arithmatex">\(\boxed{I(4;2)}\)</span></li>
+    <li value="5">Perpendiculaires.</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Les questions courtes de repérage exigent surtout une lecture très précise des signes.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Ne pas transformer une droite verticale en équation réduite.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

@@ -44,10 +44,10 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   },
   {
    "lettre": "D",
-   "theme": "QCM cumulatif N01, N02 et N05",
+   "theme": "Réponses courtes — type épreuve",
    "duree": "7 min",
-   "consigne": "Pour chaque question, choisir une seule réponse. Aucune justification n'est demandée.",
-   "qcm": true,
+   "consigne": "Donner le résultat, sans justification.",
+   "qcm": false,
    "figure": ""
   }
  ],
@@ -277,98 +277,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N05-D1",
    "serie": "D",
-   "theme": "QCM cumulatif N01, N02 et N05",
-   "type": "qcm",
-   "enonce": "Sommet de <span class=\"arithmatex\">\\(x\\mapsto-2(x-3)^2+4\\)<\/span> :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Donner le sommet de la parabole <span class=\"arithmatex\">\\(y=-2(x-3)^2+4\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\((3;4)\\)<\/span>",
-    "<span class=\"arithmatex\">\\((-3;4)\\)<\/span>",
-    "<span class=\"arithmatex\">\\((3;-4)\\)<\/span>"
-   ],
-   "bonne": 0,
-   "corrige": "<span class=\"arithmatex\">\\(S(3;4)\\)<\/span>.",
-   "methode": "Lire les paramètres avant de calculer. Pour compléter un carré, développer mentalement les réponses proposées."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{S(3;4)}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N05-D2",
    "serie": "D",
-   "theme": "QCM cumulatif N01, N02 et N05",
-   "type": "qcm",
-   "enonce": "Extremum de <span class=\"arithmatex\">\\(x\\mapsto3(x+1)^2-5\\)<\/span> :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Donner la nature et la valeur de l'extremum de <span class=\"arithmatex\">\\(x\\mapsto3(x+1)^2-5\\)<\/span> sur <span class=\"arithmatex\">\\(\\mathbb R\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(\\max 3\\)<\/span>",
-    "<span class=\"arithmatex\">\\(\\min -5\\)<\/span>",
-    "<span class=\"arithmatex\">\\(\\min 3\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(a&gt;0\\)<\/span>, donc minimum <span class=\"arithmatex\">\\(-5\\)<\/span>.",
-   "methode": "Lire les paramètres avant de calculer. Pour compléter un carré, développer mentalement les réponses proposées."
+   "choix": [],
+   "bonne": null,
+   "corrige": "Un minimum égal à <span class=\"arithmatex\">\\(-5\\)<\/span>.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N05-D3",
    "serie": "D",
-   "theme": "QCM cumulatif N01, N02 et N05",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(x^2+4x+1=\\)<\/span>",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Écrire <span class=\"arithmatex\">\\(x^2+4x+1\\)<\/span> sous forme canonique.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\((x+2)^2-3\\)<\/span>",
-    "<span class=\"arithmatex\">\\((x+2)^2+1\\)<\/span>",
-    "<span class=\"arithmatex\">\\((x-2)^2-3\\)<\/span>"
-   ],
-   "bonne": 0,
-   "corrige": "<span class=\"arithmatex\">\\(x^2+4x+1=(x+2)^2-3\\)<\/span>.",
-   "methode": "Lire les paramètres avant de calculer. Pour compléter un carré, développer mentalement les réponses proposées."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{(x+2)^2-3}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N05-D4",
    "serie": "D",
-   "theme": "QCM cumulatif N01, N02 et N05",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(x\\in]-2;6]\\)<\/span> :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Traduire <span class=\"arithmatex\">\\(x\\in]-2;6]\\)<\/span> par deux inégalités.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(-2\\leq x&lt;6\\)<\/span>",
-    "<span class=\"arithmatex\">\\(-2&lt;x\\leq6\\)<\/span>",
-    "<span class=\"arithmatex\">\\(-2&lt;x&lt;6\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(x\\in]-2;6]\\Longleftrightarrow\\)<\/span><wbr><span class=\"arithmatex\">\\(-2&lt;x\\leq6\\)<\/span>.",
-   "methode": "Lire les paramètres avant de calculer. Pour compléter un carré, développer mentalement les réponses proposées."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{-2&lt;x\\leq6}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N05-D5",
    "serie": "D",
-   "theme": "QCM cumulatif N01, N02 et N05",
-   "type": "qcm",
-   "enonce": "Si <span class=\"arithmatex\">\\(x=3\\)<\/span>, alors <span class=\"arithmatex\">\\(x^2=9\\)<\/span> :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "L'implication <span class=\"arithmatex\">\\(x=3\\Rightarrow x^2=9\\)<\/span> est-elle vraie ou fausse ?",
    "contexte": [],
-   "choix": [
-    "vrai",
-    "faux",
-    "indécidable"
-   ],
-   "bonne": 0,
-   "corrige": "<span class=\"arithmatex\">\\(3^2=9\\)<\/span>.",
-   "methode": "Lire les paramètres avant de calculer. Pour compléter un carré, développer mentalement les réponses proposées."
+   "choix": [],
+   "bonne": null,
+   "corrige": "Vraie.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N05-D6",
    "serie": "D",
-   "theme": "QCM cumulatif N01, N02 et N05",
-   "type": "qcm",
-   "enonce": "Axe de <span class=\"arithmatex\">\\(x\\mapsto(x+5)^2-7\\)<\/span> :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Donner l'axe de symétrie de <span class=\"arithmatex\">\\(y=(x+5)^2-7\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(x=5\\)<\/span>",
-    "<span class=\"arithmatex\">\\(x=-5\\)<\/span>",
-    "<span class=\"arithmatex\">\\(y=-7\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(x+5=x-(-5)\\)<\/span>, donc <span class=\"arithmatex\">\\(x=-5\\)<\/span>.",
-   "methode": "Lire les paramètres avant de calculer. Pour compléter un carré, développer mentalement les réponses proposées."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x=-5}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]
 }

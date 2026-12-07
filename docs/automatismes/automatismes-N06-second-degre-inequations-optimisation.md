@@ -118,40 +118,40 @@ description: "24 questions d'automatismes de Première spécialité (second degr
     <div class="auto-methode"><strong>Méthode.</strong> Variable, domaine, modèle, forme canonique pour l'extremum, forme factorisée pour les seuils.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Une réponse d'optimisation doit mentionner l'unité et les dimensions dans le problème complet.</div>
 
-## Série D — QCM cumulatif N01, N02, N05 et N06
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir une seule réponse.
+**Consigne.** Donner le résultat, sans justification.
 </div>
 
 <ol class="auto-questions">
-<li value="1"><span class="arithmatex">\((x-2)(x-7)\geqslant0\)</span> :<ol class="auto-choix" type="A"><li><span class="arithmatex">\([2;7]\)</span></li><li><span class="arithmatex">\(]-\infty;2]\cup[7;+\infty[\)</span></li><li><span class="arithmatex">\(]2;7[\)</span></li></ol></li>
-<li value="2">Maximum de <span class="arithmatex">\(-2(x-3)^2+8\)</span> :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(-2\)</span></li><li><span class="arithmatex">\(3\)</span></li><li><span class="arithmatex">\(8\)</span></li></ol></li>
-<li value="3">Si <span class="arithmatex">\(\Delta&lt;0\)</span> et <span class="arithmatex">\(a&lt;0\)</span>, le trinôme est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(&gt;0\)</span></li><li><span class="arithmatex">\(&lt;0\)</span></li><li>variable</li></ol></li>
-<li value="4"><span class="arithmatex">\(f\leqslant g\)</span> équivaut à :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(f-g\leqslant0\)</span></li><li><span class="arithmatex">\(f+g\leqslant0\)</span></li><li><span class="arithmatex">\(f-g\geqslant0\)</span></li></ol></li>
-<li value="5">Domaine de <span class="arithmatex">\(x(20-2x)\)</span> pour deux longueurs positives :<ol class="auto-choix" type="A"><li><span class="arithmatex">\([0;10]\)</span></li><li><span class="arithmatex">\(]0;10[\)</span></li><li><span class="arithmatex">\(\mathbb R\)</span></li></ol></li>
-<li value="6"><span class="arithmatex">\((x-1)^2&gt;0\)</span> :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(\mathbb R\)</span></li><li><span class="arithmatex">\(\mathbb R\setminus\{1\}\)</span></li><li><span class="arithmatex">\(\varnothing\)</span></li></ol></li>
+<li value="1">Résoudre <span class="arithmatex">\((x-2)(x-7)\geq0\)</span>.</li>
+<li value="2">Donner le maximum de <span class="arithmatex">\(x\mapsto-2(x-3)^2+8\)</span> sur <span class="arithmatex">\(\mathbb R\)</span>.</li>
+<li value="3">Un trinôme vérifie <span class="arithmatex">\(\Delta&lt;0\)</span> et <span class="arithmatex">\(a&lt;0\)</span>. Donner son signe sur <span class="arithmatex">\(\mathbb R\)</span>.</li>
+<li value="4">Compléter : <span class="arithmatex">\(f(x)\leq g(x)\Longleftrightarrow\)</span><wbr><span class="arithmatex">\( f(x)-g(x)\ldots0\)</span>.</li>
+<li value="5">Donner les valeurs de <span class="arithmatex">\(x\)</span> pour lesquelles les longueurs <span class="arithmatex">\(x\)</span> et <span class="arithmatex">\(20-2x\)</span> sont strictement positives.</li>
+<li value="6">Résoudre <span class="arithmatex">\((x-1)^2&gt;0\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Lire le symbole avant les crochets.</li><li>Contrôler domaine et signe de <span class="arithmatex">\(a\)</span>.</li><li>Éliminer les réponses incompatibles.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Une racine double est exclue pour une inégalité stricte.</li><li>Une longueur nulle ne construit pas un rectangle.</li></ul>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : Signe positif à l'extérieur.</li>
-    <li value="2"><strong class="auto-resultat">Réponse C</strong> : Le maximum vaut <span class="arithmatex">\(8\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse B</strong> : Le trinôme garde le signe négatif de <span class="arithmatex">\(a\)</span>.</li>
-    <li value="4"><strong class="auto-resultat">Réponse A</strong> : On étudie <span class="arithmatex">\(f-g\)</span>.</li>
-    <li value="5"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(x&gt;0\)</span> et <span class="arithmatex">\(20-2x&gt;0\)</span>.</li>
-    <li value="6"><strong class="auto-resultat">Réponse B</strong> : Le carré s'annule seulement en <span class="arithmatex">\(1\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{\mathscr S=]-\infty;2]\cup[7;+\infty[}\)</span></li>
+    <li value="2"><span class="arithmatex">\(\boxed{8}\)</span></li>
+    <li value="3">Strictement négatif.</li>
+    <li value="4"><span class="arithmatex">\(\boxed{f(x)-g(x)\leq0}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{x\in]0;10[}\)</span></li>
+    <li value="6"><span class="arithmatex">\(\boxed{\mathscr S=\mathbb R\setminus\{1\}}\)</span></li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Le QCM vérifie des réflexes : signe, forme canonique, comparaison, domaine et inégalité stricte.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Une réponse rapide reste contrôlée par une propriété précise.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

@@ -112,38 +112,40 @@ description: "24 questions d'automatismes de Première spécialité (variables a
     <div class="auto-methode"><strong>Méthode.</strong> Identifier d'abord les valeurs possibles du gain algébrique. Calculer l'espérance pour juger le jeu.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Un jeu peut être souvent perdant mais favorable en moyenne.</div>
 
-## Série D — 
+## Série D — Réponses courtes : type épreuve
+
+<p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir rapidement la bonne réponse. Une seule réponse correcte.
+**Consigne.** Écrire seulement le résultat demandé. Aucune justification attendue. Calculatrice interdite.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Une loi de probabilité doit avoir une somme de probabilités égale à<ol class="auto-choix" type="A"><li><span class="arithmatex">\(0\)</span></li><li><span class="arithmatex">\(1\)</span></li><li><span class="arithmatex">\(100\)</span></li><li><span class="arithmatex">\(E(X)\)</span></li></ol></li>
-<li value="2">Si <span class="arithmatex">\(X\)</span> vaut <span class="arithmatex">\(2\)</span> avec probabilité <span class="arithmatex">\(0{,}3\)</span> et <span class="arithmatex">\(5\)</span> avec probabilité <span class="arithmatex">\(0{,}7\)</span>, <span class="arithmatex">\(E(X)=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(3{,}5\)</span></li><li><span class="arithmatex">\(4{,}1\)</span></li><li><span class="arithmatex">\(7\)</span></li><li><span class="arithmatex">\(0{,}21\)</span></li></ol></li>
-<li value="3">La formule de la variance est<ol class="auto-choix" type="A"><li><span class="arithmatex">\(E(X^2)-E(X)^2\)</span></li><li><span class="arithmatex">\(E(X)^2-E(X^2)\)</span></li><li><span class="arithmatex">\(E(X^2)\)</span></li><li><span class="arithmatex">\(\sqrt{E(X)}\)</span></li></ol></li>
-<li value="4">Un jeu est favorable au joueur si<ol class="auto-choix" type="A"><li><span class="arithmatex">\(E(G)&lt;0\)</span></li><li><span class="arithmatex">\(E(G)=0\)</span></li><li><span class="arithmatex">\(E(G)&gt;0\)</span></li><li><span class="arithmatex">\(P(G&gt;0)=1\)</span></li></ol></li>
-<li value="5">L'écart type est<ol class="auto-choix" type="A"><li>la variance</li><li>la racine carrée de la variance</li><li>l'espérance</li><li>une probabilité</li></ol></li>
-<li value="6">Si <span class="arithmatex">\(V(X)=0\)</span>, alors <span class="arithmatex">\(X\)</span> est<ol class="auto-choix" type="A"><li>toujours dispersée</li><li>constante presque sûrement</li><li>négative</li><li>impossible</li></ol></li>
+<li value="1">Quelle doit être la somme des probabilités d'une loi de probabilité finie ?</li>
+<li value="2"><span class="arithmatex">\(X\)</span> vaut <span class="arithmatex">\(2\)</span> avec probabilité <span class="arithmatex">\(0{,}3\)</span> et <span class="arithmatex">\(5\)</span> avec probabilité <span class="arithmatex">\(0{,}7\)</span>. Calculer <span class="arithmatex">\(E(X)\)</span>.</li>
+<li value="3">Exprimer <span class="arithmatex">\(V(X)\)</span> à l'aide de <span class="arithmatex">\(E(X^2)\)</span> et de <span class="arithmatex">\(E(X)\)</span>.</li>
+<li value="4">Quelle condition sur <span class="arithmatex">\(E(G)\)</span> rend un jeu favorable au joueur, <span class="arithmatex">\(G\)</span> étant son gain net ?</li>
+<li value="5">Exprimer l'écart type <span class="arithmatex">\(\sigma(X)\)</span> à l'aide de <span class="arithmatex">\(V(X)\)</span>.</li>
+<li value="6">Une variable aléatoire finie vérifie <span class="arithmatex">\(V(X)=0\)</span>. Que peut-on dire de ses valeurs de probabilité non nulle ?</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Un QCM de variables aléatoires teste surtout les formules.</li><li>Identifier la grandeur : probabilité, espérance ou dispersion.</li><li>Contrôler l'unité : variance et écart type ne sont pas identiques.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>L'espérance peut ne pas être une valeur possible.</li><li>La variance ne peut pas être négative.</li></ul>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(1\)</span></li>
-    <li value="2"><strong class="auto-resultat">Réponse B</strong> : car <span class="arithmatex">\(2\times0{,}3+5\times0{,}7=\)</span><wbr><span class="arithmatex">\(4{,}1\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\(E(X^2)-E(X)^2\)</span></li>
-    <li value="4"><strong class="auto-resultat">Réponse C</strong> : <span class="arithmatex">\(E(G)&gt;0\)</span></li>
-    <li value="5"><strong class="auto-resultat">Réponse B</strong> : la racine carrée de la variance</li>
-    <li value="6"><strong class="auto-resultat">Réponse B</strong> : constante presque sûrement</li>
+    <li value="1"><span class="arithmatex">\(\boxed{1}\)</span></li>
+    <li value="2"><span class="arithmatex">\(\boxed{E(X)=4{,}1}\)</span></li>
+    <li value="3"><span class="arithmatex">\(\boxed{V(X)=E(X^2)-[E(X)]^2}\)</span></li>
+    <li value="4"><span class="arithmatex">\(\boxed{E(G)&gt;0}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{\sigma(X)=\sqrt{V(X)}}\)</span></li>
+    <li value="6">Elles sont toutes égales.</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Mémoriser la chaîne : loi <span class="arithmatex">\(\to\)</span> espérance <span class="arithmatex">\(\to\)</span> variance <span class="arithmatex">\(\to\)</span> écart type. Écarter toute variance négative.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Une espérance ne dit pas toute la dispersion.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

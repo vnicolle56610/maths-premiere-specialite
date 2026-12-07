@@ -44,10 +44,10 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   },
   {
    "lettre": "D",
-   "theme": "Type épreuve anticipée — QCM",
+   "theme": "Réponses courtes — type épreuve",
    "duree": "5 min",
-   "consigne": "Choisir une seule réponse. Aucune justification n'est demandée.",
-   "qcm": true,
+   "consigne": "Écrire seulement le résultat demandé. Aucune justification attendue. Calculatrice interdite.",
+   "qcm": false,
    "figure": ""
   }
  ],
@@ -277,108 +277,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N10-D1",
    "serie": "D",
-   "theme": "Type épreuve anticipée — QCM",
-   "type": "qcm",
-   "enonce": "Signe de <span class=\"arithmatex\">\\(f'\\)<\/span> : <span class=\"arithmatex\">\\(+\\)<\/span> puis <span class=\"arithmatex\">\\(-\\)<\/span>. Extremum ?",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(f'\\)<\/span> passe du signe <span class=\"arithmatex\">\\(+\\)<\/span> au signe <span class=\"arithmatex\">\\(-\\)<\/span> en <span class=\"arithmatex\">\\(a\\)<\/span>. Quel extremum <span class=\"arithmatex\">\\(f\\)<\/span> admet-elle en <span class=\"arithmatex\">\\(a\\)<\/span> ?",
    "contexte": [],
-   "choix": [
-    "minimum ;",
-    "maximum ;",
-    "aucun ;",
-    "horizontal."
-   ],
-   "bonne": 1,
-   "corrige": "La fonction croît puis décroît : maximum.",
-   "methode": "Les variations se lisent sur le signe de <span class=\"arithmatex\">\\(f'\\)<\/span>. Pour un extremum, préciser l'abscisse et la valeur lorsque c'est demandé."
+   "choix": [],
+   "bonne": null,
+   "corrige": "Un maximum local.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N10-D2",
    "serie": "D",
-   "theme": "Type épreuve anticipée — QCM",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(f'(x)=x-5\\)<\/span>. L'extremum possible est en :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(f'(x)=x-5\\)<\/span>. Pour quelle valeur de <span class=\"arithmatex\">\\(x\\)<\/span> a-t-on <span class=\"arithmatex\">\\(f'(x)=0\\)<\/span> ?",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(-5\\)<\/span>",
-    "<span class=\"arithmatex\">\\(0\\)<\/span>",
-    "<span class=\"arithmatex\">\\(5\\)<\/span>",
-    "<span class=\"arithmatex\">\\(1\\)<\/span>"
-   ],
-   "bonne": 2,
-   "corrige": "<span class=\"arithmatex\">\\(x-5=0\\iff x=5\\)<\/span>.",
-   "methode": "Les variations se lisent sur le signe de <span class=\"arithmatex\">\\(f'\\)<\/span>. Pour un extremum, préciser l'abscisse et la valeur lorsque c'est demandé."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x=5}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N10-D3",
    "serie": "D",
-   "theme": "Type épreuve anticipée — QCM",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(f(x)=x^2+2x\\)<\/span>. Le minimum sur <span class=\"arithmatex\">\\(\\mathbb R\\)<\/span> est atteint en :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(f(x)=x^2+2x\\)<\/span>. Pour quelle valeur de <span class=\"arithmatex\">\\(x\\)<\/span> son minimum est-il atteint ?",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(-2\\)<\/span>",
-    "<span class=\"arithmatex\">\\(-1\\)<\/span>",
-    "<span class=\"arithmatex\">\\(0\\)<\/span>",
-    "<span class=\"arithmatex\">\\(1\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(x^2+2x=(x+1)^2-1\\)<\/span>.",
-   "methode": "Les variations se lisent sur le signe de <span class=\"arithmatex\">\\(f'\\)<\/span>. Pour un extremum, préciser l'abscisse et la valeur lorsque c'est demandé."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x=-1}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N10-D4",
    "serie": "D",
-   "theme": "Type épreuve anticipée — QCM",
-   "type": "qcm",
-   "enonce": "Si <span class=\"arithmatex\">\\(f'(x)&lt;0\\)<\/span> sur un intervalle <span class=\"arithmatex\">\\(I\\)<\/span>, alors <span class=\"arithmatex\">\\(f\\)<\/span> est :",
-   "contexte": [
-    "<strong>Q3.<\/strong> <span class=\"arithmatex\">\\(f(x)=x^2+2x\\)<\/span>. Le minimum sur <span class=\"arithmatex\">\\(\\mathbb R\\)<\/span> est atteint en :"
-   ],
-   "choix": [
-    "<span class=\"arithmatex\">\\(croissante\\)<\/span>",
-    "<span class=\"arithmatex\">\\(décroissante\\)<\/span>",
-    "<span class=\"arithmatex\">\\(constante\\)<\/span>",
-    "<span class=\"arithmatex\">\\(positive\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "Si <span class=\"arithmatex\">\\(f'&lt;0\\)<\/span>, alors <span class=\"arithmatex\">\\(f\\)<\/span> décroît.",
-   "methode": "Les variations se lisent sur le signe de <span class=\"arithmatex\">\\(f'\\)<\/span>. Pour un extremum, préciser l'abscisse et la valeur lorsque c'est demandé."
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(f'(x)&lt;0\\)<\/span> sur un intervalle <span class=\"arithmatex\">\\(I\\)<\/span>. Donner le sens de variation de <span class=\"arithmatex\">\\(f\\)<\/span> sur <span class=\"arithmatex\">\\(I\\)<\/span>.",
+   "contexte": [],
+   "choix": [],
+   "bonne": null,
+   "corrige": "Strictement décroissante sur <span class=\"arithmatex\">\\(I\\)<\/span>.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N10-D5",
    "serie": "D",
-   "theme": "Type épreuve anticipée — QCM",
-   "type": "qcm",
-   "enonce": "Sur <span class=\"arithmatex\">\\([0;3]\\)<\/span>, <span class=\"arithmatex\">\\(x^2\\)<\/span> a pour maximum :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Donner le maximum de <span class=\"arithmatex\">\\(x\\mapsto x^2\\)<\/span> sur <span class=\"arithmatex\">\\([0;3]\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(0\\)<\/span>",
-    "<span class=\"arithmatex\">\\(3\\)<\/span>",
-    "<span class=\"arithmatex\">\\(6\\)<\/span>",
-    "<span class=\"arithmatex\">\\(9\\)<\/span>"
-   ],
-   "bonne": 3,
-   "corrige": "Sur <span class=\"arithmatex\">\\([0;3]\\)<\/span>, <span class=\"arithmatex\">\\(x^2\\)<\/span> est croissante et <span class=\"arithmatex\">\\(3^2=9\\)<\/span>.",
-   "methode": "Les variations se lisent sur le signe de <span class=\"arithmatex\">\\(f'\\)<\/span>. Pour un extremum, préciser l'abscisse et la valeur lorsque c'est demandé."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{9}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N10-D6",
    "serie": "D",
-   "theme": "Type épreuve anticipée — QCM",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(f'(x)=3x^2\\)<\/span>. Sur <span class=\"arithmatex\">\\(\\mathbb R\\)<\/span>, <span class=\"arithmatex\">\\(f\\)<\/span> est :",
-   "contexte": [
-    "<strong>Q3.<\/strong> <span class=\"arithmatex\">\\(f(x)=x^2+2x\\)<\/span>. Le minimum sur <span class=\"arithmatex\">\\(\\mathbb R\\)<\/span> est atteint en :"
-   ],
-   "choix": [
-    "<span class=\"arithmatex\">\\(décroissante\\)<\/span>",
-    "<span class=\"arithmatex\">\\(croissante\\)<\/span>",
-    "<span class=\"arithmatex\">\\(constante\\)<\/span>",
-    "<span class=\"arithmatex\">\\(non définie\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(3x^2\\geq0\\)<\/span> et ne s'annule qu'en <span class=\"arithmatex\">\\(0\\)<\/span>.",
-   "methode": "Les variations se lisent sur le signe de <span class=\"arithmatex\">\\(f'\\)<\/span>. Pour un extremum, préciser l'abscisse et la valeur lorsque c'est demandé."
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(f'(x)=3x^2\\)<\/span> sur <span class=\"arithmatex\">\\(\\mathbb R\\)<\/span>. Donner le sens de variation de <span class=\"arithmatex\">\\(f\\)<\/span>.",
+   "contexte": [],
+   "choix": [],
+   "bonne": null,
+   "corrige": "Croissante sur <span class=\"arithmatex\">\\(\\mathbb R\\)<\/span> (et même strictement).",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]
 }

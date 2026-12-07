@@ -44,10 +44,10 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   },
   {
    "lettre": "D",
-   "theme": "Type épreuve anticipée — QCM",
+   "theme": "Réponses courtes — type épreuve",
    "duree": "5 min",
-   "consigne": "Choisir une seule réponse. Aucune justification n'est demandée.",
-   "qcm": true,
+   "consigne": "Écrire seulement le résultat demandé. Aucune justification attendue. Calculatrice interdite.",
+   "qcm": false,
    "figure": ""
   }
  ],
@@ -286,104 +286,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N08-D1",
    "serie": "D",
-   "theme": "Type épreuve anticipée — QCM",
-   "type": "qcm",
-   "enonce": "Tangente en <span class=\"arithmatex\">\\(a\\)<\/span>, pente <span class=\"arithmatex\">\\(5\\)<\/span>. <span class=\"arithmatex\">\\(f'(a)=\\)<\/span>",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "La tangente en <span class=\"arithmatex\">\\(a\\)<\/span> a pour pente <span class=\"arithmatex\">\\(5\\)<\/span>. Donner <span class=\"arithmatex\">\\(f'(a)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(0\\)<\/span>",
-    "<span class=\"arithmatex\">\\(1\\)<\/span>",
-    "<span class=\"arithmatex\">\\(5\\)<\/span>",
-    "<span class=\"arithmatex\">\\(a\\)<\/span>"
-   ],
-   "bonne": 2,
-   "corrige": "Le nombre <span class=\"arithmatex\">\\(f'(a)\\)<\/span> est la pente de la tangente.",
-   "methode": "En QCM, comparer la nature des propositions : nombre, fonction, équation ou approximation."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{f'(a)=5}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N08-D2",
    "serie": "D",
-   "theme": "Type épreuve anticipée — QCM",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(f(1)=4\\)<\/span>, <span class=\"arithmatex\">\\(f'(1)=-3\\)<\/span>. Tangente :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(f(1)=4\\)<\/span> et <span class=\"arithmatex\">\\(f'(1)=-3\\)<\/span>. Donner l'équation réduite de la tangente en <span class=\"arithmatex\">\\(1\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(y=-3x+7\\)<\/span> ;",
-    "<span class=\"arithmatex\">\\(y=4x-3\\)<\/span> ;",
-    "<span class=\"arithmatex\">\\(y=-3x+1\\)<\/span> ;",
-    "<span class=\"arithmatex\">\\(y=x+4\\)<\/span>."
-   ],
-   "bonne": 0,
-   "corrige": "<span class=\"arithmatex\">\\(y=4-3(x-1)=-3x+7\\)<\/span>.",
-   "methode": "En QCM, comparer la nature des propositions : nombre, fonction, équation ou approximation."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{y=-3x+7}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N08-D3",
    "serie": "D",
-   "theme": "Type épreuve anticipée — QCM",
-   "type": "qcm",
-   "enonce": "Nombre dérivé en <span class=\"arithmatex\">\\(a\\)<\/span> : limite de",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Écrire le quotient dont la limite, lorsque <span class=\"arithmatex\">\\(h\\)<\/span> tend vers <span class=\"arithmatex\">\\(0\\)<\/span>, donne <span class=\"arithmatex\">\\(f'(a)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(\\dfrac{f(a)}a\\)<\/span> ;",
-    "<span class=\"arithmatex\">\\(\\dfrac{f(a+h)-f(a)}h\\)<\/span> ;",
-    "<span class=\"arithmatex\">\\(f(a+h)\\)<\/span> ;",
-    "<span class=\"arithmatex\">\\(f(h)-f(a)\\)<\/span>."
-   ],
-   "bonne": 1,
-   "corrige": "C'est le quotient de variation au voisinage de <span class=\"arithmatex\">\\(a\\)<\/span>.",
-   "methode": "En QCM, comparer la nature des propositions : nombre, fonction, équation ou approximation."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\dfrac{f(a+h)-f(a)}{h}\\quad(h\\ne0)}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N08-D4",
    "serie": "D",
-   "theme": "Type épreuve anticipée — QCM",
-   "type": "qcm",
-   "enonce": "Approximation locale :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Compléter l'approximation affine : <span class=\"arithmatex\">\\(f(a+h)\\approx\\ldots\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(f(a+h)\\approx f(a)+h f'(a)\\)<\/span> ;",
-    "<span class=\"arithmatex\">\\(f(a+h)=h f(a)\\)<\/span> ;",
-    "<span class=\"arithmatex\">\\(f'(a+h)=f(a)\\)<\/span> ;",
-    "<span class=\"arithmatex\">\\(f(a+h)\\approx f'(a)\\)<\/span>."
-   ],
-   "bonne": 0,
-   "corrige": "C'est l'approximation affine locale.",
-   "methode": "En QCM, comparer la nature des propositions : nombre, fonction, équation ou approximation."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{f(a)+h f'(a)}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N08-D5",
    "serie": "D",
-   "theme": "Type épreuve anticipée — QCM",
-   "type": "qcm",
-   "enonce": "Une tangente horizontale en <span class=\"arithmatex\">\\(a\\)<\/span> signifie :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "La tangente en <span class=\"arithmatex\">\\(a\\)<\/span> est horizontale. Donner <span class=\"arithmatex\">\\(f'(a)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(f(a)=0\\)<\/span>",
-    "<span class=\"arithmatex\">\\(f'(a)=0\\)<\/span>",
-    "<span class=\"arithmatex\">\\(a=0\\)<\/span>",
-    "<span class=\"arithmatex\">\\(f'(a)=1\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "Une droite horizontale a une pente nulle.",
-   "methode": "En QCM, comparer la nature des propositions : nombre, fonction, équation ou approximation."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{f'(a)=0}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N08-D6",
    "serie": "D",
-   "theme": "Type épreuve anticipée — QCM",
-   "type": "qcm",
-   "enonce": "Pour <span class=\"arithmatex\">\\(f(x)=x^2\\)<\/span>, le nombre dérivé en <span class=\"arithmatex\">\\(3\\)<\/span> vaut :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Pour <span class=\"arithmatex\">\\(f(x)=x^2\\)<\/span>, donner <span class=\"arithmatex\">\\(f'(3)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(3\\)<\/span>",
-    "<span class=\"arithmatex\">\\(6\\)<\/span>",
-    "<span class=\"arithmatex\">\\(9\\)<\/span>",
-    "<span class=\"arithmatex\">\\(12\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "Pour <span class=\"arithmatex\">\\(x^2\\)<\/span>, le nombre dérivé en <span class=\"arithmatex\">\\(3\\)<\/span> vaut <span class=\"arithmatex\">\\(2\\times3=6\\)<\/span>.",
-   "methode": "En QCM, comparer la nature des propositions : nombre, fonction, équation ou approximation."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{f'(3)=6}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]
 }

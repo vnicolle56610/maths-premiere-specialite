@@ -44,10 +44,10 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   },
   {
    "lettre": "D",
-   "theme": "Type épreuve anticipée — QCM",
+   "theme": "Réponses courtes — type épreuve",
    "duree": "5 min",
-   "consigne": "Choisir une seule réponse. Aucune justification n'est demandée.",
-   "qcm": true,
+   "consigne": "Écrire seulement le résultat demandé. Aucune justification attendue. Calculatrice interdite.",
+   "qcm": false,
    "figure": ""
   }
  ],
@@ -285,104 +285,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N11-D1",
    "serie": "D",
-   "theme": "Type épreuve anticipée — QCM",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(u_n=3n+1\\)<\/span>. <span class=\"arithmatex\">\\(u_4=\\)<\/span>",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(u_n=3n+1\\)<\/span>. Calculer <span class=\"arithmatex\">\\(u_4\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(7\\)<\/span>",
-    "<span class=\"arithmatex\">\\(10\\)<\/span>",
-    "<span class=\"arithmatex\">\\(13\\)<\/span>",
-    "<span class=\"arithmatex\">\\(15\\)<\/span>"
-   ],
-   "bonne": 2,
-   "corrige": "<span class=\"arithmatex\">\\(u_4=3\\times4+1=13\\)<\/span>.",
-   "methode": "Lire d'abord le type de définition : directe ou pas à pas."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{u_4=13}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N11-D2",
    "serie": "D",
-   "theme": "Type épreuve anticipée — QCM",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(u_0=2\\)<\/span>, <span class=\"arithmatex\">\\(u_{n+1}=u_n+3\\)<\/span>. <span class=\"arithmatex\">\\(u_2=\\)<\/span>",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(u_0=2\\)<\/span> et <span class=\"arithmatex\">\\(u_{n+1}=u_n+3\\)<\/span>. Calculer <span class=\"arithmatex\">\\(u_2\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(5\\)<\/span>",
-    "<span class=\"arithmatex\">\\(6\\)<\/span>",
-    "<span class=\"arithmatex\">\\(8\\)<\/span>",
-    "<span class=\"arithmatex\">\\(11\\)<\/span>"
-   ],
-   "bonne": 2,
-   "corrige": "<span class=\"arithmatex\">\\(u_1=5\\)<\/span>, <span class=\"arithmatex\">\\(u_2=8\\)<\/span>.",
-   "methode": "Lire d'abord le type de définition : directe ou pas à pas."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{u_2=8}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N11-D3",
    "serie": "D",
-   "theme": "Type épreuve anticipée — QCM",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(v_n=2^n\\)<\/span>. <span class=\"arithmatex\">\\(v_0=\\)<\/span>",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(v_n=2^n\\)<\/span>. Calculer <span class=\"arithmatex\">\\(v_0\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(0\\)<\/span>",
-    "<span class=\"arithmatex\">\\(1\\)<\/span>",
-    "<span class=\"arithmatex\">\\(2\\)<\/span>",
-    "<span class=\"arithmatex\">\\(4\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(2^0=1\\)<\/span>.",
-   "methode": "Lire d'abord le type de définition : directe ou pas à pas."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{v_0=1}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N11-D4",
    "serie": "D",
-   "theme": "Type épreuve anticipée — QCM",
-   "type": "qcm",
-   "enonce": "La définition <span class=\"arithmatex\">\\(w_{n+1}=4w_n-1\\)<\/span> est :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(w_0\\)<\/span> est donné et <span class=\"arithmatex\">\\(w_{n+1}=4w_n-1\\)<\/span>. Nommer ce type de définition.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(explicite\\)<\/span>",
-    "<span class=\"arithmatex\">\\(récurrente\\)<\/span>",
-    "<span class=\"arithmatex\">\\(graphique\\)<\/span>",
-    "<span class=\"arithmatex\">\\(constante\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "Elle utilise le terme précédent.",
-   "methode": "Lire d'abord le type de définition : directe ou pas à pas."
+   "choix": [],
+   "bonne": null,
+   "corrige": "Une définition par récurrence.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N11-D5",
    "serie": "D",
-   "theme": "Type épreuve anticipée — QCM",
-   "type": "qcm",
-   "enonce": "Dans <span class=\"arithmatex\">\\(a_7\\)<\/span>, le rang est :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Quel est le rang du terme <span class=\"arithmatex\">\\(a_7\\)<\/span> ?",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(a\\)<\/span>",
-    "<span class=\"arithmatex\">\\(0\\)<\/span>",
-    "<span class=\"arithmatex\">\\(7\\)<\/span>",
-    "<span class=\"arithmatex\">\\(8\\)<\/span>"
-   ],
-   "bonne": 2,
-   "corrige": "L'indice <span class=\"arithmatex\">\\(7\\)<\/span> est le rang.",
-   "methode": "Lire d'abord le type de définition : directe ou pas à pas."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{7}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N11-D6",
    "serie": "D",
-   "theme": "Type épreuve anticipée — QCM",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(b_1=5\\)<\/span>, <span class=\"arithmatex\">\\(b_{n+1}=b_n-2\\)<\/span>. <span class=\"arithmatex\">\\(b_3=\\)<\/span>",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(b_1=5\\)<\/span> et <span class=\"arithmatex\">\\(b_{n+1}=b_n-2\\)<\/span>. Calculer <span class=\"arithmatex\">\\(b_3\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(1\\)<\/span>",
-    "<span class=\"arithmatex\">\\(3\\)<\/span>",
-    "<span class=\"arithmatex\">\\(5\\)<\/span>",
-    "<span class=\"arithmatex\">\\(7\\)<\/span>"
-   ],
-   "bonne": 0,
-   "corrige": "<span class=\"arithmatex\">\\(b_2=3\\)<\/span>, <span class=\"arithmatex\">\\(b_3=1\\)<\/span>.",
-   "methode": "Lire d'abord le type de définition : directe ou pas à pas."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{b_3=1}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]
 }

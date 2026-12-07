@@ -118,40 +118,40 @@ description: "24 questions d'automatismes de Première spécialité (nombre dér
     <div class="auto-methode"><strong>Méthode.</strong> À proximité de <span class="arithmatex">\(a\)</span>, la courbe est approchée par sa tangente : <span class="arithmatex">\(f(a+h)\approx f(a)+h f'(a)\)</span>.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> La pente de tangente est un nombre réel ; l'équation de tangente décrit une droite.</div>
 
-## Série D — Type épreuve anticipée : QCM
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 5 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir une seule réponse. Aucune justification n'est demandée.
+**Consigne.** Écrire seulement le résultat demandé. Aucune justification attendue. Calculatrice interdite.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Tangente en <span class="arithmatex">\(a\)</span>, pente <span class="arithmatex">\(5\)</span>. <span class="arithmatex">\(f'(a)=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(0\)</span></li><li><span class="arithmatex">\(1\)</span></li><li><span class="arithmatex">\(5\)</span></li><li><span class="arithmatex">\(a\)</span></li></ol></li>
-<li value="2"><span class="arithmatex">\(f(1)=4\)</span>, <span class="arithmatex">\(f'(1)=-3\)</span>. Tangente :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(y=-3x+7\)</span> ;</li><li><span class="arithmatex">\(y=4x-3\)</span> ;</li><li><span class="arithmatex">\(y=-3x+1\)</span> ;</li><li><span class="arithmatex">\(y=x+4\)</span>.</li></ol></li>
-<li value="3">Nombre dérivé en <span class="arithmatex">\(a\)</span> : limite de<ol class="auto-choix" type="A"><li><span class="arithmatex">\(\dfrac{f(a)}a\)</span> ;</li><li><span class="arithmatex">\(\dfrac{f(a+h)-f(a)}h\)</span> ;</li><li><span class="arithmatex">\(f(a+h)\)</span> ;</li><li><span class="arithmatex">\(f(h)-f(a)\)</span>.</li></ol></li>
-<li value="4">Approximation locale :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(f(a+h)\approx f(a)+h f'(a)\)</span> ;</li><li><span class="arithmatex">\(f(a+h)=h f(a)\)</span> ;</li><li><span class="arithmatex">\(f'(a+h)=f(a)\)</span> ;</li><li><span class="arithmatex">\(f(a+h)\approx f'(a)\)</span>.</li></ol></li>
-<li value="5">Une tangente horizontale en <span class="arithmatex">\(a\)</span> signifie :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(f(a)=0\)</span></li><li><span class="arithmatex">\(f'(a)=0\)</span></li><li><span class="arithmatex">\(a=0\)</span></li><li><span class="arithmatex">\(f'(a)=1\)</span></li></ol></li>
-<li value="6">Pour <span class="arithmatex">\(f(x)=x^2\)</span>, le nombre dérivé en <span class="arithmatex">\(3\)</span> vaut :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(3\)</span></li><li><span class="arithmatex">\(6\)</span></li><li><span class="arithmatex">\(9\)</span></li><li><span class="arithmatex">\(12\)</span></li></ol></li>
+<li value="1">La tangente en <span class="arithmatex">\(a\)</span> a pour pente <span class="arithmatex">\(5\)</span>. Donner <span class="arithmatex">\(f'(a)\)</span>.</li>
+<li value="2"><span class="arithmatex">\(f(1)=4\)</span> et <span class="arithmatex">\(f'(1)=-3\)</span>. Donner l'équation réduite de la tangente en <span class="arithmatex">\(1\)</span>.</li>
+<li value="3">Écrire le quotient dont la limite, lorsque <span class="arithmatex">\(h\)</span> tend vers <span class="arithmatex">\(0\)</span>, donne <span class="arithmatex">\(f'(a)\)</span>.</li>
+<li value="4">Compléter l'approximation affine : <span class="arithmatex">\(f(a+h)\approx\ldots\)</span>.</li>
+<li value="5">La tangente en <span class="arithmatex">\(a\)</span> est horizontale. Donner <span class="arithmatex">\(f'(a)\)</span>.</li>
+<li value="6">Pour <span class="arithmatex">\(f(x)=x^2\)</span>, donner <span class="arithmatex">\(f'(3)\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Lire d'abord ce que représente la pente.</li><li>Repérer <span class="arithmatex">\(f(a)\)</span>, <span class="arithmatex">\(f'(a)\)</span> et <span class="arithmatex">\(a\)</span>.</li><li>Éliminer les réponses de mauvaise nature.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Une pente n'est pas une ordonnée.</li><li>Une tangente contient encore <span class="arithmatex">\(x\)</span> et <span class="arithmatex">\(y\)</span>.</li></ul>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse C</strong> : Le nombre <span class="arithmatex">\(f'(a)\)</span> est la pente de la tangente.</li>
-    <li value="2"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\(y=4-3(x-1)=-3x+7\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse B</strong> : C'est le quotient de variation au voisinage de <span class="arithmatex">\(a\)</span>.</li>
-    <li value="4"><strong class="auto-resultat">Réponse A</strong> : C'est l'approximation affine locale.</li>
-    <li value="5"><strong class="auto-resultat">Réponse B</strong> : Une droite horizontale a une pente nulle.</li>
-    <li value="6"><strong class="auto-resultat">Réponse B</strong> : Pour <span class="arithmatex">\(x^2\)</span>, le nombre dérivé en <span class="arithmatex">\(3\)</span> vaut <span class="arithmatex">\(2\times3=6\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{f'(a)=5}\)</span></li>
+    <li value="2"><span class="arithmatex">\(\boxed{y=-3x+7}\)</span></li>
+    <li value="3"><span class="arithmatex">\(\boxed{\dfrac{f(a+h)-f(a)}{h}\quad(h\ne0)}\)</span></li>
+    <li value="4"><span class="arithmatex">\(\boxed{f(a)+h f'(a)}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{f'(a)=0}\)</span></li>
+    <li value="6"><span class="arithmatex">\(\boxed{f'(3)=6}\)</span></li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> En QCM, comparer la nature des propositions : nombre, fonction, équation ou approximation.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Ne pas confondre valeur de la fonction <span class="arithmatex">\(f(a)\)</span> et nombre dérivé <span class="arithmatex">\(f'(a)\)</span>.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

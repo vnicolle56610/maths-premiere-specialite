@@ -112,38 +112,40 @@ description: "24 questions d'automatismes de Première spécialité (exponentiel
     <div class="auto-methode"><strong>Méthode.</strong> Un algorithme de seuil répète : mise à jour, compteur, test. Pour <span class="arithmatex">\(Ae^{kt}\)</span>, le signe de <span class="arithmatex">\(k\)</span> donne le sens.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Ne pas confondre rang <span class="arithmatex">\(n\)</span> et valeur <span class="arithmatex">\(u_n\)</span>.</div>
 
-## Série D — 
+## Série D — Réponses courtes : type épreuve
+
+<p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir la seule réponse correcte. Calculatrice interdite.
+**Consigne.** Écrire seulement le résultat demandé. Aucune justification attendue. Calculatrice interdite.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Une baisse de <span class="arithmatex">\(20\%\)</span> :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(1{,}2\)</span></li><li><span class="arithmatex">\(0{,}8\)</span></li><li><span class="arithmatex">\(-0{,}2\)</span></li><li><span class="arithmatex">\(20\)</span></li></ol></li>
-<li value="2"><span class="arithmatex">\(f(t)=7e^{-0{,}3t}\)</span> est<ol class="auto-choix" type="A"><li>croissante</li><li>décroissante</li><li>constante</li><li>négative</li></ol></li>
-<li value="3">Valeur initiale de <span class="arithmatex">\(N(t)=25e^{0{,}4t}\)</span> :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(0{,}4\)</span></li><li><span class="arithmatex">\(e\)</span></li><li><span class="arithmatex">\(25\)</span></li><li><span class="arithmatex">\(25e\)</span></li></ol></li>
-<li value="4"><span class="arithmatex">\(u_n=6\times1{,}1^n\)</span> :<ol class="auto-choix" type="A"><li>discret</li><li>continu</li><li>affine</li><li>constant</li></ol></li>
-<li value="5"><span class="arithmatex">\((e^{2t})'=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(e^{2t}\)</span></li><li><span class="arithmatex">\(2e^{2t}\)</span></li><li><span class="arithmatex">\(te^{2t}\)</span></li><li><span class="arithmatex">\(2t\)</span></li></ol></li>
-<li value="6">Croissance continue :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(u_n=u_0q^n\)</span></li><li><span class="arithmatex">\(f(t)=Ce^{kt}\)</span></li><li><span class="arithmatex">\(f(x)=ax+b\)</span></li><li><span class="arithmatex">\(u_{n+1}=u_n+r\)</span></li></ol></li>
+<li value="1">Donner le coefficient multiplicateur d'une baisse de <span class="arithmatex">\(20\,\%\)</span>.</li>
+<li value="2"><span class="arithmatex">\(f(t)=7e^{-0{,}3t}\)</span>. Donner le sens de variation de <span class="arithmatex">\(f\)</span> sur <span class="arithmatex">\(\mathbb R\)</span>.</li>
+<li value="3"><span class="arithmatex">\(N(t)=25e^{0{,}4t}\)</span>. Donner <span class="arithmatex">\(N(0)\)</span>.</li>
+<li value="4"><span class="arithmatex">\(u_n=6\times1{,}1^n\)</span>, <span class="arithmatex">\(n\in\mathbb N\)</span>. Le temps est-il discret ou continu dans ce modèle ?</li>
+<li value="5"><span class="arithmatex">\(g(t)=e^{2t}\)</span>. Donner <span class="arithmatex">\(g'(t)\)</span>.</li>
+<li value="6">Écrire un modèle exponentiel continu de croissance, de valeur initiale <span class="arithmatex">\(C&gt;0\)</span> et de paramètre <span class="arithmatex">\(k&gt;0\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Chercher le type de modèle.</li><li>Regarder le signe du paramètre.</li><li>Répondre sans justification longue.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Une seule bonne réponse.</li><li>Le mot continu renvoie au temps réel <span class="arithmatex">\(t\)</span>.</li></ul>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : coefficient <span class="arithmatex">\(0{,}8\)</span>.</li>
-    <li value="2"><strong class="auto-resultat">Réponse B</strong> : car <span class="arithmatex">\(-0{,}3&lt;0\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse C</strong> : car <span class="arithmatex">\(N(0)=25\)</span>.</li>
-    <li value="4"><strong class="auto-resultat">Réponse A</strong> : rang entier <span class="arithmatex">\(n\)</span>.</li>
-    <li value="5"><strong class="auto-resultat">Réponse B</strong> : dérivée de <span class="arithmatex">\(e^{2t}\)</span>.</li>
-    <li value="6"><strong class="auto-resultat">Réponse B</strong> : modèle exponentiel continu.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{0{,}8}\)</span></li>
+    <li value="2">Strictement décroissante.</li>
+    <li value="3"><span class="arithmatex">\(\boxed{25}\)</span></li>
+    <li value="4">Discret.</li>
+    <li value="5"><span class="arithmatex">\(\boxed{g'(t)=2e^{2t}}\)</span></li>
+    <li value="6"><span class="arithmatex">\(\boxed{f(t)=Ce^{kt}}\)</span></li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Identifier discret/continu avant de calculer. Le coefficient multiplicateur est toujours positif.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Ne pas confondre taux et coefficient multiplicateur.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

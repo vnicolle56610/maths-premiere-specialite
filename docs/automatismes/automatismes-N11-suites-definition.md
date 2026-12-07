@@ -118,40 +118,40 @@ description: "24 questions d'automatismes de Première spécialité (suites : d�
     <div class="auto-methode"><strong>Méthode.</strong> Une représentation peut être une liste, un tableau, un nuage de points ou une règle de calcul.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Le rang <span class="arithmatex">\(3\)</span> demande trois évolutions à partir du rang <span class="arithmatex">\(0\)</span>.</div>
 
-## Série D — Type épreuve anticipée : QCM
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 5 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir une seule réponse. Aucune justification n'est demandée.
+**Consigne.** Écrire seulement le résultat demandé. Aucune justification attendue. Calculatrice interdite.
 </div>
 
 <ol class="auto-questions">
-<li value="1"><span class="arithmatex">\(u_n=3n+1\)</span>. <span class="arithmatex">\(u_4=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(7\)</span></li><li><span class="arithmatex">\(10\)</span></li><li><span class="arithmatex">\(13\)</span></li><li><span class="arithmatex">\(15\)</span></li></ol></li>
-<li value="2"><span class="arithmatex">\(u_0=2\)</span>, <span class="arithmatex">\(u_{n+1}=u_n+3\)</span>. <span class="arithmatex">\(u_2=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(5\)</span></li><li><span class="arithmatex">\(6\)</span></li><li><span class="arithmatex">\(8\)</span></li><li><span class="arithmatex">\(11\)</span></li></ol></li>
-<li value="3"><span class="arithmatex">\(v_n=2^n\)</span>. <span class="arithmatex">\(v_0=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(0\)</span></li><li><span class="arithmatex">\(1\)</span></li><li><span class="arithmatex">\(2\)</span></li><li><span class="arithmatex">\(4\)</span></li></ol></li>
-<li value="4">La définition <span class="arithmatex">\(w_{n+1}=4w_n-1\)</span> est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(explicite\)</span></li><li><span class="arithmatex">\(récurrente\)</span></li><li><span class="arithmatex">\(graphique\)</span></li><li><span class="arithmatex">\(constante\)</span></li></ol></li>
-<li value="5">Dans <span class="arithmatex">\(a_7\)</span>, le rang est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(a\)</span></li><li><span class="arithmatex">\(0\)</span></li><li><span class="arithmatex">\(7\)</span></li><li><span class="arithmatex">\(8\)</span></li></ol></li>
-<li value="6"><span class="arithmatex">\(b_1=5\)</span>, <span class="arithmatex">\(b_{n+1}=b_n-2\)</span>. <span class="arithmatex">\(b_3=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(1\)</span></li><li><span class="arithmatex">\(3\)</span></li><li><span class="arithmatex">\(5\)</span></li><li><span class="arithmatex">\(7\)</span></li></ol></li>
+<li value="1"><span class="arithmatex">\(u_n=3n+1\)</span>. Calculer <span class="arithmatex">\(u_4\)</span>.</li>
+<li value="2"><span class="arithmatex">\(u_0=2\)</span> et <span class="arithmatex">\(u_{n+1}=u_n+3\)</span>. Calculer <span class="arithmatex">\(u_2\)</span>.</li>
+<li value="3"><span class="arithmatex">\(v_n=2^n\)</span>. Calculer <span class="arithmatex">\(v_0\)</span>.</li>
+<li value="4"><span class="arithmatex">\(w_0\)</span> est donné et <span class="arithmatex">\(w_{n+1}=4w_n-1\)</span>. Nommer ce type de définition.</li>
+<li value="5">Quel est le rang du terme <span class="arithmatex">\(a_7\)</span> ?</li>
+<li value="6"><span class="arithmatex">\(b_1=5\)</span> et <span class="arithmatex">\(b_{n+1}=b_n-2\)</span>. Calculer <span class="arithmatex">\(b_3\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Vérifier le premier rang.</li><li>Pour un QCM, tester vite la formule.</li><li>Éliminer les réponses impossibles.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li><span class="arithmatex">\(2^0=1\)</span>.</li><li><span class="arithmatex">\(u_{n+1}\)</span> désigne le terme suivant, pas le terme <span class="arithmatex">\(n+1\)</span> déjà connu.</li></ul>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse C</strong> : <span class="arithmatex">\(u_4=3\times4+1=13\)</span>.</li>
-    <li value="2"><strong class="auto-resultat">Réponse C</strong> : <span class="arithmatex">\(u_1=5\)</span>, <span class="arithmatex">\(u_2=8\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(2^0=1\)</span>.</li>
-    <li value="4"><strong class="auto-resultat">Réponse B</strong> : Elle utilise le terme précédent.</li>
-    <li value="5"><strong class="auto-resultat">Réponse C</strong> : L'indice <span class="arithmatex">\(7\)</span> est le rang.</li>
-    <li value="6"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\(b_2=3\)</span>, <span class="arithmatex">\(b_3=1\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{u_4=13}\)</span></li>
+    <li value="2"><span class="arithmatex">\(\boxed{u_2=8}\)</span></li>
+    <li value="3"><span class="arithmatex">\(\boxed{v_0=1}\)</span></li>
+    <li value="4">Une définition par récurrence.</li>
+    <li value="5"><span class="arithmatex">\(\boxed{7}\)</span></li>
+    <li value="6"><span class="arithmatex">\(\boxed{b_3=1}\)</span></li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Lire d'abord le type de définition : directe ou pas à pas.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Les suites commencent souvent au rang <span class="arithmatex">\(0\)</span>, ce qui change le comptage.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

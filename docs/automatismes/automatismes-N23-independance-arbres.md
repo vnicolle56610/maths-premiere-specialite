@@ -112,38 +112,40 @@ description: "24 questions d'automatismes de Première spécialité (indépendan
     <div class="auto-methode"><strong>Méthode.</strong> Produit sur un chemin ; somme sur plusieurs chemins. Pour 3 essais, on peut lister rapidement les chemins.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Ne pas oublier le coefficient de comptage.</div>
 
-## Série D — 
+## Série D — Réponses courtes : type épreuve
+
+<p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir rapidement la bonne réponse. Une seule réponse correcte.
+**Consigne.** Écrire seulement le résultat demandé. Aucune justification attendue. Calculatrice interdite.
 </div>
 
 <ol class="auto-questions">
-<li value="1"><span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span> indépendants, <span class="arithmatex">\(P(A)=0{,}2\)</span>, <span class="arithmatex">\(P(B)=0{,}6\)</span>. <span class="arithmatex">\(P(A\cap B)=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(0{,}8\)</span></li><li><span class="arithmatex">\(0{,}12\)</span></li><li><span class="arithmatex">\(0{,}4\)</span></li><li><span class="arithmatex">\(0{,}3\)</span></li></ol></li>
-<li value="2">Si <span class="arithmatex">\(P_A(B)=P(B)\)</span>, alors<ol class="auto-choix" type="A"><li><span class="arithmatex">\(A=B\)</span></li><li><span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span> incompatibles</li><li><span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span> indépendants</li><li><span class="arithmatex">\(B=\overline A\)</span></li></ol></li>
-<li value="3">Sur un arbre, la probabilité d'un chemin s'obtient par<ol class="auto-choix" type="A"><li>somme</li><li>produit</li><li>quotient</li><li>complément</li></ol></li>
-<li value="4">Si deux événements sont incompatibles et de probabilités non nulles, ils sont<ol class="auto-choix" type="A"><li>indépendants</li><li>non indépendants</li><li>complémentaires</li><li>certains</li></ol></li>
-<li value="5">Deux essais indépendants, <span class="arithmatex">\(p=0{,}3\)</span>. Probabilité de deux succès :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(0{,}6\)</span></li><li><span class="arithmatex">\(0{,}09\)</span></li><li><span class="arithmatex">\(0{,}49\)</span></li><li><span class="arithmatex">\(0{,}21\)</span></li></ol></li>
-<li value="6"><span class="arithmatex">\(P(A\cap B)=0{,}08\)</span>, <span class="arithmatex">\(P(B)=0{,}4\)</span>. <span class="arithmatex">\(P_B(A)=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(0{,}32\)</span></li><li><span class="arithmatex">\(0{,}2\)</span></li><li><span class="arithmatex">\(0{,}48\)</span></li><li><span class="arithmatex">\(5\)</span></li></ol></li>
+<li value="1"><span class="arithmatex">\(A,B\)</span> sont indépendants, <span class="arithmatex">\(P(A)=0{,}2\)</span>, <span class="arithmatex">\(P(B)=0{,}6\)</span>. Calculer <span class="arithmatex">\(P(A\cap B)\)</span>.</li>
+<li value="2"><span class="arithmatex">\(P(A)&gt;0\)</span> et <span class="arithmatex">\(P_A(B)=P(B)\)</span>. Que conclure sur <span class="arithmatex">\(A,B\)</span> ?</li>
+<li value="3">Sur un arbre pondéré, quelle opération donne la probabilité d'un chemin ?</li>
+<li value="4">Deux événements incompatibles de probabilités non nulles peuvent-ils être indépendants ?</li>
+<li value="5">Deux essais indépendants ont chacun une probabilité de succès de <span class="arithmatex">\(0{,}3\)</span>. Calculer la probabilité de deux succès.</li>
+<li value="6"><span class="arithmatex">\(P(A\cap B)=0{,}08\)</span>, <span class="arithmatex">\(P(B)=0{,}4\)</span>. Calculer <span class="arithmatex">\(P_B(A)\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Identifier la formule avant de calculer.</li><li>Tester la cohérence des réponses proposées.</li><li>Un QCM se résout vite, mais pas au hasard.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Une incompatibilité non triviale empêche l'indépendance.</li><li>Une probabilité conditionnelle est un quotient.</li></ul>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(0{,}12\)</span></li>
-    <li value="2"><strong class="auto-resultat">Réponse C</strong> : <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span> indépendants</li>
-    <li value="3"><strong class="auto-resultat">Réponse B</strong> : produit</li>
-    <li value="4"><strong class="auto-resultat">Réponse B</strong> : car <span class="arithmatex">\(P(A\cap B)=\)</span><wbr><span class="arithmatex">\(0\neq P(A)P(B)\)</span>.</li>
-    <li value="5"><strong class="auto-resultat">Réponse B</strong> : car <span class="arithmatex">\(0{,}3^2=0{,}09\)</span>.</li>
-    <li value="6"><strong class="auto-resultat">Réponse B</strong> : car <span class="arithmatex">\(0{,}08/0{,}4=0{,}2\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{0{,}12}\)</span></li>
+    <li value="2">Ils sont indépendants.</li>
+    <li value="3">Le produit des probabilités des branches.</li>
+    <li value="4">Non.</li>
+    <li value="5"><span class="arithmatex">\(\boxed{0{,}09}\)</span></li>
+    <li value="6"><span class="arithmatex">\(\boxed{0{,}2}\)</span></li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Traduire l'énoncé en formule. Écarter les réponses impossibles ou incohérentes.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Indépendance et incompatibilité sont deux idées différentes.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

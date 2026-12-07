@@ -44,10 +44,10 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   },
   {
    "lettre": "D",
-   "theme": "QCM — Produit scalaire I",
+   "theme": "Réponses courtes — type épreuve",
    "duree": "6 min",
-   "consigne": "Choisir la bonne réponse. Une seule réponse est correcte.",
-   "qcm": true,
+   "consigne": "Écrire seulement le résultat demandé. Aucune justification attendue. Calculatrice interdite.",
+   "qcm": false,
    "figure": ""
   }
  ],
@@ -289,82 +289,62 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N17-D1",
    "serie": "D",
-   "theme": "QCM — Produit scalaire I",
-   "type": "qcm",
-   "enonce": "Si <span class=\"arithmatex\">\\(\\vec u\\left(\\begin{smallmatrix}1\\\\-2\\end{smallmatrix}\\right)\\)<\/span> et <span class=\"arithmatex\">\\(\\vec v\\left(\\begin{smallmatrix}4\\\\2\\end{smallmatrix}\\right)\\)<\/span>, alors <span class=\"arithmatex\">\\(\\vec u\\cdot\\vec v=\\)<\/span>",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(\\vec u\\left(\\begin{smallmatrix}1\\\\-2\\end{smallmatrix}\\right)\\)<\/span>, <span class=\"arithmatex\">\\(\\vec v\\left(\\begin{smallmatrix}4\\\\2\\end{smallmatrix}\\right)\\)<\/span>. Calculer <span class=\"arithmatex\">\\(\\vec u\\cdot\\vec v\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(8\\)<\/span>",
-    "<span class=\"arithmatex\">\\(0\\)<\/span>",
-    "<span class=\"arithmatex\">\\(-8\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(1\\times4+(-2)\\times2=0\\)<\/span>.",
-   "methode": "Dans un QCM, une formule simple suffit souvent à éliminer deux réponses."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{0}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N17-D2",
    "serie": "D",
-   "theme": "QCM — Produit scalaire I",
-   "type": "qcm",
-   "enonce": "Si <span class=\"arithmatex\">\\(\\vec u\\cdot\\vec v=0\\)<\/span>, alors les vecteurs sont",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(\\vec u\\cdot\\vec v=0\\)<\/span>. Quelle relation lie ces deux vecteurs ?",
    "contexte": [],
-   "choix": [
-    "égaux",
-    "orthogonaux",
-    "colinéaires"
-   ],
-   "bonne": 1,
-   "corrige": "Un produit scalaire nul caractérise l'orthogonalité.",
-   "methode": "Dans un QCM, une formule simple suffit souvent à éliminer deux réponses."
+   "choix": [],
+   "bonne": null,
+   "corrige": "Ils sont orthogonaux.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N17-D3",
    "serie": "D",
-   "theme": "QCM — Produit scalaire I",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(\\vec u\\cdot\\vec u\\)<\/span> est égal à",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Exprimer <span class=\"arithmatex\">\\(\\vec u\\cdot\\vec u\\)<\/span> à l'aide de <span class=\"arithmatex\">\\(\\|\\vec u\\|\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(\\|\\vec u\\|\\)<\/span>",
-    "<span class=\"arithmatex\">\\(2\\|\\vec u\\|\\)<\/span>",
-    "<span class=\"arithmatex\">\\(\\|\\vec u\\|^2\\)<\/span>"
-   ],
-   "bonne": 2,
-   "corrige": "<span class=\"arithmatex\">\\(\\vec u\\cdot\\vec u=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\|\\vec u\\|^2\\)<\/span>.",
-   "methode": "Dans un QCM, une formule simple suffit souvent à éliminer deux réponses."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\|\\vec u\\|^2}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N17-D4",
    "serie": "D",
-   "theme": "QCM — Produit scalaire I",
-   "type": "qcm",
-   "enonce": "Un produit scalaire négatif correspond à un angle",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Deux vecteurs forment un angle <span class=\"arithmatex\">\\(\\theta\\in]0;\\pi[\\)<\/span> et leur produit scalaire est négatif. Qualifier cet angle.",
    "contexte": [],
-   "choix": [
-    "aigu",
-    "droit",
-    "obtus"
-   ],
-   "bonne": 2,
-   "corrige": "Un produit scalaire négatif donne un cosinus négatif.",
-   "methode": "Dans un QCM, une formule simple suffit souvent à éliminer deux réponses."
+   "choix": [],
+   "bonne": null,
+   "corrige": "Obtus.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N17-D5",
    "serie": "D",
-   "theme": "QCM — Produit scalaire I",
-   "type": "qcm",
-   "enonce": "Si <span class=\"arithmatex\">\\(\\|\\vec u\\|=6\\)<\/span>, <span class=\"arithmatex\">\\(\\|\\vec v\\|=2\\)<\/span>, <span class=\"arithmatex\">\\(\\theta=60^\\circ\\)<\/span>, alors <span class=\"arithmatex\">\\(\\vec u\\cdot\\vec v=\\)<\/span>",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(\\|\\vec u\\|=6\\)<\/span>, <span class=\"arithmatex\">\\(\\|\\vec v\\|=2\\)<\/span>, <span class=\"arithmatex\">\\(\\theta=60^\\circ\\)<\/span>. Calculer <span class=\"arithmatex\">\\(\\vec u\\cdot\\vec v\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(6\\)<\/span>",
-    "<span class=\"arithmatex\">\\(12\\)<\/span>",
-    "<span class=\"arithmatex\">\\(3\\)<\/span>"
-   ],
-   "bonne": 0,
-   "corrige": "<span class=\"arithmatex\">\\(6\\times2\\times\\dfrac12=6\\)<\/span>.",
-   "methode": "Dans un QCM, une formule simple suffit souvent à éliminer deux réponses."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{6}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]
 }

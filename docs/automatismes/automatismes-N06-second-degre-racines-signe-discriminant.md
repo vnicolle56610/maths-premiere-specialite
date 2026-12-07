@@ -118,40 +118,40 @@ description: "24 questions d'automatismes de Première spécialité (second degr
     <div class="auto-methode"><strong>Méthode.</strong> Après le calcul de <span class="arithmatex">\(\Delta\)</span>, annoncer le cas avant de calculer les racines ou de factoriser.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Le tableau de signes dépend du signe de <span class="arithmatex">\(a\)</span>, pas seulement des racines.</div>
 
-## Série D — QCM cumulatif N01, N02, N05 et N06
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir une seule réponse. Aucune justification n'est demandée.
+**Consigne.** Donner le résultat, sans justification.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Racines de <span class="arithmatex">\((x+2)(x-5)\)</span> :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(-2;5\)</span></li><li><span class="arithmatex">\(2;-5\)</span></li><li><span class="arithmatex">\(2;5\)</span></li></ol></li>
-<li value="2">Pour <span class="arithmatex">\(x^2-9x+20\)</span>, somme et produit :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(9;20\)</span></li><li><span class="arithmatex">\(-9;20\)</span></li><li><span class="arithmatex">\(9;-20\)</span></li></ol></li>
-<li value="3">Si <span class="arithmatex">\(\Delta&lt;0\)</span> et <span class="arithmatex">\(a&gt;0\)</span>, le trinôme est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(&gt;0\)</span></li><li><span class="arithmatex">\(&lt;0\)</span></li><li>de signe variable</li></ol></li>
-<li value="4"><span class="arithmatex">\(\Delta\)</span> de <span class="arithmatex">\(2x^2+x-3\)</span> :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(25\)</span></li><li><span class="arithmatex">\(-23\)</span></li><li><span class="arithmatex">\(7\)</span></li></ol></li>
-<li value="5">Sommet de <span class="arithmatex">\(x\mapsto-3(x-2)^2+4\)</span> :<ol class="auto-choix" type="A"><li><span class="arithmatex">\((2;4)\)</span></li><li><span class="arithmatex">\((-2;4)\)</span></li><li><span class="arithmatex">\((2;-4)\)</span></li></ol></li>
-<li value="6"><span class="arithmatex">\(x^2=4\Rightarrow x=2\)</span> :<ol class="auto-choix" type="A"><li>vraie</li><li>fausse</li><li>équivalence</li></ol></li>
+<li value="1">Donner les racines de <span class="arithmatex">\((x+2)(x-5)\)</span>.</li>
+<li value="2">Donner la somme et le produit des racines de <span class="arithmatex">\(x^2-9x+20\)</span>.</li>
+<li value="3">Un trinôme vérifie <span class="arithmatex">\(\Delta&lt;0\)</span> et <span class="arithmatex">\(a&gt;0\)</span>. Donner son signe sur <span class="arithmatex">\(\mathbb R\)</span>.</li>
+<li value="4">Calculer le discriminant de <span class="arithmatex">\(2x^2+x-3\)</span>.</li>
+<li value="5">Donner le sommet de la parabole <span class="arithmatex">\(y=-3(x-2)^2+4\)</span>.</li>
+<li value="6">L'implication <span class="arithmatex">\(x^2=4\Rightarrow x=2\)</span> est-elle vraie ou fausse ?</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Lire les facteurs avant de développer.</li><li>Dans <span class="arithmatex">\(x^2-sx+p\)</span>, la somme vaut <span class="arithmatex">\(s\)</span>.</li><li>En QCM, éliminer les réponses incompatibles.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Une seule réponse est correcte.</li><li>Ne pas oublier la solution négative d'une équation <span class="arithmatex">\(x^2=k\)</span>.</li></ul>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse A</strong> : Racines <span class="arithmatex">\(-2\)</span> et <span class="arithmatex">\(5\)</span>.</li>
-    <li value="2"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\(s=9\)</span>, <span class="arithmatex">\(p=20\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse A</strong> : Sans racine et <span class="arithmatex">\(a&gt;0\)</span>, le trinôme est strictement positif.</li>
-    <li value="4"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\(\Delta=\)</span><wbr><span class="arithmatex">\(1^2-4\times2\times(-3)=\)</span><wbr><span class="arithmatex">\(25\)</span>.</li>
-    <li value="5"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\(S(2;4)\)</span>.</li>
-    <li value="6"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(x=-2\)</span> est un contre-exemple.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{-2\text{ et }5}\)</span></li>
+    <li value="2"><span class="arithmatex">\(\boxed{s=9}\)</span> et <span class="arithmatex">\(\boxed{p=20}\)</span></li>
+    <li value="3">Strictement positif.</li>
+    <li value="4"><span class="arithmatex">\(\boxed{\Delta=25}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{S(2;4)}\)</span></li>
+    <li value="6">Fausse : <span class="arithmatex">\(x=-2\)</span> est un contre-exemple.</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Lire la structure avant de calculer. Contrôler la cohérence graphique du nombre de racines et du signe.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Une formule correcte ne dispense pas d'un contrôle de signe et d'une conclusion.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

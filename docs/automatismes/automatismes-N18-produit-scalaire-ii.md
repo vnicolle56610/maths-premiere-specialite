@@ -118,38 +118,38 @@ description: "23 questions d'automatismes de Première spécialité (produit sca
     <div class="auto-methode"><strong>Méthode.</strong> Un produit scalaire nul donne souvent un angle droit ; le lieu associé peut être un cercle.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> L'équation <span class="arithmatex">\((x-a)^2+(y-b)^2=r^2\)</span> se lit centre <span class="arithmatex">\((a;b)\)</span>, rayon <span class="arithmatex">\(r\)</span>.</div>
 
-## Série D — QCM : Produit scalaire II
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir la bonne réponse. Une seule réponse est correcte.
+**Consigne.** Écrire seulement le résultat demandé. Aucune justification attendue. Calculatrice interdite.
 </div>
 
 <ol class="auto-questions">
-<li value="1"><span class="arithmatex">\(\|\vec u-\vec v\|^2=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(\|\vec u\|^2+\|\vec v\|^2\)</span></li><li><span class="arithmatex">\(\|\vec u\|^2-2\vec u\cdot\vec v+\|\vec v\|^2\)</span></li><li><span class="arithmatex">\(\|\vec u\|-\|\vec v\|\)</span></li></ol></li>
-<li value="2">Dans Al-Kashi, si l'angle est droit, on retrouve<ol class="auto-choix" type="A"><li>Thalès</li><li>Pythagore</li><li>la médiane</li></ol></li>
-<li value="3">Le lieu <span class="arithmatex">\(\overrightarrow{MA}\cdot\overrightarrow{MB}=\)</span><wbr><span class="arithmatex">\(0\)</span> est<ol class="auto-choix" type="A"><li>une droite</li><li>un cercle de diamètre <span class="arithmatex">\([AB]\)</span></li><li>une parabole</li></ol></li>
-<li value="4">Si <span class="arithmatex">\(\cos A&lt;0\)</span>, alors <span class="arithmatex">\(A\)</span> est<ol class="auto-choix" type="A"><li>aigu</li><li>droit</li><li>obtus</li></ol></li>
-<li value="5"><span class="arithmatex">\((\vec u+\vec v)\cdot(\vec u-\vec v)=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(\|\vec u\|^2-\|\vec v\|^2\)</span></li><li><span class="arithmatex">\(2\vec u\cdot\vec v\)</span></li><li><span class="arithmatex">\(0\)</span></li></ol></li>
+<li value="1">Développer <span class="arithmatex">\(\|\vec u-\vec v\|^2\)</span> avec le produit scalaire.</li>
+<li value="2">Quel théorème retrouve-t-on dans Al-Kashi lorsque l'angle est droit ?</li>
+<li value="3"><span class="arithmatex">\(A\ne B\)</span>. Donner le lieu des points <span class="arithmatex">\(M\)</span> tels que <span class="arithmatex">\(\overrightarrow{MA}\cdot\overrightarrow{MB}=\)</span><wbr><span class="arithmatex">\(0\)</span>.</li>
+<li value="4">Un angle <span class="arithmatex">\(\alpha\in]0;\pi[\)</span> vérifie <span class="arithmatex">\(\cos\alpha&lt;0\)</span>. Qualifier cet angle.</li>
+<li value="5">Simplifier <span class="arithmatex">\((\vec u+\vec v)\cdot(\vec u-\vec v)\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Revenir aux identités de base.</li><li>Relier les lieux aux angles droits.</li><li>Le signe du cosinus donne la nature de l'angle.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Un carré de norme se développe, une norme non.</li><li>Ne pas confondre cercle de diamètre et cercle de centre <span class="arithmatex">\(A\)</span>.</li></ul>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : C'est l'identité de la différence.</li>
-    <li value="2"><strong class="auto-resultat">Réponse B</strong> : Avec un angle droit, <span class="arithmatex">\(\cos90^\circ=0\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse B</strong> : L'angle <span class="arithmatex">\(\widehat{AMB}\)</span> est droit.</li>
-    <li value="4"><strong class="auto-resultat">Réponse C</strong> : Un cosinus négatif correspond à un angle obtus.</li>
-    <li value="5"><strong class="auto-resultat">Réponse A</strong> : Les termes croisés s'annulent.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{\|\vec u\|^2-2\vec u\cdot\vec v+\|\vec v\|^2}\)</span></li>
+    <li value="2">Le théorème de Pythagore.</li>
+    <li value="3">Le cercle de diamètre <span class="arithmatex">\([AB]\)</span>, extrémités incluses.</li>
+    <li value="4">Obtus.</li>
+    <li value="5"><span class="arithmatex">\(\boxed{\|\vec u\|^2-\|\vec v\|^2}\)</span></li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Les QCM de géométrie se traitent mieux en identifiant la figure mentale associée.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> La réponse juste doit être compatible avec les dimensions : longueur, carré de longueur ou nombre.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

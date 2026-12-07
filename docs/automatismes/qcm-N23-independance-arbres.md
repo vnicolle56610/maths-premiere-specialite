@@ -44,10 +44,10 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   },
   {
    "lettre": "D",
-   "theme": "",
-   "duree": "",
-   "consigne": "Choisir rapidement la bonne réponse. Une seule réponse correcte.",
-   "qcm": true,
+   "theme": "Réponses courtes — type épreuve",
+   "duree": "6 min",
+   "consigne": "Écrire seulement le résultat demandé. Aucune justification attendue. Calculatrice interdite.",
+   "qcm": false,
    "figure": ""
   }
  ],
@@ -293,104 +293,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N23-D1",
    "serie": "D",
-   "theme": "",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(A\\)<\/span> et <span class=\"arithmatex\">\\(B\\)<\/span> indépendants, <span class=\"arithmatex\">\\(P(A)=0{,}2\\)<\/span>, <span class=\"arithmatex\">\\(P(B)=0{,}6\\)<\/span>. <span class=\"arithmatex\">\\(P(A\\cap B)=\\)<\/span>",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(A,B\\)<\/span> sont indépendants, <span class=\"arithmatex\">\\(P(A)=0{,}2\\)<\/span>, <span class=\"arithmatex\">\\(P(B)=0{,}6\\)<\/span>. Calculer <span class=\"arithmatex\">\\(P(A\\cap B)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(0{,}8\\)<\/span>",
-    "<span class=\"arithmatex\">\\(0{,}12\\)<\/span>",
-    "<span class=\"arithmatex\">\\(0{,}4\\)<\/span>",
-    "<span class=\"arithmatex\">\\(0{,}3\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "<span class=\"arithmatex\">\\(0{,}12\\)<\/span>",
-   "methode": "Traduire l'énoncé en formule. Écarter les réponses impossibles ou incohérentes."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{0{,}12}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N23-D2",
    "serie": "D",
-   "theme": "",
-   "type": "qcm",
-   "enonce": "Si <span class=\"arithmatex\">\\(P_A(B)=P(B)\\)<\/span>, alors",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(P(A)&gt;0\\)<\/span> et <span class=\"arithmatex\">\\(P_A(B)=P(B)\\)<\/span>. Que conclure sur <span class=\"arithmatex\">\\(A,B\\)<\/span> ?",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(A=B\\)<\/span>",
-    "<span class=\"arithmatex\">\\(A\\)<\/span> et <span class=\"arithmatex\">\\(B\\)<\/span> incompatibles",
-    "<span class=\"arithmatex\">\\(A\\)<\/span> et <span class=\"arithmatex\">\\(B\\)<\/span> indépendants",
-    "<span class=\"arithmatex\">\\(B=\\overline A\\)<\/span>"
-   ],
-   "bonne": 2,
-   "corrige": "<span class=\"arithmatex\">\\(A\\)<\/span> et <span class=\"arithmatex\">\\(B\\)<\/span> indépendants",
-   "methode": "Traduire l'énoncé en formule. Écarter les réponses impossibles ou incohérentes."
+   "choix": [],
+   "bonne": null,
+   "corrige": "Ils sont indépendants.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N23-D3",
    "serie": "D",
-   "theme": "",
-   "type": "qcm",
-   "enonce": "Sur un arbre, la probabilité d'un chemin s'obtient par",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Sur un arbre pondéré, quelle opération donne la probabilité d'un chemin ?",
    "contexte": [],
-   "choix": [
-    "somme",
-    "produit",
-    "quotient",
-    "complément"
-   ],
-   "bonne": 1,
-   "corrige": "produit",
-   "methode": "Traduire l'énoncé en formule. Écarter les réponses impossibles ou incohérentes."
+   "choix": [],
+   "bonne": null,
+   "corrige": "Le produit des probabilités des branches.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N23-D4",
    "serie": "D",
-   "theme": "",
-   "type": "qcm",
-   "enonce": "Si deux événements sont incompatibles et de probabilités non nulles, ils sont",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Deux événements incompatibles de probabilités non nulles peuvent-ils être indépendants ?",
    "contexte": [],
-   "choix": [
-    "indépendants",
-    "non indépendants",
-    "complémentaires",
-    "certains"
-   ],
-   "bonne": 1,
-   "corrige": "car <span class=\"arithmatex\">\\(P(A\\cap B)=\\)<\/span><wbr><span class=\"arithmatex\">\\(0\\neq P(A)P(B)\\)<\/span>.",
-   "methode": "Traduire l'énoncé en formule. Écarter les réponses impossibles ou incohérentes."
+   "choix": [],
+   "bonne": null,
+   "corrige": "Non.",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N23-D5",
    "serie": "D",
-   "theme": "",
-   "type": "qcm",
-   "enonce": "Deux essais indépendants, <span class=\"arithmatex\">\\(p=0{,}3\\)<\/span>. Probabilité de deux succès :",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "Deux essais indépendants ont chacun une probabilité de succès de <span class=\"arithmatex\">\\(0{,}3\\)<\/span>. Calculer la probabilité de deux succès.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(0{,}6\\)<\/span>",
-    "<span class=\"arithmatex\">\\(0{,}09\\)<\/span>",
-    "<span class=\"arithmatex\">\\(0{,}49\\)<\/span>",
-    "<span class=\"arithmatex\">\\(0{,}21\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "car <span class=\"arithmatex\">\\(0{,}3^2=0{,}09\\)<\/span>.",
-   "methode": "Traduire l'énoncé en formule. Écarter les réponses impossibles ou incohérentes."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{0{,}09}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
    "id": "N23-D6",
    "serie": "D",
-   "theme": "",
-   "type": "qcm",
-   "enonce": "<span class=\"arithmatex\">\\(P(A\\cap B)=0{,}08\\)<\/span>, <span class=\"arithmatex\">\\(P(B)=0{,}4\\)<\/span>. <span class=\"arithmatex\">\\(P_B(A)=\\)<\/span>",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(P(A\\cap B)=0{,}08\\)<\/span>, <span class=\"arithmatex\">\\(P(B)=0{,}4\\)<\/span>. Calculer <span class=\"arithmatex\">\\(P_B(A)\\)<\/span>.",
    "contexte": [],
-   "choix": [
-    "<span class=\"arithmatex\">\\(0{,}32\\)<\/span>",
-    "<span class=\"arithmatex\">\\(0{,}2\\)<\/span>",
-    "<span class=\"arithmatex\">\\(0{,}48\\)<\/span>",
-    "<span class=\"arithmatex\">\\(5\\)<\/span>"
-   ],
-   "bonne": 1,
-   "corrige": "car <span class=\"arithmatex\">\\(0{,}08/0{,}4=0{,}2\\)<\/span>.",
-   "methode": "Traduire l'énoncé en formule. Écarter les réponses impossibles ou incohérentes."
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{0{,}2}\\)<\/span>",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]
 }

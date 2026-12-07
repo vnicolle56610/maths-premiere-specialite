@@ -118,40 +118,40 @@ description: "24 questions d'automatismes de Première spécialité (dérivées 
     <div class="auto-methode"><strong>Méthode.</strong> Identifier <span class="arithmatex">\(u\)</span> et <span class="arithmatex">\(v\)</span> avant d'appliquer une formule. La multiplication numérique explicite s'écrit <span class="arithmatex">\(\times\)</span> si elle évite une ambiguïté.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Un quotient est défini seulement lorsque son dénominateur est non nul.</div>
 
-## Série D — Type épreuve anticipée : QCM
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 5 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir une seule réponse. Aucune justification n'est demandée.
+**Consigne.** Écrire seulement le résultat demandé. Aucune justification attendue. Calculatrice interdite.
 </div>
 
 <ol class="auto-questions">
-<li value="1">La dérivée de <span class="arithmatex">\(x^4\)</span> est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(x^3\)</span></li><li><span class="arithmatex">\(4x^3\)</span></li><li><span class="arithmatex">\(4x^4\)</span></li><li><span class="arithmatex">\(x^5\)</span></li></ol></li>
-<li value="2">La dérivée de <span class="arithmatex">\(5x^2-3x+1\)</span> est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(10x-3\)</span></li><li><span class="arithmatex">\(5x-3\)</span></li><li><span class="arithmatex">\(10x+1\)</span></li><li><span class="arithmatex">\(5x^2-3\)</span></li></ol></li>
-<li value="3">La dérivée de <span class="arithmatex">\(\dfrac1x\)</span> est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(\dfrac1{x^2}\)</span></li><li><span class="arithmatex">\(-\dfrac1{x^2}\)</span></li><li><span class="arithmatex">\(-\dfrac1x\)</span></li><li><span class="arithmatex">\(x^2\)</span></li></ol></li>
-<li value="4"><span class="arithmatex">\(f(x)=x^2+4x\)</span>. Alors <span class="arithmatex">\(f'(2)=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(4\)</span></li><li><span class="arithmatex">\(6\)</span></li><li><span class="arithmatex">\(8\)</span></li><li><span class="arithmatex">\(12\)</span></li></ol></li>
-<li value="5">La dérivée de <span class="arithmatex">\((x^2+1)(x-2)\)</span> est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(2x(x-2)+x^2+1\)</span></li><li><span class="arithmatex">\(2x+x-2\)</span></li><li><span class="arithmatex">\((2x)(1)\)</span></li><li><span class="arithmatex">\(x^2+1\)</span></li></ol></li>
-<li value="6">La dérivée d'une constante est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(1\)</span></li><li><span class="arithmatex">\(x\)</span></li><li><span class="arithmatex">\(0\)</span></li><li><span class="arithmatex">\(la constante\)</span></li></ol></li>
+<li value="1">Soit <span class="arithmatex">\(f(x)=x^4\)</span>. Donner <span class="arithmatex">\(f'(x)\)</span>.</li>
+<li value="2">Soit <span class="arithmatex">\(g(x)=5x^2-3x+1\)</span>. Donner <span class="arithmatex">\(g'(x)\)</span>.</li>
+<li value="3">Soit <span class="arithmatex">\(h(x)=\dfrac1x\)</span>, <span class="arithmatex">\(x\ne0\)</span>. Donner <span class="arithmatex">\(h'(x)\)</span>.</li>
+<li value="4"><span class="arithmatex">\(f(x)=x^2+4x\)</span>. Calculer <span class="arithmatex">\(f'(2)\)</span>.</li>
+<li value="5">Soit <span class="arithmatex">\(p(x)=(x^2+1)(x-2)\)</span>. Donner <span class="arithmatex">\(p'(x)\)</span>.</li>
+<li value="6">Donner la dérivée d'une fonction constante.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Reconnaître la formule avant de calculer.</li><li>Dans un QCM, tester une valeur peut aider.</li><li>Attention aux signes.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Le piège classique : oublier le signe moins de <span class="arithmatex">\(\dfrac1x\)</span>.</li><li>Un produit n'a pas pour dérivée le produit des dérivées.</li></ul>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\((x^4)'=4x^3\)</span>.</li>
-    <li value="2"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\(5x^2\)</span> donne <span class="arithmatex">\(10x\)</span>, <span class="arithmatex">\(-3x\)</span> donne <span class="arithmatex">\(-3\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(\left(\dfrac1x\right)'=\)</span><wbr><span class="arithmatex">\(-\dfrac1{x^2}\)</span>.</li>
-    <li value="4"><strong class="auto-resultat">Réponse C</strong> : <span class="arithmatex">\(f'(x)=2x+4\)</span>, donc <span class="arithmatex">\(f'(2)=8\)</span>.</li>
-    <li value="5"><strong class="auto-resultat">Réponse A</strong> : On applique <span class="arithmatex">\((uv)'=u'v+uv'\)</span>.</li>
-    <li value="6"><strong class="auto-resultat">Réponse C</strong> : Une constante ne varie pas.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{f'(x)=4x^3}\)</span></li>
+    <li value="2"><span class="arithmatex">\(\boxed{g'(x)=10x-3}\)</span></li>
+    <li value="3"><span class="arithmatex">\(\boxed{h'(x)=-\dfrac1{x^2}}\)</span></li>
+    <li value="4"><span class="arithmatex">\(\boxed{f'(2)=8}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{p'(x)=3x^2-4x+1}\)</span> (ou <span class="arithmatex">\(2x(x-2)+x^2+1\)</span>)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{0}\)</span></li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Pour gagner du temps, mémoriser les dérivées usuelles et vérifier la structure : somme, produit ou quotient.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> La rapidité ne doit pas effacer les conditions de définition.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

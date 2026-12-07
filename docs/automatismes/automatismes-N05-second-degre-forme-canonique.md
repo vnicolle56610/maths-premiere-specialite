@@ -118,40 +118,40 @@ description: "24 questions d'automatismes de Première spécialité (second degr
     <div class="auto-methode"><strong>Méthode.</strong> Pour compléter le carré, retrouver le demi-coefficient du terme en <span class="arithmatex">\(x\)</span>, puis compenser le carré ajouté.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> La forme canonique sert à lire sommet et extremum ; la forme développée facilite certaines images.</div>
 
-## Série D — QCM cumulatif N01, N02 et N05
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Pour chaque question, choisir une seule réponse. Aucune justification n'est demandée.
+**Consigne.** Donner le résultat, sans justification.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Sommet de <span class="arithmatex">\(x\mapsto-2(x-3)^2+4\)</span> :<ol class="auto-choix" type="A"><li><span class="arithmatex">\((3;4)\)</span></li><li><span class="arithmatex">\((-3;4)\)</span></li><li><span class="arithmatex">\((3;-4)\)</span></li></ol></li>
-<li value="2">Extremum de <span class="arithmatex">\(x\mapsto3(x+1)^2-5\)</span> :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(\max 3\)</span></li><li><span class="arithmatex">\(\min -5\)</span></li><li><span class="arithmatex">\(\min 3\)</span></li></ol></li>
-<li value="3"><span class="arithmatex">\(x^2+4x+1=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\((x+2)^2-3\)</span></li><li><span class="arithmatex">\((x+2)^2+1\)</span></li><li><span class="arithmatex">\((x-2)^2-3\)</span></li></ol></li>
-<li value="4"><span class="arithmatex">\(x\in]-2;6]\)</span> :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(-2\leq x&lt;6\)</span></li><li><span class="arithmatex">\(-2&lt;x\leq6\)</span></li><li><span class="arithmatex">\(-2&lt;x&lt;6\)</span></li></ol></li>
-<li value="5">Si <span class="arithmatex">\(x=3\)</span>, alors <span class="arithmatex">\(x^2=9\)</span> :<ol class="auto-choix" type="A"><li>vrai</li><li>faux</li><li>indécidable</li></ol></li>
-<li value="6">Axe de <span class="arithmatex">\(x\mapsto(x+5)^2-7\)</span> :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(x=5\)</span></li><li><span class="arithmatex">\(x=-5\)</span></li><li><span class="arithmatex">\(y=-7\)</span></li></ol></li>
+<li value="1">Donner le sommet de la parabole <span class="arithmatex">\(y=-2(x-3)^2+4\)</span>.</li>
+<li value="2">Donner la nature et la valeur de l'extremum de <span class="arithmatex">\(x\mapsto3(x+1)^2-5\)</span> sur <span class="arithmatex">\(\mathbb R\)</span>.</li>
+<li value="3">Écrire <span class="arithmatex">\(x^2+4x+1\)</span> sous forme canonique.</li>
+<li value="4">Traduire <span class="arithmatex">\(x\in]-2;6]\)</span> par deux inégalités.</li>
+<li value="5">L'implication <span class="arithmatex">\(x=3\Rightarrow x^2=9\)</span> est-elle vraie ou fausse ?</li>
+<li value="6">Donner l'axe de symétrie de <span class="arithmatex">\(y=(x+5)^2-7\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Comparer avec la forme canonique.</li><li>Repérer les pièges de signe et de crochet.</li><li>En QCM, éliminer les réponses impossibles.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Une seule réponse est correcte.</li><li>Le signe dans <span class="arithmatex">\(x-\alpha\)</span> est un piège classique.</li></ul>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\(S(3;4)\)</span>.</li>
-    <li value="2"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(a&gt;0\)</span>, donc minimum <span class="arithmatex">\(-5\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\(x^2+4x+1=(x+2)^2-3\)</span>.</li>
-    <li value="4"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(x\in]-2;6]\Longleftrightarrow\)</span><wbr><span class="arithmatex">\(-2&lt;x\leq6\)</span>.</li>
-    <li value="5"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\(3^2=9\)</span>.</li>
-    <li value="6"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(x+5=x-(-5)\)</span>, donc <span class="arithmatex">\(x=-5\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{S(3;4)}\)</span></li>
+    <li value="2">Un minimum égal à <span class="arithmatex">\(-5\)</span>.</li>
+    <li value="3"><span class="arithmatex">\(\boxed{(x+2)^2-3}\)</span></li>
+    <li value="4"><span class="arithmatex">\(\boxed{-2&lt;x\leq6}\)</span></li>
+    <li value="5">Vraie.</li>
+    <li value="6"><span class="arithmatex">\(\boxed{x=-5}\)</span></li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Lire les paramètres avant de calculer. Pour compléter un carré, développer mentalement les réponses proposées.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Ne pas confondre sommet, axe et extremum : ce sont trois informations liées, mais différentes.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

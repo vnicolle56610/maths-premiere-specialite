@@ -118,40 +118,40 @@ description: "24 questions d'automatismes de Première spécialité (trigonomét
     <div class="auto-methode"><strong>Méthode.</strong> Une équation trigonométrique se lit géométriquement sur le cercle unité.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Les bornes de l'intervalle comptent : ici <span class="arithmatex">\(2\pi\)</span> est exclu.</div>
 
-## Série D — QCM : trigonométrie
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir la seule réponse correcte.
+**Consigne.** Écrire seulement le résultat demandé. Aucune justification attendue. Calculatrice interdite.
 </div>
 
 <ol class="auto-questions">
-<li value="1"><span class="arithmatex">\(\cos(\pi)\)</span> vaut<ol class="auto-choix" type="A"><li><span class="arithmatex">\(1\)</span></li><li><span class="arithmatex">\(0\)</span></li><li><span class="arithmatex">\(-1\)</span></li></ol></li>
-<li value="2"><span class="arithmatex">\(\sin(\pi)\)</span> vaut<ol class="auto-choix" type="A"><li><span class="arithmatex">\(0\)</span></li><li><span class="arithmatex">\(1\)</span></li><li><span class="arithmatex">\(-1\)</span></li></ol></li>
-<li value="3"><span class="arithmatex">\(\dfrac{3\pi}{2}\)</span> correspond à<ol class="auto-choix" type="A"><li><span class="arithmatex">\(180^\circ\)</span></li><li><span class="arithmatex">\(270^\circ\)</span></li><li><span class="arithmatex">\(360^\circ\)</span></li></ol></li>
-<li value="4"><span class="arithmatex">\(\cos\left(\dfrac{\pi}{3}\right)\)</span> vaut<ol class="auto-choix" type="A"><li><span class="arithmatex">\(\dfrac12\)</span></li><li><span class="arithmatex">\(\dfrac{\sqrt2}{2}\)</span></li><li><span class="arithmatex">\(\dfrac{\sqrt3}{2}\)</span></li></ol></li>
-<li value="5"><span class="arithmatex">\(\sin\left(-\dfrac{\pi}{6}\right)\)</span> vaut<ol class="auto-choix" type="A"><li><span class="arithmatex">\(\dfrac12\)</span></li><li><span class="arithmatex">\(-\dfrac12\)</span></li><li><span class="arithmatex">\(-\dfrac{\sqrt3}{2}\)</span></li></ol></li>
-<li value="6">Un angle associé à <span class="arithmatex">\(\dfrac{11\pi}{6}\)</span> dans <span class="arithmatex">\(\left]-\pi;\pi\right]\)</span> est<ol class="auto-choix" type="A"><li><span class="arithmatex">\(-\dfrac{\pi}{6}\)</span></li><li><span class="arithmatex">\(\dfrac{\pi}{6}\)</span></li><li><span class="arithmatex">\(\dfrac{5\pi}{6}\)</span></li></ol></li>
+<li value="1">Calculer <span class="arithmatex">\(\cos(\pi)\)</span>.</li>
+<li value="2">Calculer <span class="arithmatex">\(\sin(\pi)\)</span>.</li>
+<li value="3">Convertir <span class="arithmatex">\(\dfrac{3\pi}{2}\)</span> radians en degrés.</li>
+<li value="4">Calculer <span class="arithmatex">\(\cos\left(\dfrac\pi3\right)\)</span>.</li>
+<li value="5">Calculer <span class="arithmatex">\(\sin\left(-\dfrac\pi6\right)\)</span>.</li>
+<li value="6">Donner le représentant de <span class="arithmatex">\(\dfrac{11\pi}{6}\)</span> dans <span class="arithmatex">\(]-\pi;\pi]\)</span>, modulo <span class="arithmatex">\(2\pi\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Revenir au cercle unité.</li><li>Contrôler le quadrant pour le signe.</li><li>En QCM, une valeur remarquable suffit souvent.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li><span class="arithmatex">\(\pi\)</span> radians ne valent pas <span class="arithmatex">\(360^\circ\)</span>.</li><li>Soustraire <span class="arithmatex">\(2\pi\)</span> conserve le point.</li></ul>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse C</strong> : <span class="arithmatex">\(\cos(\pi)=-1\)</span>.</li>
-    <li value="2"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\(\sin(\pi)=0\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(\dfrac{3\pi}{2}=\)</span><wbr><span class="arithmatex">\(270^\circ\)</span>.</li>
-    <li value="4"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\(\cos\left(\dfrac{\pi}{3}\right)=\)</span><wbr><span class="arithmatex">\(\dfrac12\)</span>.</li>
-    <li value="5"><strong class="auto-resultat">Réponse B</strong> : <span class="arithmatex">\(\sin\left(-\dfrac{\pi}{6}\right)=\)</span><wbr><span class="arithmatex">\(-\dfrac12\)</span>.</li>
-    <li value="6"><strong class="auto-resultat">Réponse A</strong> : <span class="arithmatex">\(\dfrac{11\pi}{6}-2\pi=\)</span><wbr><span class="arithmatex">\(-\dfrac{\pi}{6}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{-1}\)</span></li>
+    <li value="2"><span class="arithmatex">\(\boxed{0}\)</span></li>
+    <li value="3"><span class="arithmatex">\(\boxed{270^\circ}\)</span></li>
+    <li value="4"><span class="arithmatex">\(\boxed{\dfrac12}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{-\dfrac12}\)</span></li>
+    <li value="6"><span class="arithmatex">\(\boxed{-\dfrac\pi6}\)</span></li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> La trigonométrie rapide repose sur trois réflexes : réduire, placer, lire les coordonnées.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Un angle associé n'est pas seulement une valeur proche : il doit différer d'un multiple de <span class="arithmatex">\(2\pi\)</span>.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 

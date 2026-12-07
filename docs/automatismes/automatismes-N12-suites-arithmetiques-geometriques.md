@@ -118,40 +118,40 @@ description: "24 questions d'automatismes de Première spécialité (suites arit
     <div class="auto-methode"><strong>Méthode.</strong> Pour une suite géométrique, on multiplie toujours par le même nombre.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Une baisse ne signifie pas raison négative : le coefficient est souvent entre <span class="arithmatex">\(0\)</span> et <span class="arithmatex">\(1\)</span>.</div>
 
-## Série D — Type épreuve anticipée : QCM
+## Série D — Réponses courtes : type épreuve
 
 <p class="auto-meta">⏱ 5 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Choisir une seule réponse. Aucune justification n'est demandée.
+**Consigne.** Écrire seulement le résultat demandé. Aucune justification attendue. Calculatrice interdite.
 </div>
 
 <ol class="auto-questions">
-<li value="1"><span class="arithmatex">\(u_n=5+2n\)</span>. Nature :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(arithmétique\)</span></li><li><span class="arithmatex">\(géométrique\)</span></li><li><span class="arithmatex">\(constante\)</span></li><li><span class="arithmatex">\(aucune\)</span></li></ol></li>
-<li value="2"><span class="arithmatex">\(v_n=4\times3^n\)</span>. Raison :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(4\)</span></li><li><span class="arithmatex">\(3\)</span></li><li><span class="arithmatex">\(12\)</span></li><li><span class="arithmatex">\(n\)</span></li></ol></li>
-<li value="3">Suite arithmétique <span class="arithmatex">\(u_0=2\)</span>, <span class="arithmatex">\(r=5\)</span>. <span class="arithmatex">\(u_3=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(7\)</span></li><li><span class="arithmatex">\(10\)</span></li><li><span class="arithmatex">\(15\)</span></li><li><span class="arithmatex">\(17\)</span></li></ol></li>
-<li value="4">Suite géométrique <span class="arithmatex">\(v_0=2\)</span>, <span class="arithmatex">\(q=5\)</span>. <span class="arithmatex">\(v_3=\)</span><ol class="auto-choix" type="A"><li><span class="arithmatex">\(15\)</span></li><li><span class="arithmatex">\(30\)</span></li><li><span class="arithmatex">\(125\)</span></li><li><span class="arithmatex">\(250\)</span></li></ol></li>
-<li value="5">Augmenter de <span class="arithmatex">\(8\,\%\)</span>, c'est multiplier par :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(0{,}08\)</span></li><li><span class="arithmatex">\(0{,}92\)</span></li><li><span class="arithmatex">\(1{,}08\)</span></li><li><span class="arithmatex">\(8\)</span></li></ol></li>
-<li value="6">Si <span class="arithmatex">\(u_{n+1}=u_n-4\)</span>, la raison est :<ol class="auto-choix" type="A"><li><span class="arithmatex">\(-4\)</span></li><li><span class="arithmatex">\(4\)</span></li><li><span class="arithmatex">\(u_n\)</span></li><li><span class="arithmatex">\(n-4\)</span></li></ol></li>
+<li value="1"><span class="arithmatex">\(u_n=5+2n\)</span>. Donner la nature de cette suite.</li>
+<li value="2"><span class="arithmatex">\(v_n=4\times3^n\)</span>. Donner sa raison géométrique.</li>
+<li value="3">Une suite arithmétique vérifie <span class="arithmatex">\(u_0=2\)</span> et <span class="arithmatex">\(r=5\)</span>. Calculer <span class="arithmatex">\(u_3\)</span>.</li>
+<li value="4">Une suite géométrique vérifie <span class="arithmatex">\(v_0=2\)</span> et <span class="arithmatex">\(q=5\)</span>. Calculer <span class="arithmatex">\(v_3\)</span>.</li>
+<li value="5">Donner le coefficient multiplicateur d'une hausse de <span class="arithmatex">\(8\,\%\)</span>.</li>
+<li value="6"><span class="arithmatex">\(u_{n+1}=u_n-4\)</span>. Donner la raison de cette suite arithmétique.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Lire la forme de la formule.</li><li><span class="arithmatex">\(a+nr\)</span> : arithmétique.</li><li><span class="arithmatex">\(a q^n\)</span> : géométrique.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Dans <span class="arithmatex">\(a q^n\)</span>, <span class="arithmatex">\(a\)</span> n'est pas la raison.</li><li>Un pourcentage d'augmentation donne un coefficient <span class="arithmatex">\(&gt;1\)</span>.</li></ul>
+    <p><strong>Conseils</strong></p><p>Numéroter les réponses. Si une question bloque, poursuivre puis y revenir.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes, unités et nature de la réponse.</p>
 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Réponse A</strong> : Forme <span class="arithmatex">\(u_0+nr\)</span>.</li>
-    <li value="2"><strong class="auto-resultat">Réponse B</strong> : Dans <span class="arithmatex">\(4\times3^n\)</span>, la raison est <span class="arithmatex">\(3\)</span>.</li>
-    <li value="3"><strong class="auto-resultat">Réponse D</strong> : <span class="arithmatex">\(u_3=2+3\times5=17\)</span>.</li>
-    <li value="4"><strong class="auto-resultat">Réponse D</strong> : <span class="arithmatex">\(v_3=2\times5^3=250\)</span>.</li>
-    <li value="5"><strong class="auto-resultat">Réponse C</strong> : <span class="arithmatex">\(1+0{,}08=1{,}08\)</span>.</li>
-    <li value="6"><strong class="auto-resultat">Réponse A</strong> : On ajoute toujours <span class="arithmatex">\(-4\)</span>.</li>
+    <li value="1">Arithmétique, de raison <span class="arithmatex">\(2\)</span>.</li>
+    <li value="2"><span class="arithmatex">\(\boxed{q=3}\)</span></li>
+    <li value="3"><span class="arithmatex">\(\boxed{u_3=17}\)</span></li>
+    <li value="4"><span class="arithmatex">\(\boxed{v_3=250}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{1{,}08}\)</span></li>
+    <li value="6"><span class="arithmatex">\(\boxed{r=-4}\)</span></li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Repérer le modèle avant de calculer : addition répétée ou multiplication répétée.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Le nombre de pas dépend du rang initial indiqué dans l'énoncé.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
 
 ---
 
