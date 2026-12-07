@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Première spécialité – Exponentielle II : modèles : exercices et QCM corrigés"
-description: "24 questions d'automatismes de Première spécialité (exponentielle II : modèles), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Première spécialité – Exponentielle II : modèles : exercices corrigés et entraînement interactif"
+description: "24 questions d'automatismes de Première spécialité (exponentielle II : modèles), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N21 — Exponentielle II : modèles
@@ -8,7 +8,7 @@ description: "24 questions d'automatismes de Première spécialité (exponentiel
 24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N21-exponentielle-ii.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N21-exponentielle-ii.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N21_EXPONENTIELLE_II_MODELES.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N21-exponentielle-ii.md){ .md-button }
 </div>

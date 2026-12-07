@@ -1,9 +1,9 @@
 ---
-title: "QCM automatismes Première spécialité – Nombre dérivé et dérivation (interactif, corrigé)"
-description: "QCM en ligne d'automatismes de Première spécialité (nombre dérivé et dérivation) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
+title: "Automatismes Première spécialité – Nombre dérivé et dérivation : entraînement interactif corrigé"
+description: "Entraînement en ligne aux automatismes de Première spécialité (nombre dérivé et dérivation) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
 ---
 
-# QCM interactif — Nombre dérivé et dérivation
+# Entraînement interactif — Nombre dérivé et dérivation
 
 Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se passe dans le navigateur.
 
@@ -359,4 +359,4 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
 }
 </script>
 
-<noscript>Le QCM interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N08-nombre-derive-derivation/">en lecture</a>.</noscript>
+<noscript>L'entraînement interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N08-nombre-derive-derivation/">en lecture</a>.</noscript>

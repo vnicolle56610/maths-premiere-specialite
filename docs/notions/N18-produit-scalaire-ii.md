@@ -30,7 +30,7 @@ Cette seconde partie du produit scalaire développe les identités utiles et les
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N18 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N18-produit-scalaire-ii.md)
+- ⚡ [Automatismes N18 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N18-produit-scalaire-ii.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Notions essentielles

@@ -30,7 +30,7 @@ Les suites décrivent des phénomènes discrets, étape par étape. Cette notion
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N11 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N11-suites-definition.md)
+- ⚡ [Automatismes N11 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N11-suites-definition.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 <!-- PARCOURS-GUIDE:START -->

@@ -35,7 +35,7 @@ Le taux de variation mesure une évolution moyenne entre deux valeurs. Il relie 
 <!-- AUTO-EVAL:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N07 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N07-taux-de-variation.md)
+- ⚡ [Automatismes N07 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N07-taux-de-variation.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 <!-- PARCOURS-GUIDE:START -->

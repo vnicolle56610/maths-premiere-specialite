@@ -1,9 +1,9 @@
 ---
-title: "QCM automatismes Première spécialité – Suites : définition et premiers raisonnements (interactif, corrigé)"
-description: "QCM en ligne d'automatismes de Première spécialité (suites : définition et premiers raisonnements) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
+title: "Automatismes Première spécialité – Suites : définition et premiers raisonnements : entraînement interactif corrigé"
+description: "Entraînement en ligne aux automatismes de Première spécialité (suites : définition et premiers raisonnements) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
 ---
 
-# QCM interactif — Suites : définition et premiers raisonnements
+# Entraînement interactif — Suites : définition et premiers raisonnements
 
 Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se passe dans le navigateur.
 
@@ -358,4 +358,4 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
 }
 </script>
 
-<noscript>Le QCM interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N11-suites-definition/">en lecture</a>.</noscript>
+<noscript>L'entraînement interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N11-suites-definition/">en lecture</a>.</noscript>

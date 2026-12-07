@@ -30,7 +30,7 @@ Les équations de droites relient géométrie, calcul et fonctions affines. Cett
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N15 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N15-droites-equations.md)
+- ⚡ [Automatismes N15 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N15-droites-equations.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Notions essentielles

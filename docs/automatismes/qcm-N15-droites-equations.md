@@ -1,9 +1,9 @@
 ---
-title: "QCM automatismes Première spécialité – Droites et équations (interactif, corrigé)"
-description: "QCM en ligne d'automatismes de Première spécialité (droites et équations) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
+title: "Automatismes Première spécialité – Droites et équations : entraînement interactif corrigé"
+description: "Entraînement en ligne aux automatismes de Première spécialité (droites et équations) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
 ---
 
-# QCM interactif — Droites et équations
+# Entraînement interactif — Droites et équations
 
 Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se passe dans le navigateur.
 
@@ -352,4 +352,4 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
 }
 </script>
 
-<noscript>Le QCM interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N15-droites-equations/">en lecture</a>.</noscript>
+<noscript>L'entraînement interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N15-droites-equations/">en lecture</a>.</noscript>

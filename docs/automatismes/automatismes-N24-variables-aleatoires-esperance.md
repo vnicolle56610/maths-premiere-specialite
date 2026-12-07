@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Première spécialité – Variables aléatoires et espérance : exercices et QCM corrigés"
-description: "24 questions d'automatismes de Première spécialité (variables aléatoires et espérance), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Première spécialité – Variables aléatoires et espérance : exercices corrigés et entraînement interactif"
+description: "24 questions d'automatismes de Première spécialité (variables aléatoires et espérance), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N24 — Variables aléatoires et espérance
@@ -8,7 +8,7 @@ description: "24 questions d'automatismes de Première spécialité (variables a
 24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N24-variables-aleatoires-esperance.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N24-variables-aleatoires-esperance.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N24_VARIABLES_ALEATOIRES_ESPERANCE.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N24-variables-aleatoires-esperance.md){ .md-button }
 </div>

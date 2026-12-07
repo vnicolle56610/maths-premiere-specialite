@@ -31,7 +31,7 @@ Les fonctions décrivent des dépendances entre grandeurs. Cette notion reprend 
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N03 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N03-fonctions-lectures-variations.md)
+- ⚡ [Automatismes N03 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N03-fonctions-lectures-variations.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 <!-- PARCOURS-GUIDE:START -->

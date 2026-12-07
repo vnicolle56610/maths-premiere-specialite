@@ -1,9 +1,9 @@
 ---
-title: "QCM automatismes Première spécialité – Second degré II (partie 1) : formes, racines, signe et discriminant (interactif, corrigé)"
-description: "QCM en ligne d'automatismes de Première spécialité (second degré II (partie 1) : formes, racines, signe et discriminant) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
+title: "Automatismes Première spécialité – Second degré II (partie 1) : formes, racines, signe et discriminant : entraînement interactif corrigé"
+description: "Entraînement en ligne aux automatismes de Première spécialité (second degré II (partie 1) : formes, racines, signe et discriminant) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
 ---
 
-# QCM interactif — Second degré II (partie 1) : formes, racines, signe et discriminant
+# Entraînement interactif — Second degré II (partie 1) : formes, racines, signe et discriminant
 
 Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se passe dans le navigateur.
 
@@ -344,4 +344,4 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
 }
 </script>
 
-<noscript>Le QCM interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N06-second-degre-racines-signe-discriminant/">en lecture</a>.</noscript>
+<noscript>L'entraînement interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N06-second-degre-racines-signe-discriminant/">en lecture</a>.</noscript>

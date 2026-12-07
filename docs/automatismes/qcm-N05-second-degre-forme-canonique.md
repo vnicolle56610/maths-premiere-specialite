@@ -1,9 +1,9 @@
 ---
-title: "QCM automatismes Première spécialité – Second degré I : fonction carré et forme canonique (interactif, corrigé)"
-description: "QCM en ligne d'automatismes de Première spécialité (second degré I : fonction carré et forme canonique) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
+title: "Automatismes Première spécialité – Second degré I : fonction carré et forme canonique : entraînement interactif corrigé"
+description: "Entraînement en ligne aux automatismes de Première spécialité (second degré I : fonction carré et forme canonique) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
 ---
 
-# QCM interactif — Second degré I : fonction carré et forme canonique
+# Entraînement interactif — Second degré I : fonction carré et forme canonique
 
 Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se passe dans le navigateur.
 
@@ -350,4 +350,4 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
 }
 </script>
 
-<noscript>Le QCM interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N05-second-degre-forme-canonique/">en lecture</a>.</noscript>
+<noscript>L'entraînement interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N05-second-degre-forme-canonique/">en lecture</a>.</noscript>

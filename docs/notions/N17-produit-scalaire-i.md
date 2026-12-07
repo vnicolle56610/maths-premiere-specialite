@@ -30,7 +30,7 @@ Le produit scalaire permet de calculer avec les longueurs, les angles et l’ort
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N17 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N17-produit-scalaire-i.md)
+- ⚡ [Automatismes N17 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N17-produit-scalaire-i.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Notions essentielles

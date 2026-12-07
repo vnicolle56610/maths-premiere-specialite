@@ -30,7 +30,7 @@ Les dérivées usuelles fournissent une boîte à outils pour étudier rapidemen
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N09 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N09-derivees-usuelles.md)
+- ⚡ [Automatismes N09 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N09-derivees-usuelles.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 <!-- PARCOURS-GUIDE:START -->

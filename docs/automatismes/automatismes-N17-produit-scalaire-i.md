@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Première spécialité – Produit scalaire I : exercices et QCM corrigés"
-description: "23 questions d'automatismes de Première spécialité (produit scalaire I), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Première spécialité – Produit scalaire I : exercices corrigés et entraînement interactif"
+description: "23 questions d'automatismes de Première spécialité (produit scalaire I), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N17 — Produit scalaire I
@@ -8,7 +8,7 @@ description: "23 questions d'automatismes de Première spécialité (produit sca
 23 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N17-produit-scalaire-i.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N17-produit-scalaire-i.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N17_PRODUIT_SCALAIRE_I.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N17-produit-scalaire-i.md){ .md-button }
 </div>

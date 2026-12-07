@@ -30,7 +30,7 @@ Les sommes permettent d’additionner les termes d’une suite et de modéliser 
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N13 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N13-sommes-modeles-discrets.md)
+- ⚡ [Automatismes N13 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N13-sommes-modeles-discrets.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Notions essentielles

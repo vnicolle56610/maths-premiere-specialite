@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Première spécialité – Produit scalaire II : exercices et QCM corrigés"
-description: "23 questions d'automatismes de Première spécialité (produit scalaire II), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Première spécialité – Produit scalaire II : exercices corrigés et entraînement interactif"
+description: "23 questions d'automatismes de Première spécialité (produit scalaire II), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N18 — Produit scalaire II
@@ -8,7 +8,7 @@ description: "23 questions d'automatismes de Première spécialité (produit sca
 23 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N18-produit-scalaire-ii.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N18-produit-scalaire-ii.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N18_PRODUIT_SCALAIRE_II.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N18-produit-scalaire-ii.md){ .md-button }
 </div>

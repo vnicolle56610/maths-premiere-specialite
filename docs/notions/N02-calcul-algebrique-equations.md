@@ -31,7 +31,7 @@ Le calcul algébrique permet de transformer une expression pour faire apparaîtr
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N02 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N02-calcul-algebrique-equations.md)
+- ⚡ [Automatismes N02 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N02-calcul-algebrique-equations.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 <!-- PARCOURS-GUIDE:START -->

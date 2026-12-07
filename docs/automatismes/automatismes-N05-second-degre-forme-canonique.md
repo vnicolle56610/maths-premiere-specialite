@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Première spécialité – Second degré I : fonction carré et forme canonique : exercices et QCM corrigés"
-description: "24 questions d'automatismes de Première spécialité (second degré I : fonction carré et forme canonique), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Première spécialité – Second degré I : fonction carré et forme canonique : exercices corrigés et entraînement interactif"
+description: "24 questions d'automatismes de Première spécialité (second degré I : fonction carré et forme canonique), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N05 — Second degré I : fonction carré et forme canonique
@@ -8,7 +8,7 @@ description: "24 questions d'automatismes de Première spécialité (second degr
 24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N05-second-degre-forme-canonique.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N05-second-degre-forme-canonique.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N05_SECOND_DEGRE_I.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N05-second-degre-i.md){ .md-button }
 </div>

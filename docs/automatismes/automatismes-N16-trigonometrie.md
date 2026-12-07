@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Première spécialité – Trigonométrie : exercices et QCM corrigés"
-description: "24 questions d'automatismes de Première spécialité (trigonométrie), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Première spécialité – Trigonométrie : exercices corrigés et entraînement interactif"
+description: "24 questions d'automatismes de Première spécialité (trigonométrie), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N16 — Trigonométrie
@@ -8,7 +8,7 @@ description: "24 questions d'automatismes de Première spécialité (trigonomét
 24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N16-trigonometrie.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N16-trigonometrie.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N16_TRIGONOMETRIE.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N16-trigonometrie.md){ .md-button }
 </div>

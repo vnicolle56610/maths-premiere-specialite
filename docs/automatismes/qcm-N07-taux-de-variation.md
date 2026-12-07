@@ -1,9 +1,9 @@
 ---
-title: "QCM automatismes Première spécialité – Taux de variation (interactif, corrigé)"
-description: "QCM en ligne d'automatismes de Première spécialité (taux de variation) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
+title: "Automatismes Première spécialité – Taux de variation : entraînement interactif corrigé"
+description: "Entraînement en ligne aux automatismes de Première spécialité (taux de variation) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
 ---
 
-# QCM interactif — Taux de variation
+# Entraînement interactif — Taux de variation
 
 Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se passe dans le navigateur.
 
@@ -347,4 +347,4 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
 }
 </script>
 
-<noscript>Le QCM interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N07-taux-de-variation/">en lecture</a>.</noscript>
+<noscript>L'entraînement interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N07-taux-de-variation/">en lecture</a>.</noscript>

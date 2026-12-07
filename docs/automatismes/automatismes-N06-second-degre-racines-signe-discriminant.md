@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Première spécialité – Second degré II (partie 1) : formes, racines, signe et discriminant : exercices et QCM corrigés"
-description: "24 questions d'automatismes de Première spécialité (second degré II (partie 1) : formes, racines, signe et discriminant), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Première spécialité – Second degré II (partie 1) : formes, racines, signe et discriminant : exercices corrigés et entraînement interactif"
+description: "24 questions d'automatismes de Première spécialité (second degré II (partie 1) : formes, racines, signe et discriminant), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N06 — Second degré II (partie 1) : formes, racines, signe et discriminant
@@ -8,7 +8,7 @@ description: "24 questions d'automatismes de Première spécialité (second degr
 24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N06-second-degre-racines-signe-discriminant.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N06-second-degre-racines-signe-discriminant.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N06_PARTIE_1_FORMES_RACINES_SIGNE_DISCRIMINANT.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N06-second-degre-ii.md){ .md-button }
 </div>

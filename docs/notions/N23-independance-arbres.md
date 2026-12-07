@@ -30,7 +30,7 @@ L’indépendance donne un critère pour simplifier certains calculs de probabil
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N23 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N23-independance-arbres.md)
+- ⚡ [Automatismes N23 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N23-independance-arbres.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Notions essentielles

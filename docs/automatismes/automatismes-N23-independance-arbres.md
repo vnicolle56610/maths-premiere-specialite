@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Première spécialité – Indépendance et arbres : exercices et QCM corrigés"
-description: "24 questions d'automatismes de Première spécialité (indépendance et arbres), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Première spécialité – Indépendance et arbres : exercices corrigés et entraînement interactif"
+description: "24 questions d'automatismes de Première spécialité (indépendance et arbres), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N23 — Indépendance et arbres
@@ -8,7 +8,7 @@ description: "24 questions d'automatismes de Première spécialité (indépendan
 24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N23-independance-arbres.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N23-independance-arbres.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N23_INDEPENDANCE_ARBRES.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N23-independance-arbres.md){ .md-button }
 </div>

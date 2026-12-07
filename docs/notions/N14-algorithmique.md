@@ -30,7 +30,7 @@ L’algorithmique rend les raisonnements exécutables étape par étape. Les exe
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N14 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N14-algorithmique.md)
+- ⚡ [Automatismes N14 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N14-algorithmique.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Notions essentielles

@@ -1,9 +1,9 @@
 ---
-title: "QCM automatismes Première spécialité – Second degré II (partie 2) : inéquations, optimisation et problèmes (interactif, corrigé)"
-description: "QCM en ligne d'automatismes de Première spécialité (second degré II (partie 2) : inéquations, optimisation et problèmes) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
+title: "Automatismes Première spécialité – Second degré II (partie 2) : inéquations, optimisation et problèmes : entraînement interactif corrigé"
+description: "Entraînement en ligne aux automatismes de Première spécialité (second degré II (partie 2) : inéquations, optimisation et problèmes) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
 ---
 
-# QCM interactif — Second degré II (partie 2) : inéquations, optimisation et problèmes
+# Entraînement interactif — Second degré II (partie 2) : inéquations, optimisation et problèmes
 
 Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se passe dans le navigateur.
 
@@ -349,4 +349,4 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
 }
 </script>
 
-<noscript>Le QCM interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N06-second-degre-inequations-optimisation/">en lecture</a>.</noscript>
+<noscript>L'entraînement interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N06-second-degre-inequations-optimisation/">en lecture</a>.</noscript>

@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Première spécialité – Fonction exponentielle I : exercices et QCM corrigés"
-description: "24 questions d'automatismes de Première spécialité (fonction exponentielle I), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Première spécialité – Fonction exponentielle I : exercices corrigés et entraînement interactif"
+description: "24 questions d'automatismes de Première spécialité (fonction exponentielle I), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N20 — Fonction exponentielle I
@@ -8,7 +8,7 @@ description: "24 questions d'automatismes de Première spécialité (fonction ex
 24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N20-fonction-exponentielle.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N20-fonction-exponentielle.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N20_EXPONENTIELLE_I.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N20-fonction-exponentielle.md){ .md-button }
 </div>

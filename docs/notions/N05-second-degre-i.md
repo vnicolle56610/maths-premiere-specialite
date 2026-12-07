@@ -31,7 +31,7 @@ Le second degré commence par l’étude de la fonction carré et des paraboles.
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N05 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N05-second-degre-forme-canonique.md)
+- ⚡ [Automatismes N05 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N05-second-degre-forme-canonique.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 <!-- PARCOURS-GUIDE:START -->

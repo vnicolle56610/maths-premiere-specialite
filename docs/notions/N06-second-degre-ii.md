@@ -34,8 +34,8 @@ Cette notion complète l’étude du second degré avec les racines, le discrimi
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N06 en ligne — Second degré II (partie 1) : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N06-second-degre-racines-signe-discriminant.md)
-- ⚡ [Automatismes N06 en ligne — Second degré II (partie 2) : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N06-second-degre-inequations-optimisation.md)
+- ⚡ [Automatismes N06 en ligne — Second degré II (partie 1) : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N06-second-degre-racines-signe-discriminant.md)
+- ⚡ [Automatismes N06 en ligne — Second degré II (partie 2) : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N06-second-degre-inequations-optimisation.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 <!-- PARCOURS-GUIDE:START -->

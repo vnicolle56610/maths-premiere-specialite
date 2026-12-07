@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Première spécialité – Suites arithmétiques et géométriques : exercices et QCM corrigés"
-description: "24 questions d'automatismes de Première spécialité (suites arithmétiques et géométriques), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Première spécialité – Suites arithmétiques et géométriques : exercices corrigés et entraînement interactif"
+description: "24 questions d'automatismes de Première spécialité (suites arithmétiques et géométriques), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N12 — Suites arithmétiques et géométriques
@@ -8,7 +8,7 @@ description: "24 questions d'automatismes de Première spécialité (suites arit
 24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N12-suites-arithmetiques-geometriques.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N12-suites-arithmetiques-geometriques.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N12_SUITES_ARITHMETIQUES_GEOMETRIQUES.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N12-suites-arithmetiques-geometriiques.md){ .md-button }
 </div>

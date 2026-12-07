@@ -1,9 +1,9 @@
 ---
-title: "QCM automatismes Première spécialité – Produit scalaire I (interactif, corrigé)"
-description: "QCM en ligne d'automatismes de Première spécialité (produit scalaire I) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
+title: "Automatismes Première spécialité – Produit scalaire I : entraînement interactif corrigé"
+description: "Entraînement en ligne aux automatismes de Première spécialité (produit scalaire I) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
 ---
 
-# QCM interactif — Produit scalaire I
+# Entraînement interactif — Produit scalaire I
 
 Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se passe dans le navigateur.
 
@@ -350,4 +350,4 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
 }
 </script>
 
-<noscript>Le QCM interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N17-produit-scalaire-i/">en lecture</a>.</noscript>
+<noscript>L'entraînement interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N17-produit-scalaire-i/">en lecture</a>.</noscript>

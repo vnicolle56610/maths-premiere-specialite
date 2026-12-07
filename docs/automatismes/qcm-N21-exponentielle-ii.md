@@ -1,9 +1,9 @@
 ---
-title: "QCM automatismes Première spécialité – Exponentielle II : modèles (interactif, corrigé)"
-description: "QCM en ligne d'automatismes de Première spécialité (exponentielle II : modèles) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
+title: "Automatismes Première spécialité – Exponentielle II : modèles : entraînement interactif corrigé"
+description: "Entraînement en ligne aux automatismes de Première spécialité (exponentielle II : modèles) : chronomètre, score immédiat et correction détaillée, sans calculatrice."
 ---
 
-# QCM interactif — Exponentielle II : modèles
+# Entraînement interactif — Exponentielle II : modèles
 
 Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se passe dans le navigateur.
 
@@ -344,4 +344,4 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
 }
 </script>
 
-<noscript>Le QCM interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N21-exponentielle-ii/">en lecture</a>.</noscript>
+<noscript>L'entraînement interactif nécessite JavaScript. Les énoncés et corrigés sont aussi disponibles <a href="../automatismes-N21-exponentielle-ii/">en lecture</a>.</noscript>

@@ -30,7 +30,7 @@ L’étude des variations met la dérivée au service de la résolution de probl
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N10 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N10-variations-extremums.md)
+- ⚡ [Automatismes N10 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N10-variations-extremums.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Notions essentielles

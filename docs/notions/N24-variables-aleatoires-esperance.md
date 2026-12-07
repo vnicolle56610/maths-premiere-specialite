@@ -30,7 +30,7 @@ Les variables aléatoires transforment une expérience en valeurs numériques. C
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N24 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N24-variables-aleatoires-esperance.md)
+- ⚡ [Automatismes N24 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N24-variables-aleatoires-esperance.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Notions essentielles

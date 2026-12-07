@@ -30,7 +30,7 @@ La géométrie repérée rassemble les outils de coordonnées, droites, distance
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
-- ⚡ [Automatismes N19 en ligne : énoncés, corrigés et QCM interactif](../automatismes/automatismes-N19-geometrie-reperee.md)
+- ⚡ [Automatismes N19 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N19-geometrie-reperee.md)
 <!-- AUTOMATISMES-WEB:END -->
 
 ## Notions essentielles

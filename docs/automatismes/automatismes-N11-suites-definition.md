@@ -1,6 +1,6 @@
 ---
-title: "Automatismes Première spécialité – Suites : définition et premiers raisonnements : exercices et QCM corrigés"
-description: "24 questions d'automatismes de Première spécialité (suites : définition et premiers raisonnements), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et QCM interactif."
+title: "Automatismes Première spécialité – Suites : définition et premiers raisonnements : exercices corrigés et entraînement interactif"
+description: "24 questions d'automatismes de Première spécialité (suites : définition et premiers raisonnements), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N11 — Suites : définition et premiers raisonnements
@@ -8,7 +8,7 @@ description: "24 questions d'automatismes de Première spécialité (suites : d�
 24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
-[⚡ Faire le QCM interactif](qcm-N11-suites-definition.md){ .md-button .md-button--primary }
+[⚡ Faire l'entraînement interactif](qcm-N11-suites-definition.md){ .md-button .md-button--primary }
 [📄 Diaporama PDF à projeter](AUTOMATISMES_N11_SUITES_DEFINITION.pdf){ .md-button }
 [📖 Revoir la notion](../notions/N11-suites-definition.md){ .md-button }
 </div>
