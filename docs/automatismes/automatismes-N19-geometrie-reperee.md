@@ -1,11 +1,11 @@
 ---
 title: "Automatismes Première spécialité – Géométrie repérée : exercices corrigés et entraînement interactif"
-description: "23 questions d'automatismes de Première spécialité (géométrie repérée), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
+description: "24 questions d'automatismes de Première spécialité (géométrie repérée), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N19 — Géométrie repérée
 
-23 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
+24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
 [⚡ Faire l'entraînement interactif](qcm-N19-geometrie-reperee.md){ .md-button .md-button--primary }
@@ -13,40 +13,37 @@ description: "23 questions d'automatismes de Première spécialité (géométrie
 [📖 Revoir la notion](../notions/N19-geometrie-reperee.md){ .md-button }
 </div>
 
-## Série A — Distances, milieux et cercles
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Utiliser les formules de base en repère orthonormé.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
+<div class="auto-figure"><img src="../figures/N19-geometrie-reperee-59ff27f148.svg" alt="Figure de la série A" width="373"></div>
+
 <ol class="auto-questions">
-<li value="1"><span class="arithmatex">\(A(-1;3)\)</span>, <span class="arithmatex">\(B(5;-1)\)</span>. Calculer les coordonnées du milieu <span class="arithmatex">\(I\)</span> de <span class="arithmatex">\([AB]\)</span>.</li>
-<li value="2">Avec les mêmes points, calculer <span class="arithmatex">\(AB^2\)</span>.</li>
-<li value="3">En déduire <span class="arithmatex">\(AB\)</span>.</li>
-<li value="4">Donner le centre et le rayon du cercle <span class="arithmatex">\((x-2)^2+(y+1)^2=9\)</span>.</li>
-<li value="5">Le point <span class="arithmatex">\(P(5;-1)\)</span> appartient-il à ce cercle ?</li>
-<li value="6">Écrire l'équation du cercle de centre <span class="arithmatex">\(C(1;-2)\)</span> et de rayon <span class="arithmatex">\(4\)</span>.</li>
+<li value="1">Donner l'équation réduite de la droite de coefficient directeur <span class="arithmatex">\(-2\)</span> passant par <span class="arithmatex">\((1\,;4)\)</span>.</li>
+<li value="2"><span class="arithmatex">\(\vec u\begin{pmatrix}3\\-2\end{pmatrix}\)</span> et <span class="arithmatex">\(\vec v\begin{pmatrix}4\\6\end{pmatrix}\)</span> sont-ils orthogonaux ?</li>
+<li value="3"><span class="arithmatex">\(A(-1\,;3)\)</span> et <span class="arithmatex">\(B(2\,;-4)\)</span>. Donner les coordonnées de <span class="arithmatex">\(\overrightarrow{AB}\)</span>.</li>
+<li value="4"><span class="arithmatex">\(f(x)=2(x-3)^2+1\)</span>. Donner les coordonnées du sommet de la parabole.</li>
+<li value="5">Figure 1 : diagramme en boîte. Donner la médiane et l'étendue.</li>
+<li value="6">On tire une carte dans un jeu de <span class="arithmatex">\(32\)</span> cartes. Donner la probabilité de ne pas tirer un cœur.</li>
 </ol>
-
-??? tip "Coup de pouce"
-
-    <p><strong>Conseils</strong></p><ul><li>Milieu : moyenne des abscisses et des ordonnées.</li><li>Distance : <span class="arithmatex">\(AB^2=\)</span><wbr><span class="arithmatex">\((x_B-x_A)^2+(y_B-y_A)^2\)</span>.</li><li>Cercle : <span class="arithmatex">\((x-a)^2+(y-b)^2=r^2\)</span>.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Dans <span class="arithmatex">\((y+1)^2\)</span>, le centre a pour ordonnée <span class="arithmatex">\(-1\)</span>.</li><li>Le rayon est la racine du second membre.</li></ul>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(I\left(\dfrac{-1+5}{2};\dfrac{3+(-1)}{2}\right)=\)</span><wbr><span class="arithmatex">\(\boxed{(2;1)}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(AB^2=\)</span><wbr><span class="arithmatex">\((5+1)^2+(-1-3)^2=\)</span><wbr><span class="arithmatex">\(36+16=\)</span><wbr><span class="arithmatex">\(\boxed{52}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(AB=\)</span><wbr><span class="arithmatex">\(\sqrt{52}=\)</span><wbr><span class="arithmatex">\(\boxed{2\sqrt{13}}\)</span>.</li>
-    <li value="4">Le centre est <span class="arithmatex">\(\boxed{(2;-1)}\)</span> et le rayon est <span class="arithmatex">\(\boxed{3}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\((5-2)^2+(-1+1)^2=9\)</span>, donc <span class="arithmatex">\(P\)</span> <span class="arithmatex">\(\boxed{\text{appartient}}\)</span> au cercle.</li>
-    <li value="6"><span class="arithmatex">\(\boxed{(x-1)^2+(y+2)^2=16}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{y=-2x+6}\)</span> (N15 : équation de droite)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{\text{oui}}\)</span> (N17 : orthogonalité)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{(3\,;-7)}\)</span> (N04 : coordonnées de <span class="arithmatex">\(\overrightarrow{AB}\)</span>)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{S(3\,;1)}\)</span> (N05 : forme canonique)</li>
+    <li value="5">médiane <span class="arithmatex">\(\boxed{7}\)</span> ; étendue <span class="arithmatex">\(\boxed{10}\)</span> (statistiques)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{\tfrac34}\)</span> (événement contraire)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> En repère orthonormé, les distances et les cercles se calculent avec Pythagore.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Ne pas confondre rayon et rayon au carré dans l'équation d'un cercle.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(4=-2\times1+p\)</span>. Q2 : <span class="arithmatex">\(3\times4+(-2)\times6=0\)</span>. Q6 : <span class="arithmatex">\(1-\frac{8}{32}\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : extrémité moins origine. Q5 : étendue : maximum moins minimum.</div>
 
 ## Série B — Droites en repère
 
@@ -131,7 +128,8 @@ description: "23 questions d'automatismes de Première spécialité (géométrie
 <li value="2">Donner un vecteur normal à <span class="arithmatex">\(4x+y-1=0\)</span>.</li>
 <li value="3">Donner les coordonnées d'un vecteur directeur de la droite <span class="arithmatex">\(x=3\)</span>.</li>
 <li value="4">Donner les coordonnées du milieu <span class="arithmatex">\(I\)</span> de <span class="arithmatex">\([AB]\)</span>, avec <span class="arithmatex">\(A(2;-1)\)</span> et <span class="arithmatex">\(B(6;5)\)</span>.</li>
-<li value="5">Dans un repère orthonormé, deux droites ont pour coefficients directeurs <span class="arithmatex">\(2\)</span> et <span class="arithmatex">\(-\dfrac12\)</span>. Quelle est leur position relative ?</li>
+<li value="5"><span class="arithmatex">\(f(x)=\dfrac{x+1}{x-2}\)</span>. Donner <span class="arithmatex">\(f'(x)\)</span>.</li>
+<li value="6">Une grandeur subit deux hausses successives de <span class="arithmatex">\(10\,\%\)</span>. Donner la hausse globale.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -146,7 +144,8 @@ description: "23 questions d'automatismes de Première spécialité (géométrie
     <li value="2"><span class="arithmatex">\(\boxed{\vec n\left(\begin{smallmatrix}4\\1\end{smallmatrix}\right)}\)</span></li>
     <li value="3"><span class="arithmatex">\(\boxed{\vec u\left(\begin{smallmatrix}0\\1\end{smallmatrix}\right)}\)</span></li>
     <li value="4"><span class="arithmatex">\(\boxed{I(4;2)}\)</span></li>
-    <li value="5">Perpendiculaires.</li>
+    <li value="5"><span class="arithmatex">\(\boxed{f'(x)=\dfrac{-3}{(x-2)^2}}\)</span> (retour N09)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{+21\,\%}\)</span> (retour N13)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

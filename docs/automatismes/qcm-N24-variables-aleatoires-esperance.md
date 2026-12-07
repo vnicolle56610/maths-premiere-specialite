@@ -20,11 +20,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "",
-   "duree": "",
-   "consigne": "Lire une loi de probabilité et calculer ses premiers indicateurs.",
+   "theme": "Réactivation — notions des chapitres précédents",
+   "duree": "6 min",
+   "consigne": "Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.",
    "qcm": false,
-   "figure": ""
+   "figure": "<div class=\"auto-figure\"><img src=\"../figures/N24-variables-aleatoires-esperance-9402e86105.svg\" alt=\"Figure de la série A\" width=\"369\"><\/div>"
   },
   {
    "lettre": "B",
@@ -55,89 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N24-A1",
    "serie": "A",
-   "theme": "",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Une variable aléatoire <span class=\"arithmatex\">\\(X\\)<\/span> prend les valeurs <span class=\"arithmatex\">\\(0;1;2\\)<\/span> avec probabilités <span class=\"arithmatex\">\\(0{,}2\\)<\/span> ; <span class=\"arithmatex\">\\(0{,}5\\)<\/span> ; <span class=\"arithmatex\">\\(0{,}3\\)<\/span>. Calculer <span class=\"arithmatex\">\\(P(X\\geqslant1)\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(P(A)=0{,}3\\)<\/span>, <span class=\"arithmatex\">\\(P_A(B)=0{,}2\\)<\/span> et <span class=\"arithmatex\">\\(P_{\\overline A}(B)=0{,}5\\)<\/span>. Calculer <span class=\"arithmatex\">\\(P(B)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(P(X\\geqslant1)=\\)<\/span><wbr><span class=\"arithmatex\">\\(0{,}5+0{,}3=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{0{,}8}\\)<\/span>.",
-   "methode": "Construire deux lignes : valeurs puis probabilités. Calculer séparément <span class=\"arithmatex\">\\(E(X)\\)<\/span>, <span class=\"arithmatex\">\\(E(X^2)\\)<\/span>, puis <span class=\"arithmatex\">\\(V(X)\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{0{,}41}\\)<\/span> (N23 : arbre)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(0{,}3\\times0{,}2+0{,}7\\times0{,}5=\\)<\/span><wbr><span class=\"arithmatex\">\\(0{,}06+0{,}35\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{2\\times10+3\\times16}{5}\\)<\/span>."
   },
   {
    "id": "N24-A2",
    "serie": "A",
-   "theme": "",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Calculer <span class=\"arithmatex\">\\(E(X)\\)<\/span>.",
-   "contexte": [
-    "<strong>Q1.<\/strong> Une variable aléatoire <span class=\"arithmatex\">\\(X\\)<\/span> prend les valeurs <span class=\"arithmatex\">\\(0;1;2\\)<\/span> avec probabilités <span class=\"arithmatex\">\\(0{,}2\\)<\/span> ; <span class=\"arithmatex\">\\(0{,}5\\)<\/span> ; <span class=\"arithmatex\">\\(0{,}3\\)<\/span>. Calculer <span class=\"arithmatex\">\\(P(X\\geqslant1)\\)<\/span>."
-   ],
+   "enonce": "Notes : <span class=\"arithmatex\">\\(10\\)<\/span> de coefficient <span class=\"arithmatex\">\\(2\\)<\/span> et <span class=\"arithmatex\">\\(16\\)<\/span> de coefficient <span class=\"arithmatex\">\\(3\\)<\/span>. Calculer la moyenne pondérée.",
+   "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(E(X)=\\)<\/span><wbr><span class=\"arithmatex\">\\(0\\times0{,}2+1\\times0{,}5+2\\times0{,}3=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{1{,}1}\\)<\/span>.",
-   "methode": "Construire deux lignes : valeurs puis probabilités. Calculer séparément <span class=\"arithmatex\">\\(E(X)\\)<\/span>, <span class=\"arithmatex\">\\(E(X^2)\\)<\/span>, puis <span class=\"arithmatex\">\\(V(X)\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{13{,}6}\\)<\/span> (moyenne pondérée)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(0{,}3\\times0{,}2+0{,}7\\times0{,}5=\\)<\/span><wbr><span class=\"arithmatex\">\\(0{,}06+0{,}35\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{2\\times10+3\\times16}{5}\\)<\/span>."
   },
   {
    "id": "N24-A3",
    "serie": "A",
-   "theme": "",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Calculer <span class=\"arithmatex\">\\(E(X^2)\\)<\/span>.",
-   "contexte": [
-    "<strong>Q1.<\/strong> Une variable aléatoire <span class=\"arithmatex\">\\(X\\)<\/span> prend les valeurs <span class=\"arithmatex\">\\(0;1;2\\)<\/span> avec probabilités <span class=\"arithmatex\">\\(0{,}2\\)<\/span> ; <span class=\"arithmatex\">\\(0{,}5\\)<\/span> ; <span class=\"arithmatex\">\\(0{,}3\\)<\/span>. Calculer <span class=\"arithmatex\">\\(P(X\\geqslant1)\\)<\/span>.",
-    "<strong>Q2.<\/strong> Calculer <span class=\"arithmatex\">\\(E(X)\\)<\/span>."
-   ],
+   "enonce": "Figure 1 : résoudre graphiquement <span class=\"arithmatex\">\\(f(x)\\geq0\\)<\/span>.",
+   "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(E(X^2)=\\)<\/span><wbr><span class=\"arithmatex\">\\(0+1^2\\times0{,}5+2^2\\times0{,}3=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{1{,}7}\\)<\/span>.",
-   "methode": "Construire deux lignes : valeurs puis probabilités. Calculer séparément <span class=\"arithmatex\">\\(E(X)\\)<\/span>, <span class=\"arithmatex\">\\(E(X^2)\\)<\/span>, puis <span class=\"arithmatex\">\\(V(X)\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{[1;3]}\\)<\/span> (N03 : <span class=\"arithmatex\">\\(f(x)\\geq k\\)<\/span>)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(0{,}3\\times0{,}2+0{,}7\\times0{,}5=\\)<\/span><wbr><span class=\"arithmatex\">\\(0{,}06+0{,}35\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{2\\times10+3\\times16}{5}\\)<\/span>."
   },
   {
    "id": "N24-A4",
    "serie": "A",
-   "theme": "",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Calculer <span class=\"arithmatex\">\\(V(X)\\)<\/span>.",
-   "contexte": [
-    "<strong>Q1.<\/strong> Une variable aléatoire <span class=\"arithmatex\">\\(X\\)<\/span> prend les valeurs <span class=\"arithmatex\">\\(0;1;2\\)<\/span> avec probabilités <span class=\"arithmatex\">\\(0{,}2\\)<\/span> ; <span class=\"arithmatex\">\\(0{,}5\\)<\/span> ; <span class=\"arithmatex\">\\(0{,}3\\)<\/span>. Calculer <span class=\"arithmatex\">\\(P(X\\geqslant1)\\)<\/span>.",
-    "<strong>Q2.<\/strong> Calculer <span class=\"arithmatex\">\\(E(X)\\)<\/span>.",
-    "<strong>Q3.<\/strong> Calculer <span class=\"arithmatex\">\\(E(X^2)\\)<\/span>."
-   ],
+   "enonce": "<span class=\"arithmatex\">\\(f(x)=x^3-3x^2+2\\)<\/span>. Donner <span class=\"arithmatex\">\\(f'(x)\\)<\/span>.",
+   "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(V(X)=\\)<\/span><wbr><span class=\"arithmatex\">\\(1{,}7-1{,}1^2=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{0{,}49}\\)<\/span>.",
-   "methode": "Construire deux lignes : valeurs puis probabilités. Calculer séparément <span class=\"arithmatex\">\\(E(X)\\)<\/span>, <span class=\"arithmatex\">\\(E(X^2)\\)<\/span>, puis <span class=\"arithmatex\">\\(V(X)\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{3x^2-6x}\\)<\/span> (N09 : polynôme)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(0{,}3\\times0{,}2+0{,}7\\times0{,}5=\\)<\/span><wbr><span class=\"arithmatex\">\\(0{,}06+0{,}35\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{2\\times10+3\\times16}{5}\\)<\/span>."
   },
   {
    "id": "N24-A5",
    "serie": "A",
-   "theme": "",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Donner une valeur approchée de <span class=\"arithmatex\">\\(\\sigma(X)\\)<\/span> au centième.",
+   "enonce": "Sur <span class=\"arithmatex\">\\(250\\)<\/span> élèves, <span class=\"arithmatex\">\\(60\\)<\/span> viennent à vélo. Donner la fréquence en pourcentage.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\sigma(X)=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\sqrt{0{,}49}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{0{,}70}\\)<\/span>.",
-   "methode": "Construire deux lignes : valeurs puis probabilités. Calculer séparément <span class=\"arithmatex\">\\(E(X)\\)<\/span>, <span class=\"arithmatex\">\\(E(X^2)\\)<\/span>, puis <span class=\"arithmatex\">\\(V(X)\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{24\\,\\%}\\)<\/span> (fréquence)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(0{,}3\\times0{,}2+0{,}7\\times0{,}5=\\)<\/span><wbr><span class=\"arithmatex\">\\(0{,}06+0{,}35\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{2\\times10+3\\times16}{5}\\)<\/span>."
   },
   {
    "id": "N24-A6",
    "serie": "A",
-   "theme": "",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Interpréter <span class=\"arithmatex\">\\(E(X)\\)<\/span> en une phrase courte.",
-   "contexte": [
-    "<strong>Q1.<\/strong> Une variable aléatoire <span class=\"arithmatex\">\\(X\\)<\/span> prend les valeurs <span class=\"arithmatex\">\\(0;1;2\\)<\/span> avec probabilités <span class=\"arithmatex\">\\(0{,}2\\)<\/span> ; <span class=\"arithmatex\">\\(0{,}5\\)<\/span> ; <span class=\"arithmatex\">\\(0{,}3\\)<\/span>. Calculer <span class=\"arithmatex\">\\(P(X\\geqslant1)\\)<\/span>.",
-    "<strong>Q2.<\/strong> Calculer <span class=\"arithmatex\">\\(E(X)\\)<\/span>.",
-    "<strong>Q3.<\/strong> Calculer <span class=\"arithmatex\">\\(E(X^2)\\)<\/span>.",
-    "<strong>Q4.<\/strong> Calculer <span class=\"arithmatex\">\\(V(X)\\)<\/span>.",
-    "<strong>Q5.<\/strong> Donner une valeur approchée de <span class=\"arithmatex\">\\(\\sigma(X)\\)<\/span> au centième."
-   ],
+   "enonce": "Une urne contient <span class=\"arithmatex\">\\(3\\)<\/span> boules rouges et <span class=\"arithmatex\">\\(5\\)<\/span> bleues. Donner la probabilité de tirer une rouge.",
+   "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Sur un grand nombre d'expériences, la moyenne attendue est <span class=\"arithmatex\">\\(\\boxed{1{,}1}\\)<\/span>.",
-   "methode": "Construire deux lignes : valeurs puis probabilités. Calculer séparément <span class=\"arithmatex\">\\(E(X)\\)<\/span>, <span class=\"arithmatex\">\\(E(X^2)\\)<\/span>, puis <span class=\"arithmatex\">\\(V(X)\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\tfrac38}\\)<\/span> (probabilité simple)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(0{,}3\\times0{,}2+0{,}7\\times0{,}5=\\)<\/span><wbr><span class=\"arithmatex\">\\(0{,}06+0{,}35\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{2\\times10+3\\times16}{5}\\)<\/span>."
   },
   {
    "id": "N24-B1",
@@ -359,11 +344,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "Exprimer l'écart type <span class=\"arithmatex\">\\(\\sigma(X)\\)<\/span> à l'aide de <span class=\"arithmatex\">\\(V(X)\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(k\\leftarrow0\\)<\/span>. Tant que <span class=\"arithmatex\">\\(k&lt;5\\)<\/span> : <span class=\"arithmatex\">\\(k\\leftarrow k+2\\)<\/span>. Valeur finale de <span class=\"arithmatex\">\\(k\\)<\/span> ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\sigma(X)=\\sqrt{V(X)}}\\)<\/span>",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{6}\\)<\/span> (retour N14 : <span class=\"arithmatex\">\\(2\\)<\/span>, <span class=\"arithmatex\">\\(4\\)<\/span>, <span class=\"arithmatex\">\\(6\\)<\/span>)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
@@ -371,11 +356,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "Une variable aléatoire finie vérifie <span class=\"arithmatex\">\\(V(X)=0\\)<\/span>. Que peut-on dire de ses valeurs de probabilité non nulle ?",
+   "enonce": "Dans <span class=\"arithmatex\">\\(ABC\\)<\/span>, <span class=\"arithmatex\">\\(AB=3\\)<\/span>, <span class=\"arithmatex\">\\(AC=4\\)<\/span> et <span class=\"arithmatex\">\\(\\widehat A=60^\\circ\\)<\/span>. Calculer <span class=\"arithmatex\">\\(BC^2\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Elles sont toutes égales.",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{BC^2=13}\\)<\/span> (retour N18 : <span class=\"arithmatex\">\\(9+16-2\\times3\\times4\\times\\tfrac12\\)<\/span>)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]

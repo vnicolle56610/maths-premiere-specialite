@@ -20,11 +20,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "Produit scalaire en coordonnées",
+   "theme": "Réactivation — notions des chapitres précédents",
    "duree": "6 min",
-   "consigne": "Calculer rapidement des produits scalaires et reconnaître l'orthogonalité.",
+   "consigne": "Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite. Tableau 3pt",
    "qcm": false,
-   "figure": ""
+   "figure": "<div class=\"auto-figure\"><table class=\"auto-tableau\"><tr><th><\/th><th>Satisfait<\/th><th>Insatisfait<\/th><\/tr><tr><th>Abonné<\/th><td><span class=\"arithmatex\">\\(30\\)<\/span><\/td><td><span class=\"arithmatex\">\\(10\\)<\/span><\/td><\/tr><tr><th>Non abonné<\/th><td><span class=\"arithmatex\">\\(20\\)<\/span><\/td><td><span class=\"arithmatex\">\\(40\\)<\/span><\/td><\/tr><tr><th><\/th><\/tr><\/table><\/div>"
   },
   {
    "lettre": "B",
@@ -55,79 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N17-A1",
    "serie": "A",
-   "theme": "Produit scalaire en coordonnées",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Soit <span class=\"arithmatex\">\\(\\vec u\\left(\\begin{smallmatrix}3\\\\4\\end{smallmatrix}\\right)\\)<\/span> et <span class=\"arithmatex\">\\(\\vec v\\left(\\begin{smallmatrix}2\\\\-1\\end{smallmatrix}\\right)\\)<\/span>. Calculer <span class=\"arithmatex\">\\(\\vec u\\cdot\\vec v\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(A(1\\,;2)\\)<\/span> et <span class=\"arithmatex\">\\(B(4\\,;-2)\\)<\/span>. Donner les coordonnées de <span class=\"arithmatex\">\\(\\overrightarrow{AB}\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\vec u\\cdot\\vec v=\\)<\/span><wbr><span class=\"arithmatex\">\\(3\\times2+4\\times(-1)=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{2}\\)<\/span>.",
-   "methode": "Calculer d'abord le produit scalaire, puis interpréter : nul, positif, négatif ou carré d'une norme."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{(3\\,;-4)}\\)<\/span> (N04 : coordonnées de vecteurs)",
+   "methode": "Q3 : <span class=\"arithmatex\">\\((a-b)^2=a^2-2ab+b^2\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(\\frac{10-2}{3-1}\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(\\frac{30}{100}\\)<\/span> puis <span class=\"arithmatex\">\\(\\frac{30}{40}\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1{,}1\\times0{,}9=0{,}99\\)<\/span>."
   },
   {
    "id": "N17-A2",
    "serie": "A",
-   "theme": "Produit scalaire en coordonnées",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Soit <span class=\"arithmatex\">\\(\\vec a\\left(\\begin{smallmatrix}-5\\\\2\\end{smallmatrix}\\right)\\)<\/span> et <span class=\"arithmatex\">\\(\\vec b\\left(\\begin{smallmatrix}1\\\\3\\end{smallmatrix}\\right)\\)<\/span>. Calculer <span class=\"arithmatex\">\\(\\vec a\\cdot\\vec b\\)<\/span>.",
+   "enonce": "Donner <span class=\"arithmatex\">\\(\\cos\\dfrac\\pi6\\)<\/span> et <span class=\"arithmatex\">\\(\\sin\\dfrac\\pi6\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\vec a\\cdot\\vec b=\\)<\/span><wbr><span class=\"arithmatex\">\\((-5)\\times1+2\\times3=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{1}\\)<\/span>.",
-   "methode": "Calculer d'abord le produit scalaire, puis interpréter : nul, positif, négatif ou carré d'une norme."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\tfrac{\\sqrt3}2}\\)<\/span> et <span class=\"arithmatex\">\\(\\boxed{\\tfrac12}\\)<\/span> (N16 : angles remarquables)",
+   "methode": "Q3 : <span class=\"arithmatex\">\\((a-b)^2=a^2-2ab+b^2\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(\\frac{10-2}{3-1}\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(\\frac{30}{100}\\)<\/span> puis <span class=\"arithmatex\">\\(\\frac{30}{40}\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1{,}1\\times0{,}9=0{,}99\\)<\/span>."
   },
   {
    "id": "N17-A3",
    "serie": "A",
-   "theme": "Produit scalaire en coordonnées",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Soit <span class=\"arithmatex\">\\(\\vec r\\left(\\begin{smallmatrix}6\\\\-2\\end{smallmatrix}\\right)\\)<\/span> et <span class=\"arithmatex\">\\(\\vec s\\left(\\begin{smallmatrix}1\\\\3\\end{smallmatrix}\\right)\\)<\/span>. Les vecteurs sont-ils orthogonaux ?",
+   "enonce": "Développer <span class=\"arithmatex\">\\((3x-2)^2\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\vec r\\cdot\\vec s=\\)<\/span><wbr><span class=\"arithmatex\">\\(6\\times1+(-2)\\times3=\\)<\/span><wbr><span class=\"arithmatex\">\\(0\\)<\/span>, donc ils sont <span class=\"arithmatex\">\\(\\boxed{\\text{orthogonaux}}\\)<\/span>.",
-   "methode": "Calculer d'abord le produit scalaire, puis interpréter : nul, positif, négatif ou carré d'une norme."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{9x^2-12x+4}\\)<\/span> (N02 : identité remarquable)",
+   "methode": "Q3 : <span class=\"arithmatex\">\\((a-b)^2=a^2-2ab+b^2\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(\\frac{10-2}{3-1}\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(\\frac{30}{100}\\)<\/span> puis <span class=\"arithmatex\">\\(\\frac{30}{40}\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1{,}1\\times0{,}9=0{,}99\\)<\/span>."
   },
   {
    "id": "N17-A4",
    "serie": "A",
-   "theme": "Produit scalaire en coordonnées",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Soit <span class=\"arithmatex\">\\(\\vec m\\left(\\begin{smallmatrix}4\\\\3\\end{smallmatrix}\\right)\\)<\/span>. Calculer <span class=\"arithmatex\">\\(\\vec m\\cdot\\vec m\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(f(x)=x^2+1\\)<\/span>. Donner le taux de variation de <span class=\"arithmatex\">\\(f\\)<\/span> entre <span class=\"arithmatex\">\\(1\\)<\/span> et <span class=\"arithmatex\">\\(3\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\vec m\\cdot\\vec m=\\)<\/span><wbr><span class=\"arithmatex\">\\(4^2+3^2=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{25}\\)<\/span>.",
-   "methode": "Calculer d'abord le produit scalaire, puis interpréter : nul, positif, négatif ou carré d'une norme."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{4}\\)<\/span> (N07 : taux de variation)",
+   "methode": "Q3 : <span class=\"arithmatex\">\\((a-b)^2=a^2-2ab+b^2\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(\\frac{10-2}{3-1}\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(\\frac{30}{100}\\)<\/span> puis <span class=\"arithmatex\">\\(\\frac{30}{40}\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1{,}1\\times0{,}9=0{,}99\\)<\/span>."
   },
   {
    "id": "N17-A5",
    "serie": "A",
-   "theme": "Produit scalaire en coordonnées",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "En déduire <span class=\"arithmatex\">\\(\\|\\vec m\\|\\)<\/span>.",
-   "contexte": [
-    "<strong>Q1.<\/strong> Soit <span class=\"arithmatex\">\\(\\vec u\\left(\\begin{smallmatrix}3\\\\4\\end{smallmatrix}\\right)\\)<\/span> et <span class=\"arithmatex\">\\(\\vec v\\left(\\begin{smallmatrix}2\\\\-1\\end{smallmatrix}\\right)\\)<\/span>. Calculer <span class=\"arithmatex\">\\(\\vec u\\cdot\\vec v\\)<\/span>.",
-    "<strong>Q2.<\/strong> Soit <span class=\"arithmatex\">\\(\\vec a\\left(\\begin{smallmatrix}-5\\\\2\\end{smallmatrix}\\right)\\)<\/span> et <span class=\"arithmatex\">\\(\\vec b\\left(\\begin{smallmatrix}1\\\\3\\end{smallmatrix}\\right)\\)<\/span>. Calculer <span class=\"arithmatex\">\\(\\vec a\\cdot\\vec b\\)<\/span>.",
-    "<strong>Q3.<\/strong> Soit <span class=\"arithmatex\">\\(\\vec r\\left(\\begin{smallmatrix}6\\\\-2\\end{smallmatrix}\\right)\\)<\/span> et <span class=\"arithmatex\">\\(\\vec s\\left(\\begin{smallmatrix}1\\\\3\\end{smallmatrix}\\right)\\)<\/span>. Les vecteurs sont-ils orthogonaux ?",
-    "<strong>Q4.<\/strong> Soit <span class=\"arithmatex\">\\(\\vec m\\left(\\begin{smallmatrix}4\\\\3\\end{smallmatrix}\\right)\\)<\/span>. Calculer <span class=\"arithmatex\">\\(\\vec m\\cdot\\vec m\\)<\/span>."
-   ],
+   "enonce": "Tableau : un client est choisi au hasard. Donner <span class=\"arithmatex\">\\(P(\\text{abonné}\\cap\\text{satisfait})\\)<\/span> et la probabilité d'être satisfait sachant qu'il est abonné.",
+   "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\|\\vec m\\|=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\sqrt{25}=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{5}\\)<\/span>.",
-   "methode": "Calculer d'abord le produit scalaire, puis interpréter : nul, positif, négatif ou carré d'une norme."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{0{,}3}\\)<\/span> et <span class=\"arithmatex\">\\(\\boxed{\\tfrac34}\\)<\/span> (probabilités)",
+   "methode": "Q3 : <span class=\"arithmatex\">\\((a-b)^2=a^2-2ab+b^2\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(\\frac{10-2}{3-1}\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(\\frac{30}{100}\\)<\/span> puis <span class=\"arithmatex\">\\(\\frac{30}{40}\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1{,}1\\times0{,}9=0{,}99\\)<\/span>."
   },
   {
    "id": "N17-A6",
    "serie": "A",
-   "theme": "Produit scalaire en coordonnées",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Trouver <span class=\"arithmatex\">\\(x\\)<\/span> pour que <span class=\"arithmatex\">\\(\\vec p\\left(\\begin{smallmatrix}2\\\\x\\end{smallmatrix}\\right)\\)<\/span> et <span class=\"arithmatex\">\\(\\vec q\\left(\\begin{smallmatrix}3\\\\-4\\end{smallmatrix}\\right)\\)<\/span> soient orthogonaux.",
+   "enonce": "Une hausse de <span class=\"arithmatex\">\\(10\\,\\%\\)<\/span> est suivie d'une baisse de <span class=\"arithmatex\">\\(10\\,\\%\\)<\/span>. Donner le taux d'évolution global.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(2\\times3+x\\times(-4)=0\\)<\/span>, donc <span class=\"arithmatex\">\\(6-4x=0\\)<\/span>, d'où <span class=\"arithmatex\">\\(\\boxed{x=\\dfrac32}\\)<\/span>.",
-   "methode": "Calculer d'abord le produit scalaire, puis interpréter : nul, positif, négatif ou carré d'une norme."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{-1\\,\\%}\\)<\/span> (évolutions successives)",
+   "methode": "Q3 : <span class=\"arithmatex\">\\((a-b)^2=a^2-2ab+b^2\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(\\frac{10-2}{3-1}\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(\\frac{30}{100}\\)<\/span> puis <span class=\"arithmatex\">\\(\\frac{30}{40}\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1{,}1\\times0{,}9=0{,}99\\)<\/span>."
   },
   {
    "id": "N17-B1",
@@ -339,11 +334,23 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(\\|\\vec u\\|=6\\)<\/span>, <span class=\"arithmatex\">\\(\\|\\vec v\\|=2\\)<\/span>, <span class=\"arithmatex\">\\(\\theta=60^\\circ\\)<\/span>. Calculer <span class=\"arithmatex\">\\(\\vec u\\cdot\\vec v\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(u_0=1\\)<\/span> et <span class=\"arithmatex\">\\(u_{n+1}=2u_n+1\\)<\/span>. Calculer <span class=\"arithmatex\">\\(u_3\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{6}\\)<\/span>",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{15}\\)<\/span> (retour N11 : <span class=\"arithmatex\">\\(3\\)<\/span>, <span class=\"arithmatex\">\\(7\\)<\/span>, <span class=\"arithmatex\">\\(15\\)<\/span>)",
+   "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
+  },
+  {
+   "id": "N17-D6",
+   "serie": "D",
+   "theme": "Réponses courtes — type épreuve",
+   "type": "flash",
+   "enonce": "<span class=\"arithmatex\">\\(x\\leftarrow1\\)<\/span>. Répéter <span class=\"arithmatex\">\\(3\\)<\/span> fois : <span class=\"arithmatex\">\\(x\\leftarrow2x\\)<\/span>. Valeur finale de <span class=\"arithmatex\">\\(x\\)<\/span> ?",
+   "contexte": [],
+   "choix": [],
+   "bonne": null,
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{8}\\)<\/span> (retour N14)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]

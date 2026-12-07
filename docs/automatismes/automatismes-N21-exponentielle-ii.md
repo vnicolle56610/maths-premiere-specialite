@@ -13,38 +13,39 @@ description: "24 questions d'automatismes de Première spécialité (exponentiel
 [📖 Revoir la notion](../notions/N21-exponentielle-ii.md){ .md-button }
 </div>
 
-## Série A — 
+## Série A — Réactivation : notions des chapitres précédents
+
+<p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Reconnaître le modèle et calculer un terme ou une valeur.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite. Tableau de variations de <span class="arithmatex">\(f\)</span> 3pt
 </div>
 
+<div class="auto-figure"><table class="auto-tableau"><tr><th><span class="arithmatex">\(x\)</span></th><th><span class="arithmatex">\(-2\)</span></th><th></th><th><span class="arithmatex">\(1\)</span></th><th></th><th><span class="arithmatex">\(4\)</span></th></tr><tr><th><span class="arithmatex">\(f(x)\)</span></th><td><span class="arithmatex">\(3\)</span></td><td><span class="arithmatex">\(\searrow\)</span></td><td><span class="arithmatex">\(-1\)</span></td><td><span class="arithmatex">\(\nearrow\)</span></td><td><span class="arithmatex">\(2\)</span></td></tr><tr><th></th></tr></table></div>
+
+<div class="auto-figure"><img src="../figures/N21-exponentielle-ii-a309326f8e.svg" alt="Figure de la série A" width="324"></div>
+
 <ol class="auto-questions">
-<li value="1">Suite géométrique : <span class="arithmatex">\(u_0=8\)</span>, <span class="arithmatex">\(u_{n+1}=1{,}2u_n\)</span>. Calculer <span class="arithmatex">\(u_2\)</span>.</li>
-<li value="2">Modèle continu : <span class="arithmatex">\(f(t)=8e^{0{,}2t}\)</span>. Calculer <span class="arithmatex">\(f(0)\)</span>.</li>
-<li value="3">Dans <span class="arithmatex">\(N(t)=50e^{-0{,}1t}\)</span>, le signe de <span class="arithmatex">\(-0{,}1\)</span> indique quoi ?</li>
-<li value="4">Dans <span class="arithmatex">\(u_n=12\times 0{,}85^n\)</span>, le modèle est-il croissant ou décroissant ?</li>
-<li value="5">Calculer <span class="arithmatex">\(e^0\)</span>.</li>
-<li value="6">Simplifier <span class="arithmatex">\(e^{0{,}3t}e^{0{,}7t}\)</span>.</li>
+<li value="1">Simplifier <span class="arithmatex">\(e^5\times e^{-2}\)</span>.</li>
+<li value="2"><span class="arithmatex">\((u_n)\)</span> est géométrique de raison <span class="arithmatex">\(3\)</span> et <span class="arithmatex">\(u_0=2\)</span>. Calculer <span class="arithmatex">\(u_3\)</span>.</li>
+<li value="3">Donner <span class="arithmatex">\([-2\,;4]\cap[1\,;7]\)</span>.</li>
+<li value="4">Résoudre <span class="arithmatex">\((x+2)(3-x)\geq0\)</span>.</li>
+<li value="5">Tableau : donner le minimum de <span class="arithmatex">\(f\)</span> sur <span class="arithmatex">\([-2\,;4]\)</span> et la valeur de <span class="arithmatex">\(x\)</span> où il est atteint.</li>
+<li value="6">Diagramme : nombre d'enfants par foyer. Donner l'effectif total.</li>
 </ol>
-
-??? tip "Coup de pouce"
-
-    <p><strong>Conseils</strong></p><ul><li>Comparer le facteur <span class="arithmatex">\(q\)</span> à <span class="arithmatex">\(1\)</span>.</li><li>Dans <span class="arithmatex">\(e^{kt}\)</span>, le signe de <span class="arithmatex">\(k\)</span> donne le sens.</li><li>Au rang ou temps <span class="arithmatex">\(0\)</span>, on lit la valeur initiale.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Ne pas confondre <span class="arithmatex">\(q^n\)</span> et <span class="arithmatex">\(e^{kn}\)</span>.</li><li>Un coefficient négatif dans l'exposant donne une décroissance.</li></ul>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(u_1=9{,}6\)</span>, puis <span class="arithmatex">\(u_2=11{,}52\)</span>. <span class="arithmatex">\(\boxed{u_2=11{,}52}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(f(0)=8e^0=\boxed{8}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(-0{,}1&lt;0\)</span> : le modèle est <span class="arithmatex">\(\boxed{décroissant}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(0{,}85&lt;1\)</span>, donc <span class="arithmatex">\(\boxed{décroissant}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(\boxed{e^0=1}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(e^{0{,}3t}e^{0{,}7t}=\)</span><wbr><span class="arithmatex">\(e^t=\)</span><wbr><span class="arithmatex">\(\boxed{e^t}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{e^3}\)</span> (N20 : exponentielle)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{54}\)</span> (N12 : suite géométrique)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{[1;4]}\)</span> (N01 : intersection)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{[-2;3]}\)</span> (N06 : signe d'un produit)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{-1}\)</span>, atteint en <span class="arithmatex">\(\boxed{x=1}\)</span> (tableau de variations)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{18}\)</span> (diagramme en barres)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Discret : suite géométrique <span class="arithmatex">\(u_n=u_0q^n\)</span>. Continu : exponentielle <span class="arithmatex">\(f(t)=Ce^{kt}\)</span>.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Comparer les paramètres, pas seulement les valeurs numériques.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q2 : <span class="arithmatex">\(u_3=u_0\times q^3\)</span>. Q4 : <span class="arithmatex">\(a&lt;0\)</span> : positif entre les racines. Q6 : <span class="arithmatex">\(4+7+5+2\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : intersection = les deux conditions à la fois. Q5 : le minimum est une valeur de <span class="arithmatex">\(f(x)\)</span>.</div>
 
 ## Série B — 
 
@@ -125,8 +126,8 @@ description: "24 questions d'automatismes de Première spécialité (exponentiel
 <li value="2"><span class="arithmatex">\(f(t)=7e^{-0{,}3t}\)</span>. Donner le sens de variation de <span class="arithmatex">\(f\)</span> sur <span class="arithmatex">\(\mathbb R\)</span>.</li>
 <li value="3"><span class="arithmatex">\(N(t)=25e^{0{,}4t}\)</span>. Donner <span class="arithmatex">\(N(0)\)</span>.</li>
 <li value="4"><span class="arithmatex">\(u_n=6\times1{,}1^n\)</span>, <span class="arithmatex">\(n\in\mathbb N\)</span>. Le temps est-il discret ou continu dans ce modèle ?</li>
-<li value="5"><span class="arithmatex">\(g(t)=e^{2t}\)</span>. Donner <span class="arithmatex">\(g'(t)\)</span>.</li>
-<li value="6">Écrire un modèle exponentiel continu de croissance, de valeur initiale <span class="arithmatex">\(C&gt;0\)</span> et de paramètre <span class="arithmatex">\(k&gt;0\)</span>.</li>
+<li value="5"><span class="arithmatex">\(u_n=3n-2\)</span>. Calculer <span class="arithmatex">\(u_5\)</span>.</li>
+<li value="6">Donner un vecteur directeur de la droite d'équation <span class="arithmatex">\(2x-3y+1=0\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -141,8 +142,8 @@ description: "24 questions d'automatismes de Première spécialité (exponentiel
     <li value="2">Strictement décroissante.</li>
     <li value="3"><span class="arithmatex">\(\boxed{25}\)</span></li>
     <li value="4">Discret.</li>
-    <li value="5"><span class="arithmatex">\(\boxed{g'(t)=2e^{2t}}\)</span></li>
-    <li value="6"><span class="arithmatex">\(\boxed{f(t)=Ce^{kt}}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{13}\)</span> (retour N11)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{\vec u(3\,;2)}\)</span> (retour N15)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

@@ -13,38 +13,39 @@ description: "24 questions d'automatismes de Première spécialité (fonction ex
 [📖 Revoir la notion](../notions/N20-fonction-exponentielle.md){ .md-button }
 </div>
 
-## Série A — 
+## Série A — Réactivation : notions des chapitres précédents
+
+<p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Calculer rapidement. Réduire les expressions avec les propriétés de l'exponentielle.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Simplifier : <span class="arithmatex">\(e^3\times e^5\)</span>.</li>
-<li value="2">Simplifier : <span class="arithmatex">\(\dfrac{e^7}{e^2}\)</span>.</li>
-<li value="3">Simplifier : <span class="arithmatex">\((e^2)^4\)</span>.</li>
-<li value="4">Écrire sans quotient : <span class="arithmatex">\(\dfrac{1}{e^{-3}}\)</span>.</li>
-<li value="5">Comparer à <span class="arithmatex">\(1\)</span> : <span class="arithmatex">\(e^0\)</span>.</li>
-<li value="6">Résoudre : <span class="arithmatex">\(e^x=1\)</span>.</li>
+<li value="1">Simplifier <span class="arithmatex">\(\dfrac{3^5}{3^2}\)</span>.</li>
+<li value="2"><span class="arithmatex">\(g(x)=3x^2-5x+1\)</span>. Donner <span class="arithmatex">\(g'(x)\)</span>.</li>
+<li value="3">Calculer le discriminant de <span class="arithmatex">\(2x^2-3x-2\)</span>.</li>
+<li value="4"><span class="arithmatex">\(f'(x)=4-2x\)</span>. Donner l'intervalle sur lequel <span class="arithmatex">\(f\)</span> est croissante.</li>
+<li value="5">Une grandeur baisse de <span class="arithmatex">\(20\,\%\)</span>. Quel taux d'évolution la ramène à sa valeur initiale ?</li>
+<li value="6">Développer et réduire <span class="arithmatex">\((3x+1)(x-4)\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Additionner les exposants dans un produit.</li><li>Soustraire les exposants dans un quotient.</li><li>Utiliser <span class="arithmatex">\(e^0=1\)</span>.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Ne pas écrire <span class="arithmatex">\(e^a+e^b=e^{a+b}\)</span>.</li><li>La fonction exponentielle est strictement positive.</li></ul>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes et nature de la réponse.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(e^3\times e^5=\)</span><wbr><span class="arithmatex">\(e^{3+5}=\)</span><wbr><span class="arithmatex">\(\boxed{e^8}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(\dfrac{e^7}{e^2}=\)</span><wbr><span class="arithmatex">\(e^{7-2}=\)</span><wbr><span class="arithmatex">\(\boxed{e^5}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\((e^2)^4=\)</span><wbr><span class="arithmatex">\(e^{2\times 4}=\)</span><wbr><span class="arithmatex">\(\boxed{e^8}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(\dfrac{1}{e^{-3}}=\)</span><wbr><span class="arithmatex">\(e^3=\)</span><wbr><span class="arithmatex">\(\boxed{e^3}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(e^0=\boxed{1}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(e^x=1=e^0\)</span>, donc <span class="arithmatex">\(\boxed{x=0}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{27}\)</span> (Seconde : puissances)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{g'(x)=6x-5}\)</span> (N09 : dériver)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{\Delta=25}\)</span> (N06 : discriminant)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{]-\infty;2]}\)</span> (N10 : signe de <span class="arithmatex">\(f'\)</span>)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{+25\,\%}\)</span> (taux réciproque)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{3x^2-11x-4}\)</span> (développer)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Produit : <span class="arithmatex">\(e^a e^b=e^{a+b}\)</span>. Quotient : <span class="arithmatex">\(\dfrac{e^a}{e^b}=e^{a-b}\)</span>. Égalité : <span class="arithmatex">\(e^u=e^v\Longleftrightarrow\)</span><wbr><span class="arithmatex">\( u=v\)</span>.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Les propriétés portent sur les produits, pas sur les sommes.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(3^{5-2}\)</span>. Q3 : <span class="arithmatex">\(\Delta=b^2-4ac=9+16\)</span>. Q4 : <span class="arithmatex">\(4-2x&gt;0\iff x&lt;2\)</span>. Q5 : <span class="arithmatex">\(\frac1{0{,}8}=1{,}25\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : <span class="arithmatex">\(-4ac=\)</span><wbr><span class="arithmatex">\(-4\times2\times(-2)=\)</span><wbr><span class="arithmatex">\(+16\)</span>. Q5 : <span class="arithmatex">\(+20\,\%\)</span> ne convient pas.</div>
 
 ## Série B — 
 
@@ -125,8 +126,8 @@ description: "24 questions d'automatismes de Première spécialité (fonction ex
 <li value="2">Soit <span class="arithmatex">\(f(x)=4e^x-x\)</span>. Donner <span class="arithmatex">\(f'(x)\)</span>.</li>
 <li value="3">Donner le signe de <span class="arithmatex">\(e^x\)</span> pour tout réel <span class="arithmatex">\(x\)</span>.</li>
 <li value="4"><span class="arithmatex">\(f'(x)=(x-2)e^x\)</span> sur <span class="arithmatex">\(\mathbb R\)</span>. Donner l'intervalle maximal où <span class="arithmatex">\(f\)</span> est décroissante.</li>
-<li value="5">Simplifier <span class="arithmatex">\(\dfrac{e^6}{e^8}\)</span>.</li>
-<li value="6">Résoudre <span class="arithmatex">\(e^x=e^4\)</span>.</li>
+<li value="5"><span class="arithmatex">\(S\leftarrow1\)</span>. Pour <span class="arithmatex">\(i\)</span> de <span class="arithmatex">\(1\)</span> à <span class="arithmatex">\(3\)</span> : <span class="arithmatex">\(S\leftarrow2S\)</span>. Valeur finale de <span class="arithmatex">\(S\)</span> ?</li>
+<li value="6">Donner <span class="arithmatex">\(\cos\dfrac\pi3\)</span> et <span class="arithmatex">\(\sin\dfrac\pi3\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -141,8 +142,8 @@ description: "24 questions d'automatismes de Première spécialité (fonction ex
     <li value="2"><span class="arithmatex">\(\boxed{f'(x)=4e^x-1}\)</span></li>
     <li value="3">Strictement positif.</li>
     <li value="4"><span class="arithmatex">\(\boxed{]-\infty;2]}\)</span></li>
-    <li value="5"><span class="arithmatex">\(\boxed{e^{-2}}\)</span></li>
-    <li value="6"><span class="arithmatex">\(\boxed{\mathscr S=\{4\}}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{8}\)</span> (retour N14)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{\tfrac12}\)</span> et <span class="arithmatex">\(\boxed{\tfrac{\sqrt3}2}\)</span> (retour N16)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

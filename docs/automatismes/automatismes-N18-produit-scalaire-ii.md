@@ -1,11 +1,11 @@
 ---
 title: "Automatismes Première spécialité – Produit scalaire II : exercices corrigés et entraînement interactif"
-description: "23 questions d'automatismes de Première spécialité (produit scalaire II), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
+description: "24 questions d'automatismes de Première spécialité (produit scalaire II), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N18 — Produit scalaire II
 
-23 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
+24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
 [⚡ Faire l'entraînement interactif](qcm-N18-produit-scalaire-ii.md){ .md-button .md-button--primary }
@@ -13,40 +13,37 @@ description: "23 questions d'automatismes de Première spécialité (produit sca
 [📖 Revoir la notion](../notions/N18-produit-scalaire-ii.md){ .md-button }
 </div>
 
-## Série A — Identités avec le produit scalaire
+## Série A — Réactivation : notions des chapitres précédents
 
-<p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
+<p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Développer et utiliser les identités vectorielles.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
+<div class="auto-figure"><img src="../figures/N18-produit-scalaire-ii-c2e092957b.svg" alt="Figure de la série A" width="360"></div>
+
 <ol class="auto-questions">
-<li value="1">Développer <span class="arithmatex">\(\|\vec u+\vec v\|^2\)</span>.</li>
-<li value="2">Développer <span class="arithmatex">\(\|\vec u-\vec v\|^2\)</span>.</li>
-<li value="3">Si <span class="arithmatex">\(\|\vec u\|=3\)</span>, <span class="arithmatex">\(\|\vec v\|=5\)</span>, <span class="arithmatex">\(\vec u\cdot\vec v=4\)</span>, calculer <span class="arithmatex">\(\|\vec u+\vec v\|^2\)</span>.</li>
-<li value="4">Avec les mêmes données, calculer <span class="arithmatex">\(\|\vec u-\vec v\|^2\)</span>.</li>
-<li value="5">Si <span class="arithmatex">\(\|\vec u+\vec v\|^2=50\)</span>, <span class="arithmatex">\(\|\vec u\|=4\)</span>, <span class="arithmatex">\(\|\vec v\|=5\)</span>, calculer <span class="arithmatex">\(\vec u\cdot\vec v\)</span>.</li>
-<li value="6">Simplifier <span class="arithmatex">\((\vec u+\vec v)\cdot(\vec u-\vec v)\)</span>.</li>
+<li value="1"><span class="arithmatex">\(\vec u\begin{pmatrix}2\\3\end{pmatrix}\)</span> et <span class="arithmatex">\(\vec v\begin{pmatrix}-1\\4\end{pmatrix}\)</span>. Calculer <span class="arithmatex">\(\vec u\cdot\vec v\)</span>.</li>
+<li value="2">Factoriser <span class="arithmatex">\(x^2-9\)</span>.</li>
+<li value="3">Figure 1 : lire <span class="arithmatex">\(f(-2)\)</span> et l'antécédent de <span class="arithmatex">\(-2\)</span>.</li>
+<li value="4">La tangente à <span class="arithmatex">\(\mathscr{C}_g\)</span> en <span class="arithmatex">\(x=2\)</span> passe par <span class="arithmatex">\((2\,;5)\)</span> et <span class="arithmatex">\((4\,;9)\)</span>. Donner <span class="arithmatex">\(g'(2)\)</span>.</li>
+<li value="5">Résoudre <span class="arithmatex">\((2x-4)(x+5)=0\)</span>.</li>
+<li value="6">Figure 1 : résoudre graphiquement <span class="arithmatex">\(f(x)&lt;0\)</span>.</li>
 </ol>
-
-??? tip "Coup de pouce"
-
-    <p><strong>Conseils</strong></p><ul><li>Une norme au carré est un produit scalaire avec soi-même.</li><li>Développer comme avec <span class="arithmatex">\((a+b)^2\)</span>, mais avec des vecteurs.</li><li><span class="arithmatex">\(\vec u\cdot\vec v=\)</span><wbr><span class="arithmatex">\(\vec v\cdot\vec u\)</span>.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Ne pas oublier le terme <span class="arithmatex">\(2\vec u\cdot\vec v\)</span>.</li><li>Le signe change dans <span class="arithmatex">\(\|\vec u-\vec v\|^2\)</span>.</li></ul>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(\|\vec u+\vec v\|^2=\)</span><wbr><span class="arithmatex">\(\boxed{\|\vec u\|^2+2\vec u\cdot\vec v+\|\vec v\|^2}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(\|\vec u-\vec v\|^2=\)</span><wbr><span class="arithmatex">\(\boxed{\|\vec u\|^2-2\vec u\cdot\vec v+\|\vec v\|^2}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(\|\vec u+\vec v\|^2=\)</span><wbr><span class="arithmatex">\(9+2\times4+25=\)</span><wbr><span class="arithmatex">\(\boxed{42}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(\|\vec u-\vec v\|^2=\)</span><wbr><span class="arithmatex">\(9-2\times4+25=\)</span><wbr><span class="arithmatex">\(\boxed{26}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(50=\)</span><wbr><span class="arithmatex">\(16+2\vec u\cdot\vec v+25\)</span>, donc <span class="arithmatex">\(2\vec u\cdot\vec v=9\)</span> et <span class="arithmatex">\(\boxed{\vec u\cdot\vec v=\dfrac92}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\((\vec u+\vec v)\cdot(\vec u-\vec v)=\)</span><wbr><span class="arithmatex">\(\boxed{\|\vec u\|^2-\|\vec v\|^2}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{10}\)</span> (N17 : produit scalaire)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{(x-3)(x+3)}\)</span> (N02 : identité remarquable)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{f(-2)=5}\)</span> ; antécédent de <span class="arithmatex">\(-2\)</span> : <span class="arithmatex">\(\boxed{3}\)</span> (N03 : image et antécédent)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{2}\)</span> (N08 : pente de la tangente)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{2}\)</span> et <span class="arithmatex">\(\boxed{-5}\)</span> (produit nul)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{S=]2;3]}\)</span> (lecture graphique)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Transformer une norme au carré en produit scalaire permet de développer proprement.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Les identités vectorielles ressemblent aux identités remarquables, mais le produit est le produit scalaire.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(2\times(-1)+3\times4\)</span>. Q4 : <span class="arithmatex">\(\frac{9-5}{4-2}\)</span>. Q6 : la courbe est sous l'axe des <span class="arithmatex">\(x\)</span> après son passage en <span class="arithmatex">\(2\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : image = ordonnée ; antécédent = valeur de <span class="arithmatex">\(x\)</span>. Q6 : <span class="arithmatex">\(f(2)=0\)</span> donc <span class="arithmatex">\(2\)</span> est exclu.</div>
 
 ## Série B — Théorème d'Al-Kashi
 
@@ -131,7 +128,8 @@ description: "23 questions d'automatismes de Première spécialité (produit sca
 <li value="2">Quel théorème retrouve-t-on dans Al-Kashi lorsque l'angle est droit ?</li>
 <li value="3"><span class="arithmatex">\(A\ne B\)</span>. Donner le lieu des points <span class="arithmatex">\(M\)</span> tels que <span class="arithmatex">\(\overrightarrow{MA}\cdot\overrightarrow{MB}=\)</span><wbr><span class="arithmatex">\(0\)</span>.</li>
 <li value="4">Un angle <span class="arithmatex">\(\alpha\in]0;\pi[\)</span> vérifie <span class="arithmatex">\(\cos\alpha&lt;0\)</span>. Qualifier cet angle.</li>
-<li value="5">Simplifier <span class="arithmatex">\((\vec u+\vec v)\cdot(\vec u-\vec v)\)</span>.</li>
+<li value="5"><span class="arithmatex">\((u_n)\)</span> est arithmétique de premier terme <span class="arithmatex">\(u_0=1\)</span> et de raison <span class="arithmatex">\(4\)</span>. Donner <span class="arithmatex">\(u_n\)</span> en fonction de <span class="arithmatex">\(n\)</span>.</li>
+<li value="6">Donner l'équation réduite de la droite passant par <span class="arithmatex">\(A(0\,;3)\)</span> et <span class="arithmatex">\(B(2\,;7)\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -146,7 +144,8 @@ description: "23 questions d'automatismes de Première spécialité (produit sca
     <li value="2">Le théorème de Pythagore.</li>
     <li value="3">Le cercle de diamètre <span class="arithmatex">\([AB]\)</span>, extrémités incluses.</li>
     <li value="4">Obtus.</li>
-    <li value="5"><span class="arithmatex">\(\boxed{\|\vec u\|^2-\|\vec v\|^2}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{u_n=1+4n}\)</span> (retour N12)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{y=2x+3}\)</span> (retour N15)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

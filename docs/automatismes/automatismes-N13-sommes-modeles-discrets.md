@@ -13,40 +13,37 @@ description: "24 questions d'automatismes de Première spécialité (sommes et m
 [📖 Revoir la notion](../notions/N13-sommes-modeles-discrets.md){ .md-button }
 </div>
 
-## Série A — Réactivation : suites et calculs
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Calculer rapidement des termes et de petites sommes.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite. Tableau de variations de <span class="arithmatex">\(f\)</span> 3pt
 </div>
 
+<div class="auto-figure"><table class="auto-tableau"><tr><th><span class="arithmatex">\(x\)</span></th><th><span class="arithmatex">\(0\)</span></th><th></th><th><span class="arithmatex">\(2\)</span></th><th></th><th><span class="arithmatex">\(6\)</span></th></tr><tr><th><span class="arithmatex">\(f(x)\)</span></th><td><span class="arithmatex">\(1\)</span></td><td><span class="arithmatex">\(\nearrow\)</span></td><td><span class="arithmatex">\(5\)</span></td><td><span class="arithmatex">\(\searrow\)</span></td><td><span class="arithmatex">\(-1\)</span></td></tr><tr><th></th></tr></table></div>
+
 <ol class="auto-questions">
-<li value="1">Calculer <span class="arithmatex">\(1+2+3+4+5\)</span>.</li>
-<li value="2">Calculer <span class="arithmatex">\(3+6+9+12\)</span>.</li>
-<li value="3"><span class="arithmatex">\(u_n=2n+1\)</span>. Calculer <span class="arithmatex">\(u_4\)</span>.</li>
-<li value="4">Suite arithmétique <span class="arithmatex">\(u_0=4\)</span>, <span class="arithmatex">\(r=3\)</span>. Calculer <span class="arithmatex">\(u_5\)</span>.</li>
-<li value="5">Suite géométrique <span class="arithmatex">\(v_0=2\)</span>, <span class="arithmatex">\(q=3\)</span>. Calculer <span class="arithmatex">\(v_3\)</span>.</li>
-<li value="6">Écrire <span class="arithmatex">\(2+4+8+16\)</span> avec un symbole <span class="arithmatex">\(\sum\)</span>.</li>
+<li value="1"><span class="arithmatex">\((u_n)\)</span> est arithmétique de raison <span class="arithmatex">\(3\)</span> et <span class="arithmatex">\(u_0=5\)</span>. Calculer <span class="arithmatex">\(u_{10}\)</span>.</li>
+<li value="2"><span class="arithmatex">\(u_n=n^2-2n\)</span>. Calculer <span class="arithmatex">\(u_4\)</span>.</li>
+<li value="3">Tableau : donner le meilleur encadrement de <span class="arithmatex">\(f(x)\)</span> pour <span class="arithmatex">\(x\in[0\,;6]\)</span>.</li>
+<li value="4"><span class="arithmatex">\(A(1\,;5)\)</span> et <span class="arithmatex">\(B(4\,;-1)\)</span>. Donner le coefficient directeur de <span class="arithmatex">\((AB)\)</span>.</li>
+<li value="5">Écrire <span class="arithmatex">\(\sqrt{50}\)</span> sous la forme <span class="arithmatex">\(a\sqrt b\)</span>.</li>
+<li value="6">Donner l'équation réduite de la droite de coefficient directeur <span class="arithmatex">\(2\)</span> passant par <span class="arithmatex">\(A(1\,;5)\)</span>.</li>
 </ol>
-
-??? tip "Coup de pouce"
-
-    <p><strong>Conseils</strong></p><ul><li>Une somme additionne plusieurs termes.</li><li>Chercher le premier et le dernier terme.</li><li>Compter le nombre de termes.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Ne pas confondre terme <span class="arithmatex">\(u_n\)</span> et somme de termes.</li><li>Le symbole <span class="arithmatex">\(\sum\)</span> indique les indices parcourus.</li></ul>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(1+2+3+4+5=\boxed{15}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(3+6+9+12=\boxed{30}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(u_4=2\times4+1=\boxed{9}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(u_5=\)</span><wbr><span class="arithmatex">\(4+5\times3=\)</span><wbr><span class="arithmatex">\(\boxed{19}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(v_3=\)</span><wbr><span class="arithmatex">\(2\times3^3=\)</span><wbr><span class="arithmatex">\(2\times27=\)</span><wbr><span class="arithmatex">\(\boxed{54}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(2+4+8+16=\)</span><wbr><span class="arithmatex">\(\boxed{\sum_{k=1}^{4}2^k}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{35}\)</span> (N12 : suite arithmétique)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{8}\)</span> (N11 : terme explicite)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{-1\leq f(x)\leq5}\)</span> (N03 : encadrement)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{-2}\)</span> (N07 : coefficient directeur)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{5\sqrt2}\)</span> (racines)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{y=2x+3}\)</span> (droites)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Une somme de termes consécutifs se prépare en identifiant l'indice de départ et l'indice d'arrivée.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Un symbole <span class="arithmatex">\(\sum\)</span> doit toujours avoir un indice de départ et un indice d'arrivée.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(u_{10}=u_0+10r\)</span>. Q3 : minimum <span class="arithmatex">\(-1\)</span> en <span class="arithmatex">\(6\)</span>, maximum <span class="arithmatex">\(5\)</span> en <span class="arithmatex">\(2\)</span>. Q6 : <span class="arithmatex">\(5=2\times1+p\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : l'encadrement utilise le minimum et le maximum, pas les valeurs aux bornes.</div>
 
 ## Série B — Sommes arithmétiques
 
@@ -131,8 +128,8 @@ description: "24 questions d'automatismes de Première spécialité (sommes et m
 <li value="2">Combien de termes compte la somme arithmétique <span class="arithmatex">\(4+7+\cdots+22\)</span> ?</li>
 <li value="3">Calculer <span class="arithmatex">\(2+4+8+16\)</span>.</li>
 <li value="4">Calculer <span class="arithmatex">\(\displaystyle\sum_{k=0}^{3}(2k+1)\)</span>.</li>
-<li value="5"><span class="arithmatex">\(u_0=10\)</span> et <span class="arithmatex">\(u_{n+1}=u_n+5\)</span>. Calculer <span class="arithmatex">\(u_0+u_1+u_2+u_3\)</span>.</li>
-<li value="6">Un modèle reproduit <span class="arithmatex">\(100;120;144\)</span> par un même coefficient multiplicateur. Donner sa nature.</li>
+<li value="5"><span class="arithmatex">\(f'(x)=-3x+6\)</span>. Donner l'intervalle où <span class="arithmatex">\(f\)</span> est croissante.</li>
+<li value="6"><span class="arithmatex">\(g(x)=(2x+1)(x-3)\)</span>. Donner <span class="arithmatex">\(g'(x)\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -147,8 +144,8 @@ description: "24 questions d'automatismes de Première spécialité (sommes et m
     <li value="2"><span class="arithmatex">\(\boxed{7}\)</span></li>
     <li value="3"><span class="arithmatex">\(\boxed{30}\)</span></li>
     <li value="4"><span class="arithmatex">\(\boxed{16}\)</span></li>
-    <li value="5"><span class="arithmatex">\(\boxed{70}\)</span></li>
-    <li value="6">Géométrique, de raison <span class="arithmatex">\(1{,}2\)</span>.</li>
+    <li value="5"><span class="arithmatex">\(\boxed{]-\infty;2]}\)</span> (retour N10)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{g'(x)=4x-5}\)</span> (retour N09)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

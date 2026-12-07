@@ -20,9 +20,9 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "Lire une équation de droite",
+   "theme": "Réactivation — notions des chapitres précédents",
    "duree": "6 min",
-   "consigne": "Extraire rapidement des informations d'une équation cartésienne ou réduite.",
+   "consigne": "Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.",
    "qcm": false,
    "figure": ""
   },
@@ -55,74 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N15-A1",
    "serie": "A",
-   "theme": "Lire une équation de droite",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Dans <span class=\"arithmatex\">\\(y=2x-5\\)<\/span>, quel est le coefficient directeur ?",
+   "enonce": "<span class=\"arithmatex\">\\(\\vec u\\begin{pmatrix}3\\\\-6\\end{pmatrix}\\)<\/span> et <span class=\"arithmatex\">\\(\\vec v\\begin{pmatrix}-1\\\\2\\end{pmatrix}\\)<\/span> sont-ils colinéaires ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Le coefficient directeur est <span class=\"arithmatex\">\\(\\boxed{2}\\)<\/span>.",
-   "methode": "Une équation de droite donne des informations de nature différente : nombre, point, vecteur."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\text{oui}}\\)<\/span> (N04 : colinéarité)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(\\vec u=-3\\vec v\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(a&lt;0\\)<\/span>, donc positif entre les racines. Q5 : <span class=\"arithmatex\">\\(150\\div1{,}25\\)<\/span>."
   },
   {
    "id": "N15-A2",
    "serie": "A",
-   "theme": "Lire une équation de droite",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Dans <span class=\"arithmatex\">\\(y=-3x+4\\)<\/span>, quelle est l'ordonnée à l'origine ?",
+   "enonce": "Donner le coefficient directeur de la droite passant par <span class=\"arithmatex\">\\(A(-1\\,;3)\\)<\/span> et <span class=\"arithmatex\">\\(B(2\\,;9)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "L'ordonnée à l'origine est <span class=\"arithmatex\">\\(\\boxed{4}\\)<\/span>.",
-   "methode": "Une équation de droite donne des informations de nature différente : nombre, point, vecteur."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{2}\\)<\/span> (N07 : coefficient directeur)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(\\vec u=-3\\vec v\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(a&lt;0\\)<\/span>, donc positif entre les racines. Q5 : <span class=\"arithmatex\">\\(150\\div1{,}25\\)<\/span>."
   },
   {
    "id": "N15-A3",
    "serie": "A",
-   "theme": "Lire une équation de droite",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Le point <span class=\"arithmatex\">\\(A(3;1)\\)<\/span> appartient-il à la droite <span class=\"arithmatex\">\\(y=2x-5\\)<\/span> ?",
+   "enonce": "Écrire sous forme d'intervalle : <span class=\"arithmatex\">\\(-3&lt;x\\leq2\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Pour <span class=\"arithmatex\">\\(x=3\\)<\/span>, <span class=\"arithmatex\">\\(2x-5=1\\)<\/span>. Donc <span class=\"arithmatex\">\\(A\\)<\/span> <span class=\"arithmatex\">\\(\\boxed{\\text{appartient}}\\)<\/span> à la droite.",
-   "methode": "Une équation de droite donne des informations de nature différente : nombre, point, vecteur."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{]-3;2]}\\)<\/span> (N01 : intervalles)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(\\vec u=-3\\vec v\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(a&lt;0\\)<\/span>, donc positif entre les racines. Q5 : <span class=\"arithmatex\">\\(150\\div1{,}25\\)<\/span>."
   },
   {
    "id": "N15-A4",
    "serie": "A",
-   "theme": "Lire une équation de droite",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Sur la droite <span class=\"arithmatex\">\\(y=3x+1\\)<\/span>, quelle est l'ordonnée du point d'abscisse <span class=\"arithmatex\">\\(2\\)<\/span> ?",
+   "enonce": "Sur quel intervalle <span class=\"arithmatex\">\\(-2(x-1)(x-4)\\)<\/span> est-il positif ou nul ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(y=3\\times2+1=\\boxed{7}\\)<\/span>.",
-   "methode": "Une équation de droite donne des informations de nature différente : nombre, point, vecteur."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{[1;4]}\\)<\/span> (N06 : signe d'un trinôme)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(\\vec u=-3\\vec v\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(a&lt;0\\)<\/span>, donc positif entre les racines. Q5 : <span class=\"arithmatex\">\\(150\\div1{,}25\\)<\/span>."
   },
   {
    "id": "N15-A5",
    "serie": "A",
-   "theme": "Lire une équation de droite",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Donner un vecteur directeur de la droite <span class=\"arithmatex\">\\(y=2x-1\\)<\/span>.",
+   "enonce": "Après une hausse de <span class=\"arithmatex\">\\(25\\,\\%\\)<\/span>, un prix vaut <span class=\"arithmatex\">\\(150\\)<\/span> €. Donner le prix initial.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Un vecteur directeur est <span class=\"arithmatex\">\\(\\boxed{(1;2)}\\)<\/span>.",
-   "methode": "Une équation de droite donne des informations de nature différente : nombre, point, vecteur."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{120\\ \\text{€}}\\)<\/span> (valeur initiale)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(\\vec u=-3\\vec v\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(a&lt;0\\)<\/span>, donc positif entre les racines. Q5 : <span class=\"arithmatex\">\\(150\\div1{,}25\\)<\/span>."
   },
   {
    "id": "N15-A6",
    "serie": "A",
-   "theme": "Lire une équation de droite",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Donner un vecteur normal à la droite <span class=\"arithmatex\">\\(3x-2y+5=0\\)<\/span>.",
+   "enonce": "Pour quelles valeurs de <span class=\"arithmatex\">\\(x\\)<\/span> a-t-on <span class=\"arithmatex\">\\(4-2x&gt;0\\)<\/span> ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Un vecteur normal est <span class=\"arithmatex\">\\(\\boxed{(3;-2)}\\)<\/span>.",
-   "methode": "Une équation de droite donne des informations de nature différente : nombre, point, vecteur."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x&lt;2}\\)<\/span> (signe de <span class=\"arithmatex\">\\(ax+b\\)<\/span>)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(\\vec u=-3\\vec v\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(a&lt;0\\)<\/span>, donc positif entre les racines. Q5 : <span class=\"arithmatex\">\\(150\\div1{,}25\\)<\/span>."
   },
   {
    "id": "N15-B1",
@@ -329,11 +329,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "Donner les coordonnées d'un vecteur normal à <span class=\"arithmatex\">\\(x+2y-3=0\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(f(x)=\\sqrt x\\)<\/span>. Calculer <span class=\"arithmatex\">\\(f'(4)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\vec n\\left(\\begin{smallmatrix}1\\\\2\\end{smallmatrix}\\right)}\\)<\/span>",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\tfrac14}\\)<\/span> (retour N09 : <span class=\"arithmatex\">\\(f'(x)=\\tfrac1{2\\sqrt x}\\)<\/span>)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
@@ -341,11 +341,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "Donner les coordonnées d'un vecteur directeur de la droite <span class=\"arithmatex\">\\(y=-2\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(5\\,;10\\,;20\\,;40\\)<\/span>. Donner la nature de la suite et sa raison.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\vec u\\left(\\begin{smallmatrix}1\\\\0\\end{smallmatrix}\\right)}\\)<\/span>",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\text{géométrique, raison }2}\\)<\/span> (retour N12)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]

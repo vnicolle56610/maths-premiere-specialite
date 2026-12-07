@@ -20,11 +20,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "Réactivation : suites et calculs",
+   "theme": "Réactivation — notions des chapitres précédents",
    "duree": "6 min",
-   "consigne": "Calculer rapidement des termes et de petites sommes.",
+   "consigne": "Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite. Tableau de variations de <span class=\"arithmatex\">\\(f\\)<\/span> 3pt",
    "qcm": false,
-   "figure": ""
+   "figure": "<div class=\"auto-figure\"><table class=\"auto-tableau\"><tr><th><span class=\"arithmatex\">\\(x\\)<\/span><\/th><th><span class=\"arithmatex\">\\(0\\)<\/span><\/th><th><\/th><th><span class=\"arithmatex\">\\(2\\)<\/span><\/th><th><\/th><th><span class=\"arithmatex\">\\(6\\)<\/span><\/th><\/tr><tr><th><span class=\"arithmatex\">\\(f(x)\\)<\/span><\/th><td><span class=\"arithmatex\">\\(1\\)<\/span><\/td><td><span class=\"arithmatex\">\\(\\nearrow\\)<\/span><\/td><td><span class=\"arithmatex\">\\(5\\)<\/span><\/td><td><span class=\"arithmatex\">\\(\\searrow\\)<\/span><\/td><td><span class=\"arithmatex\">\\(-1\\)<\/span><\/td><\/tr><tr><th><\/th><\/tr><\/table><\/div>"
   },
   {
    "lettre": "B",
@@ -55,74 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N13-A1",
    "serie": "A",
-   "theme": "Réactivation : suites et calculs",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Calculer <span class=\"arithmatex\">\\(1+2+3+4+5\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\((u_n)\\)<\/span> est arithmétique de raison <span class=\"arithmatex\">\\(3\\)<\/span> et <span class=\"arithmatex\">\\(u_0=5\\)<\/span>. Calculer <span class=\"arithmatex\">\\(u_{10}\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(1+2+3+4+5=\\boxed{15}\\)<\/span>.",
-   "methode": "Une somme de termes consécutifs se prépare en identifiant l'indice de départ et l'indice d'arrivée."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{35}\\)<\/span> (N12 : suite arithmétique)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(u_{10}=u_0+10r\\)<\/span>. Q3 : minimum <span class=\"arithmatex\">\\(-1\\)<\/span> en <span class=\"arithmatex\">\\(6\\)<\/span>, maximum <span class=\"arithmatex\">\\(5\\)<\/span> en <span class=\"arithmatex\">\\(2\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(5=2\\times1+p\\)<\/span>."
   },
   {
    "id": "N13-A2",
    "serie": "A",
-   "theme": "Réactivation : suites et calculs",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Calculer <span class=\"arithmatex\">\\(3+6+9+12\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(u_n=n^2-2n\\)<\/span>. Calculer <span class=\"arithmatex\">\\(u_4\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(3+6+9+12=\\boxed{30}\\)<\/span>.",
-   "methode": "Une somme de termes consécutifs se prépare en identifiant l'indice de départ et l'indice d'arrivée."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{8}\\)<\/span> (N11 : terme explicite)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(u_{10}=u_0+10r\\)<\/span>. Q3 : minimum <span class=\"arithmatex\">\\(-1\\)<\/span> en <span class=\"arithmatex\">\\(6\\)<\/span>, maximum <span class=\"arithmatex\">\\(5\\)<\/span> en <span class=\"arithmatex\">\\(2\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(5=2\\times1+p\\)<\/span>."
   },
   {
    "id": "N13-A3",
    "serie": "A",
-   "theme": "Réactivation : suites et calculs",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(u_n=2n+1\\)<\/span>. Calculer <span class=\"arithmatex\">\\(u_4\\)<\/span>.",
+   "enonce": "Tableau : donner le meilleur encadrement de <span class=\"arithmatex\">\\(f(x)\\)<\/span> pour <span class=\"arithmatex\">\\(x\\in[0\\,;6]\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(u_4=2\\times4+1=\\boxed{9}\\)<\/span>.",
-   "methode": "Une somme de termes consécutifs se prépare en identifiant l'indice de départ et l'indice d'arrivée."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{-1\\leq f(x)\\leq5}\\)<\/span> (N03 : encadrement)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(u_{10}=u_0+10r\\)<\/span>. Q3 : minimum <span class=\"arithmatex\">\\(-1\\)<\/span> en <span class=\"arithmatex\">\\(6\\)<\/span>, maximum <span class=\"arithmatex\">\\(5\\)<\/span> en <span class=\"arithmatex\">\\(2\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(5=2\\times1+p\\)<\/span>."
   },
   {
    "id": "N13-A4",
    "serie": "A",
-   "theme": "Réactivation : suites et calculs",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Suite arithmétique <span class=\"arithmatex\">\\(u_0=4\\)<\/span>, <span class=\"arithmatex\">\\(r=3\\)<\/span>. Calculer <span class=\"arithmatex\">\\(u_5\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(A(1\\,;5)\\)<\/span> et <span class=\"arithmatex\">\\(B(4\\,;-1)\\)<\/span>. Donner le coefficient directeur de <span class=\"arithmatex\">\\((AB)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(u_5=\\)<\/span><wbr><span class=\"arithmatex\">\\(4+5\\times3=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{19}\\)<\/span>.",
-   "methode": "Une somme de termes consécutifs se prépare en identifiant l'indice de départ et l'indice d'arrivée."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{-2}\\)<\/span> (N07 : coefficient directeur)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(u_{10}=u_0+10r\\)<\/span>. Q3 : minimum <span class=\"arithmatex\">\\(-1\\)<\/span> en <span class=\"arithmatex\">\\(6\\)<\/span>, maximum <span class=\"arithmatex\">\\(5\\)<\/span> en <span class=\"arithmatex\">\\(2\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(5=2\\times1+p\\)<\/span>."
   },
   {
    "id": "N13-A5",
    "serie": "A",
-   "theme": "Réactivation : suites et calculs",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Suite géométrique <span class=\"arithmatex\">\\(v_0=2\\)<\/span>, <span class=\"arithmatex\">\\(q=3\\)<\/span>. Calculer <span class=\"arithmatex\">\\(v_3\\)<\/span>.",
+   "enonce": "Écrire <span class=\"arithmatex\">\\(\\sqrt{50}\\)<\/span> sous la forme <span class=\"arithmatex\">\\(a\\sqrt b\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(v_3=\\)<\/span><wbr><span class=\"arithmatex\">\\(2\\times3^3=\\)<\/span><wbr><span class=\"arithmatex\">\\(2\\times27=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{54}\\)<\/span>.",
-   "methode": "Une somme de termes consécutifs se prépare en identifiant l'indice de départ et l'indice d'arrivée."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{5\\sqrt2}\\)<\/span> (racines)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(u_{10}=u_0+10r\\)<\/span>. Q3 : minimum <span class=\"arithmatex\">\\(-1\\)<\/span> en <span class=\"arithmatex\">\\(6\\)<\/span>, maximum <span class=\"arithmatex\">\\(5\\)<\/span> en <span class=\"arithmatex\">\\(2\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(5=2\\times1+p\\)<\/span>."
   },
   {
    "id": "N13-A6",
    "serie": "A",
-   "theme": "Réactivation : suites et calculs",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Écrire <span class=\"arithmatex\">\\(2+4+8+16\\)<\/span> avec un symbole <span class=\"arithmatex\">\\(\\sum\\)<\/span>.",
+   "enonce": "Donner l'équation réduite de la droite de coefficient directeur <span class=\"arithmatex\">\\(2\\)<\/span> passant par <span class=\"arithmatex\">\\(A(1\\,;5)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(2+4+8+16=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{\\sum_{k=1}^{4}2^k}\\)<\/span>.",
-   "methode": "Une somme de termes consécutifs se prépare en identifiant l'indice de départ et l'indice d'arrivée."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{y=2x+3}\\)<\/span> (droites)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(u_{10}=u_0+10r\\)<\/span>. Q3 : minimum <span class=\"arithmatex\">\\(-1\\)<\/span> en <span class=\"arithmatex\">\\(6\\)<\/span>, maximum <span class=\"arithmatex\">\\(5\\)<\/span> en <span class=\"arithmatex\">\\(2\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(5=2\\times1+p\\)<\/span>."
   },
   {
    "id": "N13-B1",
@@ -321,11 +321,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(u_0=10\\)<\/span> et <span class=\"arithmatex\">\\(u_{n+1}=u_n+5\\)<\/span>. Calculer <span class=\"arithmatex\">\\(u_0+u_1+u_2+u_3\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(f'(x)=-3x+6\\)<\/span>. Donner l'intervalle où <span class=\"arithmatex\">\\(f\\)<\/span> est croissante.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{70}\\)<\/span>",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{]-\\infty;2]}\\)<\/span> (retour N10)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
@@ -333,11 +333,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "Un modèle reproduit <span class=\"arithmatex\">\\(100;120;144\\)<\/span> par un même coefficient multiplicateur. Donner sa nature.",
+   "enonce": "<span class=\"arithmatex\">\\(g(x)=(2x+1)(x-3)\\)<\/span>. Donner <span class=\"arithmatex\">\\(g'(x)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Géométrique, de raison <span class=\"arithmatex\">\\(1{,}2\\)<\/span>.",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{g'(x)=4x-5}\\)<\/span> (retour N09)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]

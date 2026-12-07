@@ -13,40 +13,39 @@ description: "24 questions d'automatismes de Première spécialité (droites et 
 [📖 Revoir la notion](../notions/N15-droites-equations.md){ .md-button }
 </div>
 
-## Série A — Lire une équation de droite
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Extraire rapidement des informations d'une équation cartésienne ou réduite.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Dans <span class="arithmatex">\(y=2x-5\)</span>, quel est le coefficient directeur ?</li>
-<li value="2">Dans <span class="arithmatex">\(y=-3x+4\)</span>, quelle est l'ordonnée à l'origine ?</li>
-<li value="3">Le point <span class="arithmatex">\(A(3;1)\)</span> appartient-il à la droite <span class="arithmatex">\(y=2x-5\)</span> ?</li>
-<li value="4">Sur la droite <span class="arithmatex">\(y=3x+1\)</span>, quelle est l'ordonnée du point d'abscisse <span class="arithmatex">\(2\)</span> ?</li>
-<li value="5">Donner un vecteur directeur de la droite <span class="arithmatex">\(y=2x-1\)</span>.</li>
-<li value="6">Donner un vecteur normal à la droite <span class="arithmatex">\(3x-2y+5=0\)</span>.</li>
+<li value="1"><span class="arithmatex">\(\vec u\begin{pmatrix}3\\-6\end{pmatrix}\)</span> et <span class="arithmatex">\(\vec v\begin{pmatrix}-1\\2\end{pmatrix}\)</span> sont-ils colinéaires ?</li>
+<li value="2">Donner le coefficient directeur de la droite passant par <span class="arithmatex">\(A(-1\,;3)\)</span> et <span class="arithmatex">\(B(2\,;9)\)</span>.</li>
+<li value="3">Écrire sous forme d'intervalle : <span class="arithmatex">\(-3&lt;x\leq2\)</span>.</li>
+<li value="4">Sur quel intervalle <span class="arithmatex">\(-2(x-1)(x-4)\)</span> est-il positif ou nul ?</li>
+<li value="5">Après une hausse de <span class="arithmatex">\(25\,\%\)</span>, un prix vaut <span class="arithmatex">\(150\)</span> €. Donner le prix initial.</li>
+<li value="6">Pour quelles valeurs de <span class="arithmatex">\(x\)</span> a-t-on <span class="arithmatex">\(4-2x&gt;0\)</span> ?</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Dans <span class="arithmatex">\(y=mx+p\)</span>, <span class="arithmatex">\(m\)</span> est le coefficient directeur.</li><li>Tester un point : remplacer <span class="arithmatex">\(x\)</span> et <span class="arithmatex">\(y\)</span>.</li><li>Pour <span class="arithmatex">\(ax+by+c=0\)</span>, <span class="arithmatex">\((a;b)\)</span> est normal.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Un vecteur directeur n'est pas un point.</li><li>Vérifier la nature des objets : point, vecteur, nombre.</li></ul>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes et nature de la réponse.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1">Le coefficient directeur est <span class="arithmatex">\(\boxed{2}\)</span>.</li>
-    <li value="2">L'ordonnée à l'origine est <span class="arithmatex">\(\boxed{4}\)</span>.</li>
-    <li value="3">Pour <span class="arithmatex">\(x=3\)</span>, <span class="arithmatex">\(2x-5=1\)</span>. Donc <span class="arithmatex">\(A\)</span> <span class="arithmatex">\(\boxed{\text{appartient}}\)</span> à la droite.</li>
-    <li value="4"><span class="arithmatex">\(y=3\times2+1=\boxed{7}\)</span>.</li>
-    <li value="5">Un vecteur directeur est <span class="arithmatex">\(\boxed{(1;2)}\)</span>.</li>
-    <li value="6">Un vecteur normal est <span class="arithmatex">\(\boxed{(3;-2)}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{\text{oui}}\)</span> (N04 : colinéarité)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{2}\)</span> (N07 : coefficient directeur)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{]-3;2]}\)</span> (N01 : intervalles)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{[1;4]}\)</span> (N06 : signe d'un trinôme)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{120\ \text{€}}\)</span> (valeur initiale)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{x&lt;2}\)</span> (signe de <span class="arithmatex">\(ax+b\)</span>)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Une équation de droite donne des informations de nature différente : nombre, point, vecteur.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Ne pas confondre vecteur directeur <span class="arithmatex">\((1;m)\)</span> et vecteur normal <span class="arithmatex">\((a;b)\)</span>.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(\vec u=-3\vec v\)</span>. Q4 : <span class="arithmatex">\(a&lt;0\)</span>, donc positif entre les racines. Q5 : <span class="arithmatex">\(150\div1{,}25\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : crochet fermé sur <span class="arithmatex">\(2\)</span> et ouvert sur <span class="arithmatex">\(-3\)</span>. Q5 : on divise par <span class="arithmatex">\(1{,}25\)</span>, on ne retire pas <span class="arithmatex">\(25\,\%\)</span>.</div>
 
 ## Série B — Déterminer une équation
 
@@ -131,8 +130,8 @@ description: "24 questions d'automatismes de Première spécialité (droites et 
 <li value="2">Écrire <span class="arithmatex">\(2x+5=0\)</span> sous la forme <span class="arithmatex">\(x=\ldots\)</span>.</li>
 <li value="3">Le point <span class="arithmatex">\(A(1;4)\)</span> appartient-il à la droite <span class="arithmatex">\(y=3x+1\)</span> ?</li>
 <li value="4">Deux droites ont pour coefficient directeur <span class="arithmatex">\(5\)</span>. Quelle est leur position relative ?</li>
-<li value="5">Donner les coordonnées d'un vecteur normal à <span class="arithmatex">\(x+2y-3=0\)</span>.</li>
-<li value="6">Donner les coordonnées d'un vecteur directeur de la droite <span class="arithmatex">\(y=-2\)</span>.</li>
+<li value="5"><span class="arithmatex">\(f(x)=\sqrt x\)</span>. Calculer <span class="arithmatex">\(f'(4)\)</span>.</li>
+<li value="6"><span class="arithmatex">\(5\,;10\,;20\,;40\)</span>. Donner la nature de la suite et sa raison.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -147,8 +146,8 @@ description: "24 questions d'automatismes de Première spécialité (droites et 
     <li value="2"><span class="arithmatex">\(\boxed{x=-\dfrac52}\)</span></li>
     <li value="3">Oui.</li>
     <li value="4">Parallèles, éventuellement confondues.</li>
-    <li value="5"><span class="arithmatex">\(\boxed{\vec n\left(\begin{smallmatrix}1\\2\end{smallmatrix}\right)}\)</span></li>
-    <li value="6"><span class="arithmatex">\(\boxed{\vec u\left(\begin{smallmatrix}1\\0\end{smallmatrix}\right)}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{\tfrac14}\)</span> (retour N09 : <span class="arithmatex">\(f'(x)=\tfrac1{2\sqrt x}\)</span>)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{\text{géométrique, raison }2}\)</span> (retour N12)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

@@ -13,40 +13,37 @@ description: "24 questions d'automatismes de Première spécialité (trigonomét
 [📖 Revoir la notion](../notions/N16-trigonometrie.md){ .md-button }
 </div>
 
-## Série A — Cercle trigonométrique : valeurs de base
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Convertir et lire les coordonnées des angles remarquables.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
+<div class="auto-figure"><img src="../figures/N16-trigonometrie-22566fcc2e.svg" alt="Figure de la série A" width="360"></div>
+
 <ol class="auto-questions">
-<li value="1">Combien de degrés représentent <span class="arithmatex">\(\pi\)</span> radians ?</li>
-<li value="2">Combien de degrés représentent <span class="arithmatex">\(\dfrac{\pi}{2}\)</span> radians ?</li>
-<li value="3">Écrire <span class="arithmatex">\(60^\circ\)</span> en radians.</li>
-<li value="4">Calculer <span class="arithmatex">\(\cos(0)\)</span>.</li>
-<li value="5">Calculer <span class="arithmatex">\(\sin\left(\dfrac{\pi}{2}\right)\)</span>.</li>
-<li value="6">Donner <span class="arithmatex">\(\cos\left(\dfrac{\pi}{6}\right)\)</span> et <span class="arithmatex">\(\sin\left(\dfrac{\pi}{6}\right)\)</span>.</li>
+<li value="1"><span class="arithmatex">\(ABC\)</span> est rectangle en <span class="arithmatex">\(A\)</span>, <span class="arithmatex">\(AB=3\)</span> et <span class="arithmatex">\(BC=5\)</span>. Donner <span class="arithmatex">\(\cos\widehat{ABC}\)</span>.</li>
+<li value="2"><span class="arithmatex">\(A(-2\,;1)\)</span> et <span class="arithmatex">\(B(4\,;5)\)</span>. Donner les coordonnées du milieu de <span class="arithmatex">\([AB]\)</span>.</li>
+<li value="3">Résoudre <span class="arithmatex">\(x^2-4&gt;0\)</span>.</li>
+<li value="4">Pour quelle valeur de <span class="arithmatex">\(x\)</span> la fonction <span class="arithmatex">\(x\mapsto-x^2+4x\)</span> admet-elle un maximum ?</li>
+<li value="5">Figure 1 : résoudre graphiquement <span class="arithmatex">\(f(x)=1\)</span>.</li>
+<li value="6">Série ordonnée <span class="arithmatex">\(2\,;4\,;5\,;7\,;8\,;10\,;12\)</span>. Donner la médiane et les quartiles.</li>
 </ol>
-
-??? tip "Coup de pouce"
-
-    <p><strong>Conseils</strong></p><ul><li><span class="arithmatex">\(180^\circ=\pi\)</span> radians.</li><li>Sur le cercle unité, le point associé à <span class="arithmatex">\(x\)</span> a pour coordonnées <span class="arithmatex">\((\cos x;\sin x)\)</span>.</li><li>Retenir les angles <span class="arithmatex">\(0,\dfrac{\pi}{6},\dfrac{\pi}{4},\dfrac{\pi}{3},\dfrac{\pi}{2}\)</span>.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Le cosinus est l'abscisse.</li><li>Le sinus est l'ordonnée.</li></ul>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(\pi\)</span> radians correspondent à <span class="arithmatex">\(\boxed{180^\circ}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(\dfrac{\pi}{2}\)</span> radians correspondent à <span class="arithmatex">\(\boxed{90^\circ}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(60^\circ=\)</span><wbr><span class="arithmatex">\(\boxed{\dfrac{\pi}{3}}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(\cos(0)=\boxed{1}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(\sin\left(\dfrac{\pi}{2}\right)=\)</span><wbr><span class="arithmatex">\(\boxed{1}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(\cos\left(\dfrac{\pi}{6}\right)=\)</span><wbr><span class="arithmatex">\(\boxed{\dfrac{\sqrt3}{2}}\)</span> et <span class="arithmatex">\(\sin\left(\dfrac{\pi}{6}\right)=\)</span><wbr><span class="arithmatex">\(\boxed{\dfrac12}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{\tfrac35}\)</span> (trigonométrie du triangle)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{(1\,;3)}\)</span> (repère)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{]-\infty;-2[\,\cup\,]2;+\infty[}\)</span> (N06 : second degré)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{x=2}\)</span> (N10 : extremum)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{S=\{-2\,;2\}}\)</span> (lecture graphique)</li>
+    <li value="6"><span class="arithmatex">\(Me=\boxed{7}\)</span>, <span class="arithmatex">\(Q_1=\boxed{4}\)</span>, <span class="arithmatex">\(Q_3=\boxed{10}\)</span> (statistiques)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Toujours relier un angle au point du cercle unité : abscisse = cosinus, ordonnée = sinus.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Ne pas inverser les valeurs de <span class="arithmatex">\(\dfrac{\pi}{6}\)</span> et <span class="arithmatex">\(\dfrac{\pi}{3}\)</span>.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : côté adjacent sur hypoténuse. Q4 : la dérivée <span class="arithmatex">\(-2x+4\)</span> s'annule en <span class="arithmatex">\(2\)</span>. Q6 : rang de <span class="arithmatex">\(Q_1\)</span> : <span class="arithmatex">\(\lceil7/4\rceil=2\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : <span class="arithmatex">\(a&gt;0\)</span> : positif à l'extérieur des racines, bornes exclues.</div>
 
 ## Série B — Angles associés et signes
 
@@ -131,8 +128,8 @@ description: "24 questions d'automatismes de Première spécialité (trigonomét
 <li value="2">Calculer <span class="arithmatex">\(\sin(\pi)\)</span>.</li>
 <li value="3">Convertir <span class="arithmatex">\(\dfrac{3\pi}{2}\)</span> radians en degrés.</li>
 <li value="4">Calculer <span class="arithmatex">\(\cos\left(\dfrac\pi3\right)\)</span>.</li>
-<li value="5">Calculer <span class="arithmatex">\(\sin\left(-\dfrac\pi6\right)\)</span>.</li>
-<li value="6">Donner le représentant de <span class="arithmatex">\(\dfrac{11\pi}{6}\)</span> dans <span class="arithmatex">\(]-\pi;\pi]\)</span>, modulo <span class="arithmatex">\(2\pi\)</span>.</li>
+<li value="5">Calculer <span class="arithmatex">\(3+6+9+\dots+30\)</span>.</li>
+<li value="6"><span class="arithmatex">\(S\leftarrow0\)</span>. Pour <span class="arithmatex">\(i\)</span> de <span class="arithmatex">\(1\)</span> à <span class="arithmatex">\(4\)</span> : <span class="arithmatex">\(S\leftarrow S+i\)</span>. Valeur finale de <span class="arithmatex">\(S\)</span> ?</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -147,8 +144,8 @@ description: "24 questions d'automatismes de Première spécialité (trigonomét
     <li value="2"><span class="arithmatex">\(\boxed{0}\)</span></li>
     <li value="3"><span class="arithmatex">\(\boxed{270^\circ}\)</span></li>
     <li value="4"><span class="arithmatex">\(\boxed{\dfrac12}\)</span></li>
-    <li value="5"><span class="arithmatex">\(\boxed{-\dfrac12}\)</span></li>
-    <li value="6"><span class="arithmatex">\(\boxed{-\dfrac\pi6}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{165}\)</span> (retour N13 : <span class="arithmatex">\(\tfrac{10\times(3+30)}{2}\)</span>)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{10}\)</span> (retour N14)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

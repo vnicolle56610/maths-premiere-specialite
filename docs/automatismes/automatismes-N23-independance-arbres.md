@@ -13,38 +13,37 @@ description: "24 questions d'automatismes de Première spécialité (indépendan
 [📖 Revoir la notion](../notions/N23-independance-arbres.md){ .md-button }
 </div>
 
-## Série A — 
+## Série A — Réactivation : notions des chapitres précédents
+
+<p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Reconnaître et utiliser rapidement l\'indépendance de deux événements.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
+<div class="auto-figure"><img src="../figures/N23-independance-arbres-f4ffd3de63.svg" alt="Figure de la série A" width="369"></div>
+
 <ol class="auto-questions">
-<li value="1">Si <span class="arithmatex">\(P(A)=0{,}4\)</span>, <span class="arithmatex">\(P(B)=0{,}5\)</span> et <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span> sont indépendants, calculer <span class="arithmatex">\(P(A\cap B)\)</span>.</li>
-<li value="2">Si <span class="arithmatex">\(P(A)=0{,}6\)</span>, <span class="arithmatex">\(P(A\cap B)=0{,}18\)</span> et <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span> sont indépendants, calculer <span class="arithmatex">\(P(B)\)</span>.</li>
-<li value="3">Si <span class="arithmatex">\(P(B)=0{,}7\)</span> et <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span> sont indépendants, donner <span class="arithmatex">\(P_A(B)\)</span>.</li>
-<li value="4">Si <span class="arithmatex">\(P_A(B)=0{,}25\)</span> et <span class="arithmatex">\(P(B)=0{,}25\)</span>, que peut-on conclure pour <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span> ?</li>
-<li value="5">Deux tirs indépendants réussissent chacun avec probabilité <span class="arithmatex">\(0{,}8\)</span>. Calculer la probabilité de deux réussites.</li>
-<li value="6">Deux lancers indépendants donnent pile avec probabilité <span class="arithmatex">\(0{,}5\)</span>. Calculer la probabilité d'obtenir au moins un pile.</li>
+<li value="1"><span class="arithmatex">\(P(A)=0{,}4\)</span> et <span class="arithmatex">\(P_A(B)=0{,}5\)</span>. Calculer <span class="arithmatex">\(P(A\cap B)\)</span>.</li>
+<li value="2"><span class="arithmatex">\(P(A)=0{,}6\)</span>, <span class="arithmatex">\(P(B)=0{,}5\)</span> et <span class="arithmatex">\(P(A\cap B)=0{,}3\)</span>. <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span> sont-ils indépendants ?</li>
+<li value="3">Factoriser <span class="arithmatex">\(4x^2-25\)</span>.</li>
+<li value="4"><span class="arithmatex">\(f(2)=3\)</span> et <span class="arithmatex">\(f'(2)=-1\)</span>. Donner l'équation de la tangente en <span class="arithmatex">\(2\)</span>.</li>
+<li value="5">Factoriser <span class="arithmatex">\(6x^2-9x\)</span>.</li>
+<li value="6">Figure 1 : résoudre graphiquement <span class="arithmatex">\(f(x)&gt;0\)</span>.</li>
 </ol>
-
-??? tip "Coup de pouce"
-
-    <p><strong>Conseils</strong></p><ul><li>Indépendance : <span class="arithmatex">\(P(A\cap B)=P(A)P(B)\)</span>.</li><li>Comparer <span class="arithmatex">\(P_A(B)\)</span> à <span class="arithmatex">\(P(B)\)</span>.</li><li>Pour « au moins un », penser au complément.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Indépendance ne signifie pas événements incompatibles.</li><li>Vérifier que la probabilité obtenue est entre <span class="arithmatex">\(0\)</span> et <span class="arithmatex">\(1\)</span>.</li></ul>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(P(A\cap B)=\)</span><wbr><span class="arithmatex">\(0{,}4\times0{,}5=\)</span><wbr><span class="arithmatex">\(\boxed{0{,}2}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(0{,}18=0{,}6P(B)\)</span>, donc <span class="arithmatex">\(P(B)=\boxed{0{,}3}\)</span>.</li>
-    <li value="3">Par indépendance, <span class="arithmatex">\(P_A(B)=\)</span><wbr><span class="arithmatex">\(P(B)=\)</span><wbr><span class="arithmatex">\(\boxed{0{,}7}\)</span>.</li>
-    <li value="4">Si <span class="arithmatex">\(P(A)&gt;0\)</span>, alors <span class="arithmatex">\(P_A(B)=P(B)\)</span> : <strong class="auto-resultat"><span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span> sont indépendants</strong>.</li>
-    <li value="5"><span class="arithmatex">\(0{,}8\times0{,}8=\)</span><wbr><span class="arithmatex">\(\boxed{0{,}64}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(1-P(\text{aucun pile})=\)</span><wbr><span class="arithmatex">\(1-0{,}5^2=\)</span><wbr><span class="arithmatex">\(\boxed{0{,}75}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{0{,}2}\)</span> (N22 : arbres pondérés)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{\text{oui}}\)</span> : <span class="arithmatex">\(0{,}6\times0{,}5=0{,}3\)</span> (N22 : indépendance)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{(2x-5)(2x+5)}\)</span> (N02 : différence de carrés)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{y=-x+5}\)</span> (N08 : tangente)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{3x(2x-3)}\)</span> (factorisation)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{]1;3[}\)</span> (signe lu sur la courbe)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Traduire l'indépendance par un produit. Utiliser le complément pour éviter de lister trop de cas.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Deux événements indépendants peuvent se produire ensemble.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(P(A)\times P_A(B)\)</span>. Q3 : <span class="arithmatex">\(a^2-b^2=(a-b)(a+b)\)</span> avec <span class="arithmatex">\(a=2x\)</span>, <span class="arithmatex">\(b=5\)</span>. Q4 : <span class="arithmatex">\(y=f(2)+f'(2)(x-2)\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : <span class="arithmatex">\(4x^2=(2x)^2\)</span>. Q6 : les bornes <span class="arithmatex">\(1\)</span> et <span class="arithmatex">\(3\)</span> sont exclues.</div>
 
 ## Série B — 
 
@@ -125,8 +124,8 @@ description: "24 questions d'automatismes de Première spécialité (indépendan
 <li value="2"><span class="arithmatex">\(P(A)&gt;0\)</span> et <span class="arithmatex">\(P_A(B)=P(B)\)</span>. Que conclure sur <span class="arithmatex">\(A,B\)</span> ?</li>
 <li value="3">Sur un arbre pondéré, quelle opération donne la probabilité d'un chemin ?</li>
 <li value="4">Deux événements incompatibles de probabilités non nulles peuvent-ils être indépendants ?</li>
-<li value="5">Deux essais indépendants ont chacun une probabilité de succès de <span class="arithmatex">\(0{,}3\)</span>. Calculer la probabilité de deux succès.</li>
-<li value="6"><span class="arithmatex">\(P(A\cap B)=0{,}08\)</span>, <span class="arithmatex">\(P(B)=0{,}4\)</span>. Calculer <span class="arithmatex">\(P_B(A)\)</span>.</li>
+<li value="5">Calculer <span class="arithmatex">\(1+2+3+\dots+20\)</span>.</li>
+<li value="6"><span class="arithmatex">\(\vec u(2\,;-3)\)</span> et <span class="arithmatex">\(\vec v(3\,;2)\)</span> sont-ils orthogonaux ?</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -141,8 +140,8 @@ description: "24 questions d'automatismes de Première spécialité (indépendan
     <li value="2">Ils sont indépendants.</li>
     <li value="3">Le produit des probabilités des branches.</li>
     <li value="4">Non.</li>
-    <li value="5"><span class="arithmatex">\(\boxed{0{,}09}\)</span></li>
-    <li value="6"><span class="arithmatex">\(\boxed{0{,}2}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{210}\)</span> (retour N13)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{\text{oui}}\)</span> (retour N17 : <span class="arithmatex">\(6-6=0\)</span>)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

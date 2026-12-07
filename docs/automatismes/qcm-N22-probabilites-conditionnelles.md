@@ -20,11 +20,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "",
-   "duree": "",
-   "consigne": "Traduire les notations et calculer des probabilités conditionnelles simples.",
+   "theme": "Réactivation — notions des chapitres précédents",
+   "duree": "6 min",
+   "consigne": "Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite. Tableau 3pt",
    "qcm": false,
-   "figure": ""
+   "figure": "<div class=\"auto-figure\"><table class=\"auto-tableau\"><tr><th><\/th><th>Sportif<\/th><th>Non sportif<\/th><\/tr><tr><th>Hommes<\/th><td><span class=\"arithmatex\">\\(28\\)<\/span><\/td><td><span class=\"arithmatex\">\\(12\\)<\/span><\/td><\/tr><tr><th>Femmes<\/th><td><span class=\"arithmatex\">\\(24\\)<\/span><\/td><td><span class=\"arithmatex\">\\(36\\)<\/span><\/td><\/tr><tr><th><\/th><\/tr><\/table><\/div>"
   },
   {
    "lettre": "B",
@@ -55,74 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N22-A1",
    "serie": "A",
-   "theme": "",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Lire <span class=\"arithmatex\">\\(P_A(B)\\)<\/span> en phrase.",
+   "enonce": "On lance un dé équilibré. Donner la probabilité d'obtenir un nombre pair.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\text{probabilité de }B\\text{ sachant }A}\\)<\/span>.",
-   "methode": "Formule clé : <span class=\"arithmatex\">\\(P(A\\cap B)=\\)<\/span><wbr><span class=\"arithmatex\">\\(P(A) imes P_A(B)\\)<\/span>. Complément : <span class=\"arithmatex\">\\(P(\\overline A)=1-P(A)\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\tfrac12}\\)<\/span> (Seconde : probabilités)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\(\\frac{24}{100}\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(1-0{,}15\\)<\/span>. Q5 : on se restreint à la ligne « Hommes ». Q6 : <span class=\"arithmatex\">\\(\\frac{58-50}{50}\\)<\/span>."
   },
   {
    "id": "N22-A2",
    "serie": "A",
-   "theme": "",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Formule de <span class=\"arithmatex\">\\(P_A(B)\\)<\/span> avec <span class=\"arithmatex\">\\(P(A)\\neq0\\)<\/span>.",
+   "enonce": "Tableau : on choisit une personne au hasard. Donner la probabilité que ce soit une femme sportive.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{P_A(B)=\\dfrac{P(A\\cap B)}{P(A)}}\\)<\/span>.",
-   "methode": "Formule clé : <span class=\"arithmatex\">\\(P(A\\cap B)=\\)<\/span><wbr><span class=\"arithmatex\">\\(P(A) imes P_A(B)\\)<\/span>. Complément : <span class=\"arithmatex\">\\(P(\\overline A)=1-P(A)\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{0{,}24}\\)<\/span> (tableau croisé)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\(\\frac{24}{100}\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(1-0{,}15\\)<\/span>. Q5 : on se restreint à la ligne « Hommes ». Q6 : <span class=\"arithmatex\">\\(\\frac{58-50}{50}\\)<\/span>."
   },
   {
    "id": "N22-A3",
    "serie": "A",
-   "theme": "",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Si <span class=\"arithmatex\">\\(P(A\\cap B)=0{,}18\\)<\/span> et <span class=\"arithmatex\">\\(P(A)=0{,}6\\)<\/span>, calculer <span class=\"arithmatex\">\\(P_A(B)\\)<\/span>.",
+   "enonce": "Donner le coefficient directeur de la droite passant par <span class=\"arithmatex\">\\(A(0\\,;5)\\)<\/span> et <span class=\"arithmatex\">\\(B(4\\,;1)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(P_A(B)=\\)<\/span><wbr><span class=\"arithmatex\">\\(0{,}18/0{,}6=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{0{,}3}\\)<\/span>.",
-   "methode": "Formule clé : <span class=\"arithmatex\">\\(P(A\\cap B)=\\)<\/span><wbr><span class=\"arithmatex\">\\(P(A) imes P_A(B)\\)<\/span>. Complément : <span class=\"arithmatex\">\\(P(\\overline A)=1-P(A)\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{-1}\\)<\/span> (N07 : coefficient directeur)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\(\\frac{24}{100}\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(1-0{,}15\\)<\/span>. Q5 : on se restreint à la ligne « Hommes ». Q6 : <span class=\"arithmatex\">\\(\\frac{58-50}{50}\\)<\/span>."
   },
   {
    "id": "N22-A4",
    "serie": "A",
-   "theme": "",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Si <span class=\"arithmatex\">\\(P_A(B)=0{,}4\\)<\/span> et <span class=\"arithmatex\">\\(P(A)=0{,}5\\)<\/span>, calculer <span class=\"arithmatex\">\\(P(A\\cap B)\\)<\/span>.",
+   "enonce": "Un prix baisse de <span class=\"arithmatex\">\\(15\\,\\%\\)<\/span>. Donner le coefficient multiplicateur.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(P(A\\cap B)=\\)<\/span><wbr><span class=\"arithmatex\">\\(0{,}4\\times0{,}5=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{0{,}2}\\)<\/span>.",
-   "methode": "Formule clé : <span class=\"arithmatex\">\\(P(A\\cap B)=\\)<\/span><wbr><span class=\"arithmatex\">\\(P(A) imes P_A(B)\\)<\/span>. Complément : <span class=\"arithmatex\">\\(P(\\overline A)=1-P(A)\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{0{,}85}\\)<\/span> (N12 : coefficient multiplicateur)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\(\\frac{24}{100}\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(1-0{,}15\\)<\/span>. Q5 : on se restreint à la ligne « Hommes ». Q6 : <span class=\"arithmatex\">\\(\\frac{58-50}{50}\\)<\/span>."
   },
   {
    "id": "N22-A5",
    "serie": "A",
-   "theme": "",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Si <span class=\"arithmatex\">\\(A\\)<\/span> et <span class=\"arithmatex\">\\(B\\)<\/span> sont incompatibles, que vaut <span class=\"arithmatex\">\\(P(A\\cap B)\\)<\/span> ?",
+   "enonce": "Tableau : parmi les hommes, quelle est la proportion de sportifs ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{P(A\\cap B)=0}\\)<\/span>.",
-   "methode": "Formule clé : <span class=\"arithmatex\">\\(P(A\\cap B)=\\)<\/span><wbr><span class=\"arithmatex\">\\(P(A) imes P_A(B)\\)<\/span>. Complément : <span class=\"arithmatex\">\\(P(\\overline A)=1-P(A)\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\tfrac{28}{40}=0{,}7}\\)<\/span> (fréquence conditionnelle)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\(\\frac{24}{100}\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(1-0{,}15\\)<\/span>. Q5 : on se restreint à la ligne « Hommes ». Q6 : <span class=\"arithmatex\">\\(\\frac{58-50}{50}\\)<\/span>."
   },
   {
    "id": "N22-A6",
    "serie": "A",
-   "theme": "",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Si <span class=\"arithmatex\">\\(P(A)=0{,}7\\)<\/span>, calculer <span class=\"arithmatex\">\\(P(\\overline A)\\)<\/span>.",
+   "enonce": "Un prix passe de <span class=\"arithmatex\">\\(50\\)<\/span> € à <span class=\"arithmatex\">\\(58\\)<\/span> €. Donner le taux d'évolution.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(P(\\overline A)=\\)<\/span><wbr><span class=\"arithmatex\">\\(1-0{,}7=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{0{,}3}\\)<\/span>.",
-   "methode": "Formule clé : <span class=\"arithmatex\">\\(P(A\\cap B)=\\)<\/span><wbr><span class=\"arithmatex\">\\(P(A) imes P_A(B)\\)<\/span>. Complément : <span class=\"arithmatex\">\\(P(\\overline A)=1-P(A)\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{+16\\,\\%}\\)<\/span> (taux d'évolution)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\(\\frac{24}{100}\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(1-0{,}15\\)<\/span>. Q5 : on se restreint à la ligne « Hommes ». Q6 : <span class=\"arithmatex\">\\(\\frac{58-50}{50}\\)<\/span>."
   },
   {
    "id": "N22-B1",
@@ -342,11 +342,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(P(A\\cap B)=0{,}08\\)<\/span>, <span class=\"arithmatex\">\\(P(A)=0{,}2\\)<\/span>. Calculer <span class=\"arithmatex\">\\(P_A(B)\\)<\/span>.",
+   "enonce": "Convertir <span class=\"arithmatex\">\\(120^\\circ\\)<\/span> en radians.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{0{,}4}\\)<\/span>",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\tfrac{2\\pi}3}\\)<\/span> (retour N16)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
@@ -354,11 +354,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(A\\)<\/span> et <span class=\"arithmatex\">\\(\\overline A\\)<\/span> forment un système complet d'événements. Compléter : <span class=\"arithmatex\">\\(P(B)=P(A\\cap B)+\\ldots\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(\\vec u\\begin{pmatrix}2\\\\5\\end{pmatrix}\\)<\/span> et <span class=\"arithmatex\">\\(\\vec v\\begin{pmatrix}3\\\\-1\\end{pmatrix}\\)<\/span>. Calculer <span class=\"arithmatex\">\\(\\vec u\\cdot\\vec v\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{P(\\overline A\\cap B)}\\)<\/span>",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{1}\\)<\/span> (retour N17)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]

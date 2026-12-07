@@ -1,11 +1,11 @@
 ---
 title: "Automatismes Première spécialité – Produit scalaire I : exercices corrigés et entraînement interactif"
-description: "23 questions d'automatismes de Première spécialité (produit scalaire I), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
+description: "24 questions d'automatismes de Première spécialité (produit scalaire I), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N17 — Produit scalaire I
 
-23 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
+24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
 [⚡ Faire l'entraînement interactif](qcm-N17-produit-scalaire-i.md){ .md-button .md-button--primary }
@@ -13,40 +13,37 @@ description: "23 questions d'automatismes de Première spécialité (produit sca
 [📖 Revoir la notion](../notions/N17-produit-scalaire-i.md){ .md-button }
 </div>
 
-## Série A — Produit scalaire en coordonnées
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Calculer rapidement des produits scalaires et reconnaître l'orthogonalité.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite. Tableau 3pt
 </div>
 
+<div class="auto-figure"><table class="auto-tableau"><tr><th></th><th>Satisfait</th><th>Insatisfait</th></tr><tr><th>Abonné</th><td><span class="arithmatex">\(30\)</span></td><td><span class="arithmatex">\(10\)</span></td></tr><tr><th>Non abonné</th><td><span class="arithmatex">\(20\)</span></td><td><span class="arithmatex">\(40\)</span></td></tr><tr><th></th></tr></table></div>
+
 <ol class="auto-questions">
-<li value="1">Soit <span class="arithmatex">\(\vec u\left(\begin{smallmatrix}3\\4\end{smallmatrix}\right)\)</span> et <span class="arithmatex">\(\vec v\left(\begin{smallmatrix}2\\-1\end{smallmatrix}\right)\)</span>. Calculer <span class="arithmatex">\(\vec u\cdot\vec v\)</span>.</li>
-<li value="2">Soit <span class="arithmatex">\(\vec a\left(\begin{smallmatrix}-5\\2\end{smallmatrix}\right)\)</span> et <span class="arithmatex">\(\vec b\left(\begin{smallmatrix}1\\3\end{smallmatrix}\right)\)</span>. Calculer <span class="arithmatex">\(\vec a\cdot\vec b\)</span>.</li>
-<li value="3">Soit <span class="arithmatex">\(\vec r\left(\begin{smallmatrix}6\\-2\end{smallmatrix}\right)\)</span> et <span class="arithmatex">\(\vec s\left(\begin{smallmatrix}1\\3\end{smallmatrix}\right)\)</span>. Les vecteurs sont-ils orthogonaux ?</li>
-<li value="4">Soit <span class="arithmatex">\(\vec m\left(\begin{smallmatrix}4\\3\end{smallmatrix}\right)\)</span>. Calculer <span class="arithmatex">\(\vec m\cdot\vec m\)</span>.</li>
-<li value="5">En déduire <span class="arithmatex">\(\|\vec m\|\)</span>.</li>
-<li value="6">Trouver <span class="arithmatex">\(x\)</span> pour que <span class="arithmatex">\(\vec p\left(\begin{smallmatrix}2\\x\end{smallmatrix}\right)\)</span> et <span class="arithmatex">\(\vec q\left(\begin{smallmatrix}3\\-4\end{smallmatrix}\right)\)</span> soient orthogonaux.</li>
+<li value="1"><span class="arithmatex">\(A(1\,;2)\)</span> et <span class="arithmatex">\(B(4\,;-2)\)</span>. Donner les coordonnées de <span class="arithmatex">\(\overrightarrow{AB}\)</span>.</li>
+<li value="2">Donner <span class="arithmatex">\(\cos\dfrac\pi6\)</span> et <span class="arithmatex">\(\sin\dfrac\pi6\)</span>.</li>
+<li value="3">Développer <span class="arithmatex">\((3x-2)^2\)</span>.</li>
+<li value="4"><span class="arithmatex">\(f(x)=x^2+1\)</span>. Donner le taux de variation de <span class="arithmatex">\(f\)</span> entre <span class="arithmatex">\(1\)</span> et <span class="arithmatex">\(3\)</span>.</li>
+<li value="5">Tableau : un client est choisi au hasard. Donner <span class="arithmatex">\(P(\text{abonné}\cap\text{satisfait})\)</span> et la probabilité d'être satisfait sachant qu'il est abonné.</li>
+<li value="6">Une hausse de <span class="arithmatex">\(10\,\%\)</span> est suivie d'une baisse de <span class="arithmatex">\(10\,\%\)</span>. Donner le taux d'évolution global.</li>
 </ol>
-
-??? tip "Coup de pouce"
-
-    <p><strong>Conseils</strong></p><ul><li>Si <span class="arithmatex">\(\vec u\left(\begin{smallmatrix}x\\y\end{smallmatrix}\right)\)</span> et <span class="arithmatex">\(\vec v\left(\begin{smallmatrix}x'\\y'\end{smallmatrix}\right)\)</span>, alors <span class="arithmatex">\(\vec u\cdot\vec v=\)</span><wbr><span class="arithmatex">\(xx'+yy'\)</span>.</li><li><span class="arithmatex">\(\vec u\cdot\vec u=\)</span><wbr><span class="arithmatex">\(\|\vec u\|^2\)</span>.</li><li>Orthogonalité : produit scalaire nul.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Ne pas multiplier seulement les abscisses.</li><li><span class="arithmatex">\(\|\vec u\|^2\)</span> n'est pas toujours <span class="arithmatex">\(\|\vec u\|\)</span>.</li></ul>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(\vec u\cdot\vec v=\)</span><wbr><span class="arithmatex">\(3\times2+4\times(-1)=\)</span><wbr><span class="arithmatex">\(\boxed{2}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(\vec a\cdot\vec b=\)</span><wbr><span class="arithmatex">\((-5)\times1+2\times3=\)</span><wbr><span class="arithmatex">\(\boxed{1}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(\vec r\cdot\vec s=\)</span><wbr><span class="arithmatex">\(6\times1+(-2)\times3=\)</span><wbr><span class="arithmatex">\(0\)</span>, donc ils sont <span class="arithmatex">\(\boxed{\text{orthogonaux}}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(\vec m\cdot\vec m=\)</span><wbr><span class="arithmatex">\(4^2+3^2=\)</span><wbr><span class="arithmatex">\(\boxed{25}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(\|\vec m\|=\)</span><wbr><span class="arithmatex">\(\sqrt{25}=\)</span><wbr><span class="arithmatex">\(\boxed{5}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(2\times3+x\times(-4)=0\)</span>, donc <span class="arithmatex">\(6-4x=0\)</span>, d'où <span class="arithmatex">\(\boxed{x=\dfrac32}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{(3\,;-4)}\)</span> (N04 : coordonnées de vecteurs)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{\tfrac{\sqrt3}2}\)</span> et <span class="arithmatex">\(\boxed{\tfrac12}\)</span> (N16 : angles remarquables)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{9x^2-12x+4}\)</span> (N02 : identité remarquable)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{4}\)</span> (N07 : taux de variation)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{0{,}3}\)</span> et <span class="arithmatex">\(\boxed{\tfrac34}\)</span> (probabilités)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{-1\,\%}\)</span> (évolutions successives)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Calculer d'abord le produit scalaire, puis interpréter : nul, positif, négatif ou carré d'une norme.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Dans une condition d'orthogonalité, l'inconnue est dans une équation produit scalaire <span class="arithmatex">\(=0\)</span>.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q3 : <span class="arithmatex">\((a-b)^2=a^2-2ab+b^2\)</span>. Q4 : <span class="arithmatex">\(\frac{10-2}{3-1}\)</span>. Q5 : <span class="arithmatex">\(\frac{30}{100}\)</span> puis <span class="arithmatex">\(\frac{30}{40}\)</span>. Q6 : <span class="arithmatex">\(1{,}1\times0{,}9=0{,}99\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : double produit <span class="arithmatex">\(-12x\)</span>. Q6 : les taux ne s'additionnent pas.</div>
 
 ## Série B — Normes, angles et projection
 
@@ -131,7 +128,8 @@ description: "23 questions d'automatismes de Première spécialité (produit sca
 <li value="2"><span class="arithmatex">\(\vec u\cdot\vec v=0\)</span>. Quelle relation lie ces deux vecteurs ?</li>
 <li value="3">Exprimer <span class="arithmatex">\(\vec u\cdot\vec u\)</span> à l'aide de <span class="arithmatex">\(\|\vec u\|\)</span>.</li>
 <li value="4">Deux vecteurs forment un angle <span class="arithmatex">\(\theta\in]0;\pi[\)</span> et leur produit scalaire est négatif. Qualifier cet angle.</li>
-<li value="5"><span class="arithmatex">\(\|\vec u\|=6\)</span>, <span class="arithmatex">\(\|\vec v\|=2\)</span>, <span class="arithmatex">\(\theta=60^\circ\)</span>. Calculer <span class="arithmatex">\(\vec u\cdot\vec v\)</span>.</li>
+<li value="5"><span class="arithmatex">\(u_0=1\)</span> et <span class="arithmatex">\(u_{n+1}=2u_n+1\)</span>. Calculer <span class="arithmatex">\(u_3\)</span>.</li>
+<li value="6"><span class="arithmatex">\(x\leftarrow1\)</span>. Répéter <span class="arithmatex">\(3\)</span> fois : <span class="arithmatex">\(x\leftarrow2x\)</span>. Valeur finale de <span class="arithmatex">\(x\)</span> ?</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -146,7 +144,8 @@ description: "23 questions d'automatismes de Première spécialité (produit sca
     <li value="2">Ils sont orthogonaux.</li>
     <li value="3"><span class="arithmatex">\(\boxed{\|\vec u\|^2}\)</span></li>
     <li value="4">Obtus.</li>
-    <li value="5"><span class="arithmatex">\(\boxed{6}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{15}\)</span> (retour N11 : <span class="arithmatex">\(3\)</span>, <span class="arithmatex">\(7\)</span>, <span class="arithmatex">\(15\)</span>)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{8}\)</span> (retour N14)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
