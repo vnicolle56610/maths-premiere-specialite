@@ -13,40 +13,39 @@ description: "24 questions d'automatismes de Première spécialité (dérivées 
 [📖 Revoir la notion](../notions/N09-derivees-usuelles.md){ .md-button }
 </div>
 
-## Série A — Réactiver tangentes et algèbre
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Répondre vite. Les calculs doivent rester exacts.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
+<div class="auto-figure"><img src="../figures/N09-derivees-usuelles-139399472d.svg" alt="Figure de la série A" width="328"></div>
+
+<div class="auto-figure"><img src="../figures/N09-derivees-usuelles-9862ee5a88.svg" alt="Figure de la série A" width="338"></div>
+
 <ol class="auto-questions">
-<li value="1">Développer <span class="arithmatex">\((x-3)^2\)</span>.</li>
-<li value="2">Factoriser <span class="arithmatex">\(x^2-6x+9\)</span>.</li>
-<li value="3">Résoudre <span class="arithmatex">\(2x+8=0\)</span>.</li>
-<li value="4">Si <span class="arithmatex">\(f(2)=5\)</span> et <span class="arithmatex">\(f'(2)=3\)</span>, donner la tangente en <span class="arithmatex">\(2\)</span>.</li>
-<li value="5">Pour <span class="arithmatex">\(f(x)=x^2\)</span>, calculer <span class="arithmatex">\(f'(4)\)</span>.</li>
-<li value="6">Quel est le signe de <span class="arithmatex">\(3x-6\)</span> lorsque <span class="arithmatex">\(x&gt;2\)</span> ?</li>
+<li value="1">La tangente à la courbe de <span class="arithmatex">\(f\)</span> en <span class="arithmatex">\(x=2\)</span> a pour équation <span class="arithmatex">\(y=-3x+5\)</span>. Donner <span class="arithmatex">\(f'(2)\)</span> et <span class="arithmatex">\(f(2)\)</span>.</li>
+<li value="2">Développer et réduire <span class="arithmatex">\((2x-1)(x+3)\)</span>.</li>
+<li value="3">Figure 1 : courbe de <span class="arithmatex">\(f\)</span> sur <span class="arithmatex">\([-1;4]\)</span>. Résoudre graphiquement <span class="arithmatex">\(f(x)\geq 2\)</span>.</li>
+<li value="4">Résoudre dans <span class="arithmatex">\(\mathbb{R}\)</span> : <span class="arithmatex">\(x^2-5x+4&gt;0\)</span>.</li>
+<li value="5">Figure 2 : notes d'un groupe. Donner la fréquence des notes supérieures ou égales à <span class="arithmatex">\(14\)</span>.</li>
+<li value="6">On lance deux fois une pièce équilibrée. Donner la probabilité d'obtenir au moins une fois Pile.</li>
 </ol>
-
-??? tip "Coup de pouce"
-
-    <p><strong>Conseils</strong></p><ul><li>Reconnaître les formes avant de développer.</li><li>Une tangente utilise <span class="arithmatex">\(f(a)\)</span> et <span class="arithmatex">\(f'(a)\)</span>.</li><li>Le signe d'une expression affine change à sa racine.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Ne pas oublier le double produit.</li><li>Le nombre dérivé est un coefficient directeur.</li></ul>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\((x-3)^2=\boxed{x^2-6x+9}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(x^2-6x+9=\)</span><wbr><span class="arithmatex">\((x-3)^2=\)</span><wbr><span class="arithmatex">\(\boxed{(x-3)^2}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(2x+8=0 \iff\)</span><wbr><span class="arithmatex">\( 2x=-8 \iff\)</span><wbr><span class="arithmatex">\( \boxed{x=-4}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(y=5+3(x-2)\)</span>, donc <span class="arithmatex">\(\boxed{y=3x-1}\)</span>.</li>
-    <li value="5">Pour <span class="arithmatex">\(x^2\)</span>, <span class="arithmatex">\(f'(x)=2x\)</span>. Donc <span class="arithmatex">\(f'(4)=\boxed{8}\)</span>.</li>
-    <li value="6">Si <span class="arithmatex">\(x&gt;2\)</span>, alors <span class="arithmatex">\(3x-6&gt;0\)</span>. Signe : <span class="arithmatex">\(\boxed{+}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{f'(2)=-3}\)</span> et <span class="arithmatex">\(\boxed{f(2)=-1}\)</span> (N08 : tangente)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{2x^2+5x-3}\)</span> (N02 : développer)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{S=[0;3]}\)</span> (N03 : lecture graphique)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{S=]-\infty;1[\,\cup\,]4;+\infty[}\)</span> (N06 : second degré)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{\dfrac{6}{20}=0{,}3}\)</span> soit <span class="arithmatex">\(30\,\%\)</span> (statistiques)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{\dfrac34}\)</span> (probabilités : événement contraire)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Une dérivée usuelle doit être reconnue rapidement, mais les transformations algébriques restent justifiées.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Le signe <span class="arithmatex">\(+\)</span> ou <span class="arithmatex">\(-\)</span> porte sur un nombre réel, pas sur une expression isolée du contexte.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(f'(2)\)</span> = pente de la tangente. Q4 : racines <span class="arithmatex">\(1\)</span> et <span class="arithmatex">\(4\)</span> ; <span class="arithmatex">\(a&gt;0\)</span>. Q6 : contraire : « deux Face », de probabilité <span class="arithmatex">\(\frac14\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : courbe au-dessus de la droite <span class="arithmatex">\(y=2\)</span> ou sur elle.</div>
 
 ## Série B — Dérivées usuelles
 
@@ -127,12 +126,12 @@ description: "24 questions d'automatismes de Première spécialité (dérivées 
 </div>
 
 <ol class="auto-questions">
-<li value="1">Soit <span class="arithmatex">\(f(x)=x^4\)</span>. Donner <span class="arithmatex">\(f'(x)\)</span>.</li>
-<li value="2">Soit <span class="arithmatex">\(g(x)=5x^2-3x+1\)</span>. Donner <span class="arithmatex">\(g'(x)\)</span>.</li>
-<li value="3">Soit <span class="arithmatex">\(h(x)=\dfrac1x\)</span>, <span class="arithmatex">\(x\ne0\)</span>. Donner <span class="arithmatex">\(h'(x)\)</span>.</li>
-<li value="4"><span class="arithmatex">\(f(x)=x^2+4x\)</span>. Calculer <span class="arithmatex">\(f'(2)\)</span>.</li>
-<li value="5">Soit <span class="arithmatex">\(p(x)=(x^2+1)(x-2)\)</span>. Donner <span class="arithmatex">\(p'(x)\)</span>.</li>
-<li value="6">Donner la dérivée d'une fonction constante.</li>
+<li value="1">Soit <span class="arithmatex">\(g(x)=5x^2-3x+1\)</span>. Donner <span class="arithmatex">\(g'(x)\)</span>.</li>
+<li value="2">Soit <span class="arithmatex">\(h(x)=\dfrac1x\)</span>, <span class="arithmatex">\(x\ne0\)</span>. Donner <span class="arithmatex">\(h'(x)\)</span>.</li>
+<li value="3"><span class="arithmatex">\(f(x)=x^2+4x\)</span>. Calculer <span class="arithmatex">\(f'(2)\)</span>.</li>
+<li value="4">Soit <span class="arithmatex">\(p(x)=(x^2+1)(x-2)\)</span>. Donner <span class="arithmatex">\(p'(x)\)</span>.</li>
+<li value="5">Donner le coefficient directeur de la droite <span class="arithmatex">\((AB)\)</span>, avec <span class="arithmatex">\(A(-1;4)\)</span> et <span class="arithmatex">\(B(3;-4)\)</span>.</li>
+<li value="6">Donner l'ensemble des réels <span class="arithmatex">\(x\)</span> tels que <span class="arithmatex">\(-2(x-1)(x-5)&gt;0\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -143,12 +142,12 @@ description: "24 questions d'automatismes de Première spécialité (dérivées 
 ??? success "Corrigé de la série D"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(\boxed{f'(x)=4x^3}\)</span></li>
-    <li value="2"><span class="arithmatex">\(\boxed{g'(x)=10x-3}\)</span></li>
-    <li value="3"><span class="arithmatex">\(\boxed{h'(x)=-\dfrac1{x^2}}\)</span></li>
-    <li value="4"><span class="arithmatex">\(\boxed{f'(2)=8}\)</span></li>
-    <li value="5"><span class="arithmatex">\(\boxed{p'(x)=3x^2-4x+1}\)</span> (ou <span class="arithmatex">\(2x(x-2)+x^2+1\)</span>)</li>
-    <li value="6"><span class="arithmatex">\(\boxed{0}\)</span></li>
+    <li value="1"><span class="arithmatex">\(\boxed{g'(x)=10x-3}\)</span></li>
+    <li value="2"><span class="arithmatex">\(\boxed{h'(x)=-\dfrac1{x^2}}\)</span></li>
+    <li value="3"><span class="arithmatex">\(\boxed{f'(2)=8}\)</span></li>
+    <li value="4"><span class="arithmatex">\(\boxed{p'(x)=3x^2-4x+1}\)</span> (ou <span class="arithmatex">\(2x(x-2)+x^2+1\)</span>)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{-2}\)</span> (retour N07 : <span class="arithmatex">\(\dfrac{-4-4}{3-(-1)}\)</span>)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{]1;5[}\)</span> (retour N06 : signe <span class="arithmatex">\(-\)</span> hors des racines, <span class="arithmatex">\(+\)</span> entre)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
