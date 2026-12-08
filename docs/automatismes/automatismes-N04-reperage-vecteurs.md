@@ -13,40 +13,37 @@ description: "24 questions d'automatismes de Première spécialité (repérage e
 [📖 Revoir la notion](../notions/N04-reperages-vecteurs.md){ .md-button }
 </div>
 
-## Série A — Réactivation : coordonnées et calculs
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Répondre rapidement. Donner des résultats exacts.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
+<div class="auto-figure"><img src="../figures/N04-reperage-vecteurs-ab5d963bd4.svg" alt="Figure de la série A" width="362"></div>
+
 <ol class="auto-questions">
-<li value="1">Avec <span class="arithmatex">\(A(2;-1)\)</span> et <span class="arithmatex">\(B(5;3)\)</span>, donner les coordonnées de <span class="arithmatex">\(\overrightarrow{AB}\)</span>.</li>
-<li value="2">Avec <span class="arithmatex">\(C(-4;2)\)</span> et <span class="arithmatex">\(D(1;-5)\)</span>, donner les coordonnées de <span class="arithmatex">\(\overrightarrow{CD}\)</span>.</li>
-<li value="3">Donner les coordonnées du milieu de <span class="arithmatex">\([AB]\)</span> avec <span class="arithmatex">\(A(2;-1)\)</span> et <span class="arithmatex">\(B(6;5)\)</span>.</li>
-<li value="4">Résoudre <span class="arithmatex">\(3x-7=8\)</span>.</li>
-<li value="5">Pour <span class="arithmatex">\(f(x)=2x-3\)</span>, calculer <span class="arithmatex">\(f(4)\)</span>.</li>
-<li value="6">Les vecteurs <span class="arithmatex">\(\left(\begin{smallmatrix}6\\-4\end{smallmatrix}\right)\)</span> et <span class="arithmatex">\(\left(\begin{smallmatrix}3\\-2\end{smallmatrix}\right)\)</span> sont-ils colinéaires ?</li>
+<li value="1">Calculer les coordonnées du milieu de <span class="arithmatex">\([AB]\)</span>, <span class="arithmatex">\(A(2\,;\,-1)\)</span> et <span class="arithmatex">\(B(6\,;\,5)\)</span>.</li>
+<li value="2">Calculer <span class="arithmatex">\((-2)^3+3\times(-4)\)</span>.</li>
+<li value="3">Écrire <span class="arithmatex">\(x\in[-3\,;\,2[\)</span> avec des inégalités.</li>
+<li value="4">Résoudre <span class="arithmatex">\(-3x+6\geqslant0\)</span>.</li>
+<li value="5">Résoudre <span class="arithmatex">\((x+3)(x-5)=0\)</span>.</li>
+<li value="6">Figure 1 : résoudre graphiquement <span class="arithmatex">\(f(x)&lt;2\)</span> sur <span class="arithmatex">\([-2\,;\,4]\)</span>.</li>
 </ol>
-
-??? tip "Coup de pouce"
-
-    <p><strong>Conseils</strong></p><ul><li>Soustraire les coordonnées dans l'ordre arrivée moins départ.</li><li>Pour un milieu, faire la moyenne des abscisses et des ordonnées.</li><li>Pour la colinéarité, chercher un coefficient multiplicateur.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Ne pas inverser <span class="arithmatex">\(x_B-x_A\)</span> et <span class="arithmatex">\(x_A-x_B\)</span>.</li><li>Deux coordonnées doivent être multipliées par le même nombre.</li></ul>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(\overrightarrow{AB}\left(\begin{smallmatrix}5-2\\3-(-1)\end{smallmatrix}\right)=\)</span><wbr><span class="arithmatex">\(\boxed{\left(\begin{smallmatrix}3\\4\end{smallmatrix}\right)}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(\overrightarrow{CD}\left(\begin{smallmatrix}1-(-4)\\-5-2\end{smallmatrix}\right)=\)</span><wbr><span class="arithmatex">\(\boxed{\left(\begin{smallmatrix}5\\-7\end{smallmatrix}\right)}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(M\left(\dfrac{2+6}{2};\dfrac{-1+5}{2}\right)=\)</span><wbr><span class="arithmatex">\(\boxed{(4;2)}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(3x-7=8\Longleftrightarrow\)</span><wbr><span class="arithmatex">\( 3x=15\Longleftrightarrow\)</span><wbr><span class="arithmatex">\( x=5\)</span>. Donc <span class="arithmatex">\(\mathscr S=\boxed{\{5\}}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(f(4)=\)</span><wbr><span class="arithmatex">\(2\times 4-3=\)</span><wbr><span class="arithmatex">\(8-3=\)</span><wbr><span class="arithmatex">\(\boxed{5}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(\left(\begin{smallmatrix}6\\-4\end{smallmatrix}\right)=\)</span><wbr><span class="arithmatex">\(2\times\left(\begin{smallmatrix}3\\-2\end{smallmatrix}\right)\)</span>. Les vecteurs sont <strong class="auto-resultat">colinéaires</strong>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{(4\,;\,2)}\)</span> (Seconde : milieu)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{-20}\)</span> (N02 : calcul numérique)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{-3\leqslant x&lt;2}\)</span> (N01 : intervalles)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{x\leqslant2}\)</span> (N02 : inéquation, division par un négatif)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{-3}\)</span> et <span class="arithmatex">\(\boxed{5}\)</span> (produit nul)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{[-2\,;\,1[}\)</span> (résolution graphique)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Coordonnées d'un vecteur : arrivée moins départ. Coordonnées d'un milieu : moyenne des coordonnées.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Une égalité de vecteurs ou une colinéarité se vérifie coordonnée par coordonnée.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : moyenne des coordonnées. Q4 : <span class="arithmatex">\(-3x\geqslant-6\)</span>, on divise par <span class="arithmatex">\(-3\)</span>. Q6 : courbe strictement sous <span class="arithmatex">\(y=2\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q2 : <span class="arithmatex">\((-2)^3=-8\)</span>. Q4 : diviser par un négatif change le sens. Q6 : borne <span class="arithmatex">\(1\)</span> exclue.</div>
 
 ## Série B — Vecteurs : calculs directs
 

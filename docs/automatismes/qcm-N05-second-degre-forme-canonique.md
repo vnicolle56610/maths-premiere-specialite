@@ -20,9 +20,9 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "Carrés, identités et réactivation",
+   "theme": "Réactivation — notions des chapitres précédents",
    "duree": "6 min",
-   "consigne": "Calculer ou compléter sans calculatrice. Écrire seulement les étapes utiles.",
+   "consigne": "Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.",
    "qcm": false,
    "figure": ""
   },
@@ -55,74 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N05-A1",
    "serie": "A",
-   "theme": "Carrés, identités et réactivation",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\((-4)^2\\)<\/span> et <span class=\"arithmatex\">\\(-4^2\\)<\/span>",
+   "enonce": "Développer <span class=\"arithmatex\">\\((x-4)^2\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\((-4)^2=\\boxed{16}\\)<\/span> et <span class=\"arithmatex\">\\(-4^2=\\boxed{-16}\\)<\/span>.",
-   "methode": "Identifier d'abord la structure : carré, identité remarquable, équation ou traduction d'intervalle."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x^2-8x+16}\\)<\/span> (N02 : identité remarquable)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(a^2-2ab+b^2\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(f\\)<\/span> décroît : <span class=\"arithmatex\">\\(f(4)\\leqslant f(x)\\leqslant f(0)\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(Q_1\\)<\/span> : <span class=\"arithmatex\">\\(2^{\\text e}\\)<\/span> valeur, <span class=\"arithmatex\">\\(Q_3\\)<\/span> : <span class=\"arithmatex\">\\(6^{\\text e}\\)<\/span> valeur."
   },
   {
    "id": "N05-A2",
    "serie": "A",
-   "theme": "Carrés, identités et réactivation",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\((x-3)^2\\)<\/span>",
+   "enonce": "<span class=\"arithmatex\">\\(f\\)<\/span> croît sur <span class=\"arithmatex\">\\([-2\\,;\\,3]\\)<\/span> puis décroît sur <span class=\"arithmatex\">\\([3\\,;\\,7]\\)<\/span>. Que représente <span class=\"arithmatex\">\\(f(3)\\)<\/span> ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\((x-3)^2=\\boxed{x^2-6x+9}\\)<\/span>.",
-   "methode": "Identifier d'abord la structure : carré, identité remarquable, équation ou traduction d'intervalle."
+   "corrige": "le maximum de <span class=\"arithmatex\">\\(f\\)<\/span> (N03 : variations)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(a^2-2ab+b^2\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(f\\)<\/span> décroît : <span class=\"arithmatex\">\\(f(4)\\leqslant f(x)\\leqslant f(0)\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(Q_1\\)<\/span> : <span class=\"arithmatex\">\\(2^{\\text e}\\)<\/span> valeur, <span class=\"arithmatex\">\\(Q_3\\)<\/span> : <span class=\"arithmatex\">\\(6^{\\text e}\\)<\/span> valeur."
   },
   {
    "id": "N05-A3",
    "serie": "A",
-   "theme": "Carrés, identités et réactivation",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Compléter : <span class=\"arithmatex\">\\(x^2+8x=\\)<\/span><wbr><span class=\"arithmatex\">\\((x+\\ldots)^2-\\ldots\\)<\/span>",
+   "enonce": "<span class=\"arithmatex\">\\(f\\)<\/span> décroît de <span class=\"arithmatex\">\\(8\\)<\/span> à <span class=\"arithmatex\">\\(2\\)<\/span> sur <span class=\"arithmatex\">\\([0\\,;\\,4]\\)<\/span>. Encadrer <span class=\"arithmatex\">\\(f(x)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(x^2+8x=(x+4)^2-16\\)<\/span>. Réponse : <span class=\"arithmatex\">\\(\\boxed{4}\\)<\/span> et <span class=\"arithmatex\">\\(\\boxed{16}\\)<\/span>.",
-   "methode": "Identifier d'abord la structure : carré, identité remarquable, équation ou traduction d'intervalle."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{2\\leqslant f(x)\\leqslant8}\\)<\/span> (N03 : encadrer avec un tableau)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(a^2-2ab+b^2\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(f\\)<\/span> décroît : <span class=\"arithmatex\">\\(f(4)\\leqslant f(x)\\leqslant f(0)\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(Q_1\\)<\/span> : <span class=\"arithmatex\">\\(2^{\\text e}\\)<\/span> valeur, <span class=\"arithmatex\">\\(Q_3\\)<\/span> : <span class=\"arithmatex\">\\(6^{\\text e}\\)<\/span> valeur."
   },
   {
    "id": "N05-A4",
    "serie": "A",
-   "theme": "Carrés, identités et réactivation",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Résoudre <span class=\"arithmatex\">\\(3x-5=7\\)<\/span>.",
+   "enonce": "Donner la réciproque de « si <span class=\"arithmatex\">\\(x&gt;0\\)<\/span> alors <span class=\"arithmatex\">\\(x^2&gt;0\\)<\/span> » et dire si elle est vraie.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(3x-5=7\\Longleftrightarrow\\)<\/span><wbr><span class=\"arithmatex\">\\(3x=12\\Longleftrightarrow\\)<\/span><wbr><span class=\"arithmatex\">\\( x=4\\)<\/span>. Donc <span class=\"arithmatex\">\\(\\boxed{S=\\{4\\}}\\)<\/span>.",
-   "methode": "Identifier d'abord la structure : carré, identité remarquable, équation ou traduction d'intervalle."
+   "corrige": "réciproque fausse : <span class=\"arithmatex\">\\(x=-1\\)<\/span> (N01 : réciproque)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(a^2-2ab+b^2\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(f\\)<\/span> décroît : <span class=\"arithmatex\">\\(f(4)\\leqslant f(x)\\leqslant f(0)\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(Q_1\\)<\/span> : <span class=\"arithmatex\">\\(2^{\\text e}\\)<\/span> valeur, <span class=\"arithmatex\">\\(Q_3\\)<\/span> : <span class=\"arithmatex\">\\(6^{\\text e}\\)<\/span> valeur."
   },
   {
    "id": "N05-A5",
    "serie": "A",
-   "theme": "Carrés, identités et réactivation",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Traduire <span class=\"arithmatex\">\\(x\\in]-2;5]\\)<\/span> par une double inégalité.",
+   "enonce": "Donner la médiane et les quartiles de <span class=\"arithmatex\">\\(2\\)<\/span> ; <span class=\"arithmatex\">\\(4\\)<\/span> ; <span class=\"arithmatex\">\\(5\\)<\/span> ; <span class=\"arithmatex\">\\(7\\)<\/span> ; <span class=\"arithmatex\">\\(9\\)<\/span> ; <span class=\"arithmatex\">\\(10\\)<\/span> ; <span class=\"arithmatex\">\\(12\\)<\/span> ; <span class=\"arithmatex\">\\(14\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(x\\in]-2;5]\\Longleftrightarrow\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{-2&lt;x\\leq5}\\)<\/span>.",
-   "methode": "Identifier d'abord la structure : carré, identité remarquable, équation ou traduction d'intervalle."
+   "corrige": "<span class=\"arithmatex\">\\(\\mathrm{Me}=\\boxed{8}\\)<\/span>, <span class=\"arithmatex\">\\(Q_1=\\boxed{4}\\)<\/span>, <span class=\"arithmatex\">\\(Q_3=\\boxed{10}\\)<\/span> (médiane et quartiles)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(a^2-2ab+b^2\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(f\\)<\/span> décroît : <span class=\"arithmatex\">\\(f(4)\\leqslant f(x)\\leqslant f(0)\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(Q_1\\)<\/span> : <span class=\"arithmatex\">\\(2^{\\text e}\\)<\/span> valeur, <span class=\"arithmatex\">\\(Q_3\\)<\/span> : <span class=\"arithmatex\">\\(6^{\\text e}\\)<\/span> valeur."
   },
   {
    "id": "N05-A6",
    "serie": "A",
-   "theme": "Carrés, identités et réactivation",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Vrai ou faux : <span class=\"arithmatex\">\\(x=2\\Rightarrow x^2=4\\)<\/span>.",
+   "enonce": "Une urne : <span class=\"arithmatex\">\\(3\\)<\/span> boules rouges et <span class=\"arithmatex\">\\(5\\)<\/span> vertes. Probabilité de tirer une rouge ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(2^2=4\\)<\/span>, donc <strong class=\"auto-resultat\">vrai<\/strong>.",
-   "methode": "Identifier d'abord la structure : carré, identité remarquable, équation ou traduction d'intervalle."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\dfrac38}\\)<\/span> (probabilité simple)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(a^2-2ab+b^2\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(f\\)<\/span> décroît : <span class=\"arithmatex\">\\(f(4)\\leqslant f(x)\\leqslant f(0)\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(Q_1\\)<\/span> : <span class=\"arithmatex\">\\(2^{\\text e}\\)<\/span> valeur, <span class=\"arithmatex\">\\(Q_3\\)<\/span> : <span class=\"arithmatex\">\\(6^{\\text e}\\)<\/span> valeur."
   },
   {
    "id": "N05-B1",
@@ -327,11 +327,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "L'implication <span class=\"arithmatex\">\\(x=3\\Rightarrow x^2=9\\)<\/span> est-elle vraie ou fausse ?",
+   "enonce": "Factoriser <span class=\"arithmatex\">\\(x^2-49\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Vraie.",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{(x-7)(x+7)}\\)<\/span> (retour N02)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {

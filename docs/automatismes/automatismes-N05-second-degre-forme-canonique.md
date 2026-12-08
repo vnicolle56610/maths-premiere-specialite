@@ -13,40 +13,39 @@ description: "24 questions d'automatismes de Première spécialité (second degr
 [📖 Revoir la notion](../notions/N05-second-degre-i.md){ .md-button }
 </div>
 
-## Série A — Carrés, identités et réactivation
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Calculer ou compléter sans calculatrice. Écrire seulement les étapes utiles.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
 <ol class="auto-questions">
-<li value="1"><span class="arithmatex">\((-4)^2\)</span> et <span class="arithmatex">\(-4^2\)</span></li>
-<li value="2"><span class="arithmatex">\((x-3)^2\)</span></li>
-<li value="3">Compléter : <span class="arithmatex">\(x^2+8x=\)</span><wbr><span class="arithmatex">\((x+\ldots)^2-\ldots\)</span></li>
-<li value="4">Résoudre <span class="arithmatex">\(3x-5=7\)</span>.</li>
-<li value="5">Traduire <span class="arithmatex">\(x\in]-2;5]\)</span> par une double inégalité.</li>
-<li value="6">Vrai ou faux : <span class="arithmatex">\(x=2\Rightarrow x^2=4\)</span>.</li>
+<li value="1">Développer <span class="arithmatex">\((x-4)^2\)</span>.</li>
+<li value="2"><span class="arithmatex">\(f\)</span> croît sur <span class="arithmatex">\([-2\,;\,3]\)</span> puis décroît sur <span class="arithmatex">\([3\,;\,7]\)</span>. Que représente <span class="arithmatex">\(f(3)\)</span> ?</li>
+<li value="3"><span class="arithmatex">\(f\)</span> décroît de <span class="arithmatex">\(8\)</span> à <span class="arithmatex">\(2\)</span> sur <span class="arithmatex">\([0\,;\,4]\)</span>. Encadrer <span class="arithmatex">\(f(x)\)</span>.</li>
+<li value="4">Donner la réciproque de « si <span class="arithmatex">\(x&gt;0\)</span> alors <span class="arithmatex">\(x^2&gt;0\)</span> » et dire si elle est vraie.</li>
+<li value="5">Donner la médiane et les quartiles de <span class="arithmatex">\(2\)</span> ; <span class="arithmatex">\(4\)</span> ; <span class="arithmatex">\(5\)</span> ; <span class="arithmatex">\(7\)</span> ; <span class="arithmatex">\(9\)</span> ; <span class="arithmatex">\(10\)</span> ; <span class="arithmatex">\(12\)</span> ; <span class="arithmatex">\(14\)</span>.</li>
+<li value="6">Une urne : <span class="arithmatex">\(3\)</span> boules rouges et <span class="arithmatex">\(5\)</span> vertes. Probabilité de tirer une rouge ?</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Les parenthèses changent le signe d'un carré.</li><li>Utiliser <span class="arithmatex">\((a-b)^2=a^2-2ab+b^2\)</span>.</li><li>Pour compléter un carré, repérer le double produit.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li><span class="arithmatex">\(-4^2=-(4^2)\)</span>.</li><li>Ne pas oublier les acquis de N01 : intervalle, implication, conclusion.</li></ul>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes et nature de la réponse.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\((-4)^2=\boxed{16}\)</span> et <span class="arithmatex">\(-4^2=\boxed{-16}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\((x-3)^2=\boxed{x^2-6x+9}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(x^2+8x=(x+4)^2-16\)</span>. Réponse : <span class="arithmatex">\(\boxed{4}\)</span> et <span class="arithmatex">\(\boxed{16}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(3x-5=7\Longleftrightarrow\)</span><wbr><span class="arithmatex">\(3x=12\Longleftrightarrow\)</span><wbr><span class="arithmatex">\( x=4\)</span>. Donc <span class="arithmatex">\(\boxed{S=\{4\}}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(x\in]-2;5]\Longleftrightarrow\)</span><wbr><span class="arithmatex">\(\boxed{-2&lt;x\leq5}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(2^2=4\)</span>, donc <strong class="auto-resultat">vrai</strong>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{x^2-8x+16}\)</span> (N02 : identité remarquable)</li>
+    <li value="2">le maximum de <span class="arithmatex">\(f\)</span> (N03 : variations)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{2\leqslant f(x)\leqslant8}\)</span> (N03 : encadrer avec un tableau)</li>
+    <li value="4">réciproque fausse : <span class="arithmatex">\(x=-1\)</span> (N01 : réciproque)</li>
+    <li value="5"><span class="arithmatex">\(\mathrm{Me}=\boxed{8}\)</span>, <span class="arithmatex">\(Q_1=\boxed{4}\)</span>, <span class="arithmatex">\(Q_3=\boxed{10}\)</span> (médiane et quartiles)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{\dfrac38}\)</span> (probabilité simple)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Identifier d'abord la structure : carré, identité remarquable, équation ou traduction d'intervalle.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Un signe placé devant un carré n'est pas élevé au carré s'il n'est pas dans les parenthèses.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(a^2-2ab+b^2\)</span>. Q3 : <span class="arithmatex">\(f\)</span> décroît : <span class="arithmatex">\(f(4)\leqslant f(x)\leqslant f(0)\)</span>. Q5 : <span class="arithmatex">\(Q_1\)</span> : <span class="arithmatex">\(2^{\text e}\)</span> valeur, <span class="arithmatex">\(Q_3\)</span> : <span class="arithmatex">\(6^{\text e}\)</span> valeur.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q1 : le double produit vaut <span class="arithmatex">\(-8x\)</span>. Q3 : l'ordre des bornes s'inverse pour une fonction décroissante.</div>
 
 ## Série B — Lire une forme canonique
 
@@ -131,7 +130,7 @@ description: "24 questions d'automatismes de Première spécialité (second degr
 <li value="2">Donner la nature et la valeur de l'extremum de <span class="arithmatex">\(x\mapsto3(x+1)^2-5\)</span> sur <span class="arithmatex">\(\mathbb R\)</span>.</li>
 <li value="3">Écrire <span class="arithmatex">\(x^2+4x+1\)</span> sous forme canonique.</li>
 <li value="4">Traduire <span class="arithmatex">\(x\in]-2;6]\)</span> par deux inégalités.</li>
-<li value="5">L'implication <span class="arithmatex">\(x=3\Rightarrow x^2=9\)</span> est-elle vraie ou fausse ?</li>
+<li value="5">Factoriser <span class="arithmatex">\(x^2-49\)</span>.</li>
 <li value="6">Donner l'axe de symétrie de <span class="arithmatex">\(y=(x+5)^2-7\)</span>.</li>
 </ol>
 
@@ -147,7 +146,7 @@ description: "24 questions d'automatismes de Première spécialité (second degr
     <li value="2">Un minimum égal à <span class="arithmatex">\(-5\)</span>.</li>
     <li value="3"><span class="arithmatex">\(\boxed{(x+2)^2-3}\)</span></li>
     <li value="4"><span class="arithmatex">\(\boxed{-2&lt;x\leq6}\)</span></li>
-    <li value="5">Vraie.</li>
+    <li value="5"><span class="arithmatex">\(\boxed{(x-7)(x+7)}\)</span> (retour N02)</li>
     <li value="6"><span class="arithmatex">\(\boxed{x=-5}\)</span></li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>

@@ -13,40 +13,39 @@ description: "24 questions d'automatismes de Première spécialité (second degr
 [📖 Revoir la notion](../notions/N06-second-degre-ii.md){ .md-button }
 </div>
 
-## Série A — Réactivation N01, N02 et N05 ; calcul littéral
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Calculer ou répondre sans calculatrice.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
 <ol class="auto-questions">
-<li value="1"><span class="arithmatex">\(\dfrac34-\dfrac5{12}\)</span></li>
-<li value="2">Développer <span class="arithmatex">\((x-4)^2\)</span>.</li>
-<li value="3">Sommet de <span class="arithmatex">\(x\mapsto-2(x+1)^2+5\)</span>.</li>
-<li value="4">Résoudre <span class="arithmatex">\(5x-7=3\)</span>.</li>
-<li value="5">Traduire <span class="arithmatex">\(x\in]-3;2]\)</span> par une double inégalité.</li>
-<li value="6">Vrai ou faux : <span class="arithmatex">\(x^2=16\Rightarrow x=4\)</span>.</li>
+<li value="1">Donner la forme canonique de <span class="arithmatex">\(x^2-6x+5\)</span>.</li>
+<li value="2">Résoudre <span class="arithmatex">\((2x-1)(x+4)=0\)</span>.</li>
+<li value="3">Développer <span class="arithmatex">\((2x-3)^2\)</span>.</li>
+<li value="4">Calculer les coordonnées de <span class="arithmatex">\(\overrightarrow{AB}\)</span>, <span class="arithmatex">\(A(-3\,;\,2)\)</span> et <span class="arithmatex">\(B(1\,;\,-4)\)</span>.</li>
+<li value="5">Hausse de <span class="arithmatex">\(10\,\%\)</span> puis baisse de <span class="arithmatex">\(10\,\%\)</span> : quel est le taux global ?</li>
+<li value="6">Développer <span class="arithmatex">\(4(x-2)-3(x+1)\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Mettre les fractions au même dénominateur.</li><li>Utiliser <span class="arithmatex">\((a-b)^2=a^2-2ab+b^2\)</span>.</li><li>Lire <span class="arithmatex">\(a,\alpha,\beta\)</span> sans développer.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li><span class="arithmatex">\(x^2=16\)</span> possède deux solutions.</li><li>Dans <span class="arithmatex">\(x+1=x-(-1)\)</span>, on lit <span class="arithmatex">\(\alpha=-1\)</span>.</li></ul>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes et nature de la réponse.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(\dfrac9{12}-\dfrac5{12}=\)</span><wbr><span class="arithmatex">\(\boxed{\frac13}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\((x-4)^2=\)</span><wbr><span class="arithmatex">\(\boxed{x^2-8x+16}\)</span>.</li>
-    <li value="3">Le sommet est <span class="arithmatex">\(\boxed{S(-1;5)}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(5x-7=3\Longleftrightarrow\)</span><wbr><span class="arithmatex">\(5x=10\Longleftrightarrow\)</span><wbr><span class="arithmatex">\(\boxed{x=2}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(\boxed{-3&lt;x\leq2}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(x=-4\)</span> est un contre-exemple : <strong class="auto-resultat">faux</strong>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{(x-3)^2-4}\)</span> (N05 : forme canonique)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{\dfrac12}\)</span> et <span class="arithmatex">\(\boxed{-4}\)</span> (N02 : produit nul)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{4x^2-12x+9}\)</span> (N02 : identité remarquable)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{(4\,;\,-6)}\)</span> (N04 : coordonnées de AB)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{-1\,\%}\)</span> (évolutions successives)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{x-11}\)</span> (développer)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Reconnaître le type de question avant de calculer : fraction, identité, forme canonique, équation ou logique.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Une implication est fausse dès qu'un contre-exemple existe.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(x^2-6x=(x-3)^2-9\)</span>. Q4 : <span class="arithmatex">\((x_B-x_A\,;\,y_B-y_A)\)</span>. Q5 : <span class="arithmatex">\(1{,}1\times0{,}9=0{,}99\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : double produit <span class="arithmatex">\(-12x\)</span>. Q4 : <span class="arithmatex">\(-4-2=-6\)</span>. Q6 : <span class="arithmatex">\(-3\times1=-3\)</span>.</div>
 
 ## Série B — Formes, racines et méthodes courtes
 
@@ -131,8 +130,8 @@ description: "24 questions d'automatismes de Première spécialité (second degr
 <li value="2">Donner la somme et le produit des racines de <span class="arithmatex">\(x^2-9x+20\)</span>.</li>
 <li value="3">Un trinôme vérifie <span class="arithmatex">\(\Delta&lt;0\)</span> et <span class="arithmatex">\(a&gt;0\)</span>. Donner son signe sur <span class="arithmatex">\(\mathbb R\)</span>.</li>
 <li value="4">Calculer le discriminant de <span class="arithmatex">\(2x^2+x-3\)</span>.</li>
-<li value="5">Donner le sommet de la parabole <span class="arithmatex">\(y=-3(x-2)^2+4\)</span>.</li>
-<li value="6">L'implication <span class="arithmatex">\(x^2=4\Rightarrow x=2\)</span> est-elle vraie ou fausse ?</li>
+<li value="5">Une courbe passe par <span class="arithmatex">\((-1;3)\)</span>, <span class="arithmatex">\((0;1)\)</span>, <span class="arithmatex">\((2;-1)\)</span>. Donner l'image de <span class="arithmatex">\(0\)</span> et un antécédent de <span class="arithmatex">\(-1\)</span>.</li>
+<li value="6">Écrire <span class="arithmatex">\(-2\leqslant x&lt;5\)</span> sous forme d'intervalle.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -147,8 +146,8 @@ description: "24 questions d'automatismes de Première spécialité (second degr
     <li value="2"><span class="arithmatex">\(\boxed{s=9}\)</span> et <span class="arithmatex">\(\boxed{p=20}\)</span></li>
     <li value="3">Strictement positif.</li>
     <li value="4"><span class="arithmatex">\(\boxed{\Delta=25}\)</span></li>
-    <li value="5"><span class="arithmatex">\(\boxed{S(2;4)}\)</span></li>
-    <li value="6">Fausse : <span class="arithmatex">\(x=-2\)</span> est un contre-exemple.</li>
+    <li value="5">image : <span class="arithmatex">\(\boxed{1}\)</span> ; antécédent : <span class="arithmatex">\(\boxed{2}\)</span> (retour N03)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{[-2\,;\,5[}\)</span> (retour N01)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

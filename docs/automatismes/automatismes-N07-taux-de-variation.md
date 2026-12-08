@@ -13,40 +13,39 @@ description: "24 questions d'automatismes de Première spécialité (taux de var
 [📖 Revoir la notion](../notions/N07-taux-de-variation.md){ .md-button }
 </div>
 
-## Série A — Réactivation : fonctions, calculs et coordonnées
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Répondre rapidement. Garder les résultats exacts.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Calculer <span class="arithmatex">\(f(2)\)</span> pour <span class="arithmatex">\(f(x)=3x^2-5x+1\)</span>.</li>
-<li value="2">Calculer <span class="arithmatex">\(g(-1)\)</span> pour <span class="arithmatex">\(g(x)=-2x+7\)</span>.</li>
-<li value="3">Développer et réduire <span class="arithmatex">\((x-3)^2\)</span>.</li>
-<li value="4">Résoudre <span class="arithmatex">\(2x+6=0\)</span>.</li>
-<li value="5">Calculer <span class="arithmatex">\(y_B-y_A\)</span> pour <span class="arithmatex">\(A(1;4)\)</span> et <span class="arithmatex">\(B(5;12)\)</span>.</li>
-<li value="6">Calculer <span class="arithmatex">\(x_B-x_A\)</span> pour <span class="arithmatex">\(A(1;4)\)</span> et <span class="arithmatex">\(B(5;12)\)</span>.</li>
+<li value="1"><span class="arithmatex">\(f(x)=-2x+7\)</span>. Calculer <span class="arithmatex">\(f(-3)\)</span>.</li>
+<li value="2">Calculer les coordonnées de <span class="arithmatex">\(\overrightarrow{AB}\)</span>, <span class="arithmatex">\(A(5\,;\,-2)\)</span> et <span class="arithmatex">\(B(1\,;\,3)\)</span>.</li>
+<li value="3">Calculer les coordonnées du milieu de <span class="arithmatex">\([AB]\)</span>, <span class="arithmatex">\(A(-4\,;\,1)\)</span> et <span class="arithmatex">\(B(2\,;\,7)\)</span>.</li>
+<li value="4">Donner le sommet de la parabole <span class="arithmatex">\(y=2(x-3)^2+1\)</span>.</li>
+<li value="5"><span class="arithmatex">\(P(A)=0{,}4\)</span> et <span class="arithmatex">\(P_A(B)=0{,}5\)</span>. Calculer <span class="arithmatex">\(P(A\cap B)\)</span>.</li>
+<li value="6">Après une hausse de <span class="arithmatex">\(25\,\%\)</span>, quelle baisse ramène au prix initial ?</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Remplacer <span class="arithmatex">\(x\)</span> par la valeur donnée.</li><li>Respecter l'ordre choisi.</li><li>Développer avec une identité remarquable.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Attention aux parenthèses pour <span class="arithmatex">\(x=-1\)</span>.</li><li>Une différence d'ordonnées n'est pas une pente.</li></ul>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes et nature de la réponse.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(f(2)=\)</span><wbr><span class="arithmatex">\(3\times2^2-5\times2+1=\)</span><wbr><span class="arithmatex">\(12-10+1=\)</span><wbr><span class="arithmatex">\(\boxed{3}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(g(-1)=\)</span><wbr><span class="arithmatex">\(-2\times(-1)+7=\)</span><wbr><span class="arithmatex">\(2+7=\)</span><wbr><span class="arithmatex">\(\boxed{9}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\((x-3)^2=\)</span><wbr><span class="arithmatex">\(x^2-6x+9=\)</span><wbr><span class="arithmatex">\(\boxed{x^2-6x+9}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(2x+6=0 \Longleftrightarrow\)</span><wbr><span class="arithmatex">\( 2x=-6 \Longleftrightarrow\)</span><wbr><span class="arithmatex">\( x=\boxed{-3}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(y_B-y_A=12-4=\boxed{8}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(x_B-x_A=5-1=\boxed{4}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{13}\)</span> (N03 : image)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{(-4\,;\,5)}\)</span> (N04 : coordonnées de AB)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{(-1\,;\,4)}\)</span> (N04 : milieu)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{S(3\,;\,1)}\)</span> (N05 : sommet)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{0{,}2}\)</span> (probabilité conditionnelle)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{20\,\%}\)</span> (taux réciproque)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Pour préparer la pente, on calcule séparément l'accroissement vertical et l'accroissement horizontal.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> La pente sera un quotient : <span class="arithmatex">\(\dfrac{\Delta y}{\Delta x}\)</span>, pas seulement <span class="arithmatex">\(\Delta y\)</span>.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(-2\times(-3)+7\)</span>. Q4 : <span class="arithmatex">\(y=a(x-\alpha)^2+\beta\)</span>, sommet <span class="arithmatex">\((\alpha\,;\beta)\)</span>. Q6 : <span class="arithmatex">\(1{,}25\times c=1\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q1 : <span class="arithmatex">\(-2\times(-3)=+6\)</span>. Q4 : <span class="arithmatex">\(x-3\)</span> donne <span class="arithmatex">\(\alpha=+3\)</span>. Q6 : la baisse n'est pas de <span class="arithmatex">\(25\,\%\)</span>.</div>
 
 ## Série B — Taux de variation : calcul direct
 
@@ -131,8 +130,8 @@ description: "24 questions d'automatismes de Première spécialité (taux de var
 <li value="2"><span class="arithmatex">\(f(x)=x^2\)</span>. Calculer le taux de variation entre <span class="arithmatex">\(2\)</span> et <span class="arithmatex">\(5\)</span>.</li>
 <li value="3">Calculer la pente de la droite passant par <span class="arithmatex">\(A(0;3)\)</span> et <span class="arithmatex">\(B(4;11)\)</span>.</li>
 <li value="4">Le taux de variation entre <span class="arithmatex">\(a&lt;b\)</span> est négatif. Comparer <span class="arithmatex">\(f(a)\)</span> et <span class="arithmatex">\(f(b)\)</span>.</li>
-<li value="5"><span class="arithmatex">\(f(x)=2x-5\)</span>. Donner son taux de variation entre deux réels distincts.</li>
-<li value="6"><span class="arithmatex">\(\dfrac{f(4)-f(1)}{4-1}=5\)</span>. Calculer <span class="arithmatex">\(f(4)-f(1)\)</span>.</li>
+<li value="5">Résoudre <span class="arithmatex">\(x^2-3x+2=0\)</span>.</li>
+<li value="6">Factoriser <span class="arithmatex">\(x^2-81\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -147,8 +146,8 @@ description: "24 questions d'automatismes de Première spécialité (taux de var
     <li value="2"><span class="arithmatex">\(\boxed{7}\)</span></li>
     <li value="3"><span class="arithmatex">\(\boxed{2}\)</span></li>
     <li value="4"><span class="arithmatex">\(\boxed{f(a)&gt;f(b)}\)</span></li>
-    <li value="5"><span class="arithmatex">\(\boxed{2}\)</span></li>
-    <li value="6"><span class="arithmatex">\(\boxed{15}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{1}\)</span> et <span class="arithmatex">\(\boxed{2}\)</span> (retour N06)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{(x-9)(x+9)}\)</span> (retour N02)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

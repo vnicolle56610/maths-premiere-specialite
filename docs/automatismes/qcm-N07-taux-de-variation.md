@@ -20,9 +20,9 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "Réactivation — fonctions, calculs et coordonnées",
+   "theme": "Réactivation — notions des chapitres précédents",
    "duree": "6 min",
-   "consigne": "Répondre rapidement. Garder les résultats exacts.",
+   "consigne": "Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.",
    "qcm": false,
    "figure": ""
   },
@@ -55,74 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N07-A1",
    "serie": "A",
-   "theme": "Réactivation — fonctions, calculs et coordonnées",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Calculer <span class=\"arithmatex\">\\(f(2)\\)<\/span> pour <span class=\"arithmatex\">\\(f(x)=3x^2-5x+1\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(f(x)=-2x+7\\)<\/span>. Calculer <span class=\"arithmatex\">\\(f(-3)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(f(2)=\\)<\/span><wbr><span class=\"arithmatex\">\\(3\\times2^2-5\\times2+1=\\)<\/span><wbr><span class=\"arithmatex\">\\(12-10+1=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{3}\\)<\/span>.",
-   "methode": "Pour préparer la pente, on calcule séparément l'accroissement vertical et l'accroissement horizontal."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{13}\\)<\/span> (N03 : image)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(-2\\times(-3)+7\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(y=a(x-\\alpha)^2+\\beta\\)<\/span>, sommet <span class=\"arithmatex\">\\((\\alpha\\,;\\beta)\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1{,}25\\times c=1\\)<\/span>."
   },
   {
    "id": "N07-A2",
    "serie": "A",
-   "theme": "Réactivation — fonctions, calculs et coordonnées",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Calculer <span class=\"arithmatex\">\\(g(-1)\\)<\/span> pour <span class=\"arithmatex\">\\(g(x)=-2x+7\\)<\/span>.",
+   "enonce": "Calculer les coordonnées de <span class=\"arithmatex\">\\(\\overrightarrow{AB}\\)<\/span>, <span class=\"arithmatex\">\\(A(5\\,;\\,-2)\\)<\/span> et <span class=\"arithmatex\">\\(B(1\\,;\\,3)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(g(-1)=\\)<\/span><wbr><span class=\"arithmatex\">\\(-2\\times(-1)+7=\\)<\/span><wbr><span class=\"arithmatex\">\\(2+7=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{9}\\)<\/span>.",
-   "methode": "Pour préparer la pente, on calcule séparément l'accroissement vertical et l'accroissement horizontal."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{(-4\\,;\\,5)}\\)<\/span> (N04 : coordonnées de AB)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(-2\\times(-3)+7\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(y=a(x-\\alpha)^2+\\beta\\)<\/span>, sommet <span class=\"arithmatex\">\\((\\alpha\\,;\\beta)\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1{,}25\\times c=1\\)<\/span>."
   },
   {
    "id": "N07-A3",
    "serie": "A",
-   "theme": "Réactivation — fonctions, calculs et coordonnées",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Développer et réduire <span class=\"arithmatex\">\\((x-3)^2\\)<\/span>.",
+   "enonce": "Calculer les coordonnées du milieu de <span class=\"arithmatex\">\\([AB]\\)<\/span>, <span class=\"arithmatex\">\\(A(-4\\,;\\,1)\\)<\/span> et <span class=\"arithmatex\">\\(B(2\\,;\\,7)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\((x-3)^2=\\)<\/span><wbr><span class=\"arithmatex\">\\(x^2-6x+9=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{x^2-6x+9}\\)<\/span>.",
-   "methode": "Pour préparer la pente, on calcule séparément l'accroissement vertical et l'accroissement horizontal."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{(-1\\,;\\,4)}\\)<\/span> (N04 : milieu)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(-2\\times(-3)+7\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(y=a(x-\\alpha)^2+\\beta\\)<\/span>, sommet <span class=\"arithmatex\">\\((\\alpha\\,;\\beta)\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1{,}25\\times c=1\\)<\/span>."
   },
   {
    "id": "N07-A4",
    "serie": "A",
-   "theme": "Réactivation — fonctions, calculs et coordonnées",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Résoudre <span class=\"arithmatex\">\\(2x+6=0\\)<\/span>.",
+   "enonce": "Donner le sommet de la parabole <span class=\"arithmatex\">\\(y=2(x-3)^2+1\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(2x+6=0 \\Longleftrightarrow\\)<\/span><wbr><span class=\"arithmatex\">\\( 2x=-6 \\Longleftrightarrow\\)<\/span><wbr><span class=\"arithmatex\">\\( x=\\boxed{-3}\\)<\/span>.",
-   "methode": "Pour préparer la pente, on calcule séparément l'accroissement vertical et l'accroissement horizontal."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{S(3\\,;\\,1)}\\)<\/span> (N05 : sommet)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(-2\\times(-3)+7\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(y=a(x-\\alpha)^2+\\beta\\)<\/span>, sommet <span class=\"arithmatex\">\\((\\alpha\\,;\\beta)\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1{,}25\\times c=1\\)<\/span>."
   },
   {
    "id": "N07-A5",
    "serie": "A",
-   "theme": "Réactivation — fonctions, calculs et coordonnées",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Calculer <span class=\"arithmatex\">\\(y_B-y_A\\)<\/span> pour <span class=\"arithmatex\">\\(A(1;4)\\)<\/span> et <span class=\"arithmatex\">\\(B(5;12)\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(P(A)=0{,}4\\)<\/span> et <span class=\"arithmatex\">\\(P_A(B)=0{,}5\\)<\/span>. Calculer <span class=\"arithmatex\">\\(P(A\\cap B)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(y_B-y_A=12-4=\\boxed{8}\\)<\/span>.",
-   "methode": "Pour préparer la pente, on calcule séparément l'accroissement vertical et l'accroissement horizontal."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{0{,}2}\\)<\/span> (probabilité conditionnelle)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(-2\\times(-3)+7\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(y=a(x-\\alpha)^2+\\beta\\)<\/span>, sommet <span class=\"arithmatex\">\\((\\alpha\\,;\\beta)\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1{,}25\\times c=1\\)<\/span>."
   },
   {
    "id": "N07-A6",
    "serie": "A",
-   "theme": "Réactivation — fonctions, calculs et coordonnées",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Calculer <span class=\"arithmatex\">\\(x_B-x_A\\)<\/span> pour <span class=\"arithmatex\">\\(A(1;4)\\)<\/span> et <span class=\"arithmatex\">\\(B(5;12)\\)<\/span>.",
+   "enonce": "Après une hausse de <span class=\"arithmatex\">\\(25\\,\\%\\)<\/span>, quelle baisse ramène au prix initial ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(x_B-x_A=5-1=\\boxed{4}\\)<\/span>.",
-   "methode": "Pour préparer la pente, on calcule séparément l'accroissement vertical et l'accroissement horizontal."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{20\\,\\%}\\)<\/span> (taux réciproque)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(-2\\times(-3)+7\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(y=a(x-\\alpha)^2+\\beta\\)<\/span>, sommet <span class=\"arithmatex\">\\((\\alpha\\,;\\beta)\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1{,}25\\times c=1\\)<\/span>."
   },
   {
    "id": "N07-B1",
@@ -324,11 +324,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(f(x)=2x-5\\)<\/span>. Donner son taux de variation entre deux réels distincts.",
+   "enonce": "Résoudre <span class=\"arithmatex\">\\(x^2-3x+2=0\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{2}\\)<\/span>",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{1}\\)<\/span> et <span class=\"arithmatex\">\\(\\boxed{2}\\)<\/span> (retour N06)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
@@ -336,11 +336,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(\\dfrac{f(4)-f(1)}{4-1}=5\\)<\/span>. Calculer <span class=\"arithmatex\">\\(f(4)-f(1)\\)<\/span>.",
+   "enonce": "Factoriser <span class=\"arithmatex\">\\(x^2-81\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{15}\\)<\/span>",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{(x-9)(x+9)}\\)<\/span> (retour N02)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]

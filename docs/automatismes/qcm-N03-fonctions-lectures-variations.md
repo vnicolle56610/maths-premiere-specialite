@@ -20,9 +20,9 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "Images, antécédents, calculs rapides",
-   "duree": "5 min",
-   "consigne": "Sans calculatrice. Répondre rapidement en distinguant image, antécédent et valeur de fonction.",
+   "theme": "Réactivation — notions des chapitres précédents",
+   "duree": "6 min",
+   "consigne": "Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.",
    "qcm": false,
    "figure": ""
   },
@@ -55,74 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N03-A1",
    "serie": "A",
-   "theme": "Images, antécédents, calculs rapides",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Soit <span class=\"arithmatex\">\\(f(x)=2x-3\\)<\/span>. Calculer <span class=\"arithmatex\">\\(f(4)\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(f(x)=x^2-4x+1\\)<\/span>. Calculer <span class=\"arithmatex\">\\(f(-2)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(f(4)=2\\times4-3=5\\)<\/span>, donc <span class=\"arithmatex\">\\(\\boxed{f(4)=5}\\)<\/span>.",
-   "methode": "Image : on calcule. Antécédent : on cherche la valeur de <span class=\"arithmatex\">\\(x\\)<\/span>. Graphiquement, un antécédent est une abscisse."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{13}\\)<\/span> (N02 : image)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(4+8+1\\)<\/span>. Q3 : si <span class=\"arithmatex\">\\(x^2=9\\)<\/span> alors <span class=\"arithmatex\">\\(x=3\\)<\/span> ou <span class=\"arithmatex\">\\(x=-3\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(150\\div1{,}25\\)<\/span>."
   },
   {
    "id": "N03-A2",
    "serie": "A",
-   "theme": "Images, antécédents, calculs rapides",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Soit <span class=\"arithmatex\">\\(g(x)=x^2-5\\)<\/span>. Calculer <span class=\"arithmatex\">\\(g(-2)\\)<\/span>.",
+   "enonce": "Écrire <span class=\"arithmatex\">\\(]-\\infty\\,;\\,3]\\)<\/span> avec une inégalité.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(g(-2)=(-2)^2-5=4-5=-1\\)<\/span>, donc <span class=\"arithmatex\">\\(\\boxed{g(-2)=-1}\\)<\/span>.",
-   "methode": "Image : on calcule. Antécédent : on cherche la valeur de <span class=\"arithmatex\">\\(x\\)<\/span>. Graphiquement, un antécédent est une abscisse."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x\\leqslant3}\\)<\/span> (N01 : intervalles)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(4+8+1\\)<\/span>. Q3 : si <span class=\"arithmatex\">\\(x^2=9\\)<\/span> alors <span class=\"arithmatex\">\\(x=3\\)<\/span> ou <span class=\"arithmatex\">\\(x=-3\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(150\\div1{,}25\\)<\/span>."
   },
   {
    "id": "N03-A3",
    "serie": "A",
-   "theme": "Images, antécédents, calculs rapides",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Si <span class=\"arithmatex\">\\(h(3)=7\\)<\/span>, que représente <span class=\"arithmatex\">\\(3\\)<\/span> ? que représente <span class=\"arithmatex\">\\(7\\)<\/span> ?",
+   "enonce": "Donner la réciproque de « si <span class=\"arithmatex\">\\(x=3\\)<\/span> alors <span class=\"arithmatex\">\\(x^2=9\\)<\/span> » et dire si elle est vraie.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(3\\)<\/span> est un <strong class=\"auto-resultat\">antécédent<\/strong> et <span class=\"arithmatex\">\\(7\\)<\/span> est son <strong class=\"auto-resultat\">image<\/strong>.",
-   "methode": "Image : on calcule. Antécédent : on cherche la valeur de <span class=\"arithmatex\">\\(x\\)<\/span>. Graphiquement, un antécédent est une abscisse."
+   "corrige": "réciproque fausse : <span class=\"arithmatex\">\\(x=-3\\)<\/span> (N01 : réciproque)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(4+8+1\\)<\/span>. Q3 : si <span class=\"arithmatex\">\\(x^2=9\\)<\/span> alors <span class=\"arithmatex\">\\(x=3\\)<\/span> ou <span class=\"arithmatex\">\\(x=-3\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(150\\div1{,}25\\)<\/span>."
   },
   {
    "id": "N03-A4",
    "serie": "A",
-   "theme": "Images, antécédents, calculs rapides",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Pour <span class=\"arithmatex\">\\(f(x)=2x-1\\)<\/span>, trouver un antécédent de <span class=\"arithmatex\">\\(9\\)<\/span>.",
+   "enonce": "Résoudre <span class=\"arithmatex\">\\(4x-9&lt;3\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(2x-1=9 \\Longleftrightarrow\\)<\/span><wbr><span class=\"arithmatex\">\\( 2x=10 \\Longleftrightarrow\\)<\/span><wbr><span class=\"arithmatex\">\\( x=5\\)<\/span>. Antécédent : <span class=\"arithmatex\">\\(\\boxed{5}\\)<\/span>.",
-   "methode": "Image : on calcule. Antécédent : on cherche la valeur de <span class=\"arithmatex\">\\(x\\)<\/span>. Graphiquement, un antécédent est une abscisse."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x&lt;3}\\)<\/span> (inéquation)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(4+8+1\\)<\/span>. Q3 : si <span class=\"arithmatex\">\\(x^2=9\\)<\/span> alors <span class=\"arithmatex\">\\(x=3\\)<\/span> ou <span class=\"arithmatex\">\\(x=-3\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(150\\div1{,}25\\)<\/span>."
   },
   {
    "id": "N03-A5",
    "serie": "A",
-   "theme": "Images, antécédents, calculs rapides",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Écrire <span class=\"arithmatex\">\\(-2\\leqslant x&lt;5\\)<\/span> sous forme d'intervalle.",
+   "enonce": "Parmi <span class=\"arithmatex\">\\(30\\)<\/span> externes, <span class=\"arithmatex\">\\(12\\)<\/span> sont des filles. Fréquence des filles parmi les externes ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(-2\\leqslant x&lt;5\\)<\/span> se traduit par <span class=\"arithmatex\">\\(\\boxed{x\\in[-2;5[}\\)<\/span>.",
-   "methode": "Image : on calcule. Antécédent : on cherche la valeur de <span class=\"arithmatex\">\\(x\\)<\/span>. Graphiquement, un antécédent est une abscisse."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{40\\,\\%}\\)<\/span> (fréquence conditionnelle)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(4+8+1\\)<\/span>. Q3 : si <span class=\"arithmatex\">\\(x^2=9\\)<\/span> alors <span class=\"arithmatex\">\\(x=3\\)<\/span> ou <span class=\"arithmatex\">\\(x=-3\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(150\\div1{,}25\\)<\/span>."
   },
   {
    "id": "N03-A6",
    "serie": "A",
-   "theme": "Images, antécédents, calculs rapides",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Dire si <span class=\"arithmatex\">\\(2\\in[-1;4]\\)<\/span> et si <span class=\"arithmatex\">\\(5\\in[-1;4]\\)<\/span>.",
+   "enonce": "Après une hausse de <span class=\"arithmatex\">\\(25\\,\\%\\)<\/span>, un prix est <span class=\"arithmatex\">\\(150\\)<\/span> €. Calculer le prix initial.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(2\\in[-1;4]\\)<\/span> est <strong class=\"auto-resultat\">vrai<\/strong>; <span class=\"arithmatex\">\\(5\\in[-1;4]\\)<\/span> est <strong class=\"auto-resultat\">faux<\/strong>.",
-   "methode": "Image : on calcule. Antécédent : on cherche la valeur de <span class=\"arithmatex\">\\(x\\)<\/span>. Graphiquement, un antécédent est une abscisse."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{120}\\)<\/span> € (valeur initiale)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(4+8+1\\)<\/span>. Q3 : si <span class=\"arithmatex\">\\(x^2=9\\)<\/span> alors <span class=\"arithmatex\">\\(x=3\\)<\/span> ou <span class=\"arithmatex\">\\(x=-3\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(150\\div1{,}25\\)<\/span>."
   },
   {
    "id": "N03-B1",

@@ -13,40 +13,39 @@ description: "24 questions d'automatismes de Première spécialité (fonctions :
 [📖 Revoir la notion](../notions/N03-fonctions-lectures-variations.md){ .md-button }
 </div>
 
-## Série A — Images, antécédents, calculs rapides
+## Série A — Réactivation : notions des chapitres précédents
 
-<p class="auto-meta">⏱ 5 min · Calculatrice interdite</p>
+<p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Sans calculatrice. Répondre rapidement en distinguant image, antécédent et valeur de fonction.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Soit <span class="arithmatex">\(f(x)=2x-3\)</span>. Calculer <span class="arithmatex">\(f(4)\)</span>.</li>
-<li value="2">Soit <span class="arithmatex">\(g(x)=x^2-5\)</span>. Calculer <span class="arithmatex">\(g(-2)\)</span>.</li>
-<li value="3">Si <span class="arithmatex">\(h(3)=7\)</span>, que représente <span class="arithmatex">\(3\)</span> ? que représente <span class="arithmatex">\(7\)</span> ?</li>
-<li value="4">Pour <span class="arithmatex">\(f(x)=2x-1\)</span>, trouver un antécédent de <span class="arithmatex">\(9\)</span>.</li>
-<li value="5">Écrire <span class="arithmatex">\(-2\leqslant x&lt;5\)</span> sous forme d'intervalle.</li>
-<li value="6">Dire si <span class="arithmatex">\(2\in[-1;4]\)</span> et si <span class="arithmatex">\(5\in[-1;4]\)</span>.</li>
+<li value="1"><span class="arithmatex">\(f(x)=x^2-4x+1\)</span>. Calculer <span class="arithmatex">\(f(-2)\)</span>.</li>
+<li value="2">Écrire <span class="arithmatex">\(]-\infty\,;\,3]\)</span> avec une inégalité.</li>
+<li value="3">Donner la réciproque de « si <span class="arithmatex">\(x=3\)</span> alors <span class="arithmatex">\(x^2=9\)</span> » et dire si elle est vraie.</li>
+<li value="4">Résoudre <span class="arithmatex">\(4x-9&lt;3\)</span>.</li>
+<li value="5">Parmi <span class="arithmatex">\(30\)</span> externes, <span class="arithmatex">\(12\)</span> sont des filles. Fréquence des filles parmi les externes ?</li>
+<li value="6">Après une hausse de <span class="arithmatex">\(25\,\%\)</span>, un prix est <span class="arithmatex">\(150\)</span> €. Calculer le prix initial.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><p>Pour calculer <span class="arithmatex">\(f(a)\)</span>, remplacer <span class="arithmatex">\(x\)</span> par <span class="arithmatex">\(a\)</span>. Pour chercher un antécédent, résoudre une petite équation.</p>
-    <p><strong>Vigilance</strong></p><p>Dans <span class="arithmatex">\(h(3)=7\)</span>, <span class="arithmatex">\(3\)</span> n'est pas l'image : c'est l'antécédent. L'image est <span class="arithmatex">\(7\)</span>.</p>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes et nature de la réponse.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(f(4)=2\times4-3=5\)</span>, donc <span class="arithmatex">\(\boxed{f(4)=5}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(g(-2)=(-2)^2-5=4-5=-1\)</span>, donc <span class="arithmatex">\(\boxed{g(-2)=-1}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(3\)</span> est un <strong class="auto-resultat">antécédent</strong> et <span class="arithmatex">\(7\)</span> est son <strong class="auto-resultat">image</strong>.</li>
-    <li value="4"><span class="arithmatex">\(2x-1=9 \Longleftrightarrow\)</span><wbr><span class="arithmatex">\( 2x=10 \Longleftrightarrow\)</span><wbr><span class="arithmatex">\( x=5\)</span>. Antécédent : <span class="arithmatex">\(\boxed{5}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(-2\leqslant x&lt;5\)</span> se traduit par <span class="arithmatex">\(\boxed{x\in[-2;5[}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(2\in[-1;4]\)</span> est <strong class="auto-resultat">vrai</strong>; <span class="arithmatex">\(5\in[-1;4]\)</span> est <strong class="auto-resultat">faux</strong>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{13}\)</span> (N02 : image)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{x\leqslant3}\)</span> (N01 : intervalles)</li>
+    <li value="3">réciproque fausse : <span class="arithmatex">\(x=-3\)</span> (N01 : réciproque)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{x&lt;3}\)</span> (inéquation)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{40\,\%}\)</span> (fréquence conditionnelle)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{120}\)</span> € (valeur initiale)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Image : on calcule. Antécédent : on cherche la valeur de <span class="arithmatex">\(x\)</span>. Graphiquement, un antécédent est une abscisse.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Ne pas écrire « l'antécédent de <span class="arithmatex">\(f\)</span> ». On dit : un antécédent de <span class="arithmatex">\(b\)</span> par <span class="arithmatex">\(f\)</span>.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(4+8+1\)</span>. Q3 : si <span class="arithmatex">\(x^2=9\)</span> alors <span class="arithmatex">\(x=3\)</span> ou <span class="arithmatex">\(x=-3\)</span>. Q6 : <span class="arithmatex">\(150\div1{,}25\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q1 : <span class="arithmatex">\((-2)^2=+4\)</span> et <span class="arithmatex">\(-4\times(-2)=+8\)</span>. Q6 : diviser par <span class="arithmatex">\(1{,}25\)</span>, pas retirer <span class="arithmatex">\(25\,\%\)</span>.</div>
 
 ## Série B — Tableau de valeurs et changement de registre
 

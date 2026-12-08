@@ -20,11 +20,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "Calculer et développer",
+   "theme": "Réactivation — notions des chapitres précédents",
    "duree": "6 min",
-   "consigne": "Calculer ou développer sans calculatrice. Écrire seulement les étapes utiles.",
+   "consigne": "Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.",
    "qcm": false,
-   "figure": ""
+   "figure": "<div class=\"auto-figure\"><img src=\"../figures/N02-calcul-algebrique-equations-5a56bcaeea.svg\" alt=\"Figure de la série A\" width=\"360\"><\/div>"
   },
   {
    "lettre": "B",
@@ -55,74 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N02-A1",
    "serie": "A",
-   "theme": "Calculer et développer",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(4-3\\times5\\)<\/span>",
+   "enonce": "Développer <span class=\"arithmatex\">\\((x-3)(x+2)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(4-15=\\boxed{-11}\\)<\/span>.",
-   "methode": "Repérer la structure avant de calculer : identité remarquable, facteur commun ou calcul direct."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x^2-x-6}\\)<\/span> (Seconde : développer)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(x^2+2x-3x-6\\)<\/span>. Q3 : dénominateur commun <span class=\"arithmatex\">\\(12\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(72=36\\times2\\)<\/span>. Q5 : abscisse du point d'ordonnée <span class=\"arithmatex\">\\(3\\)<\/span>."
   },
   {
    "id": "N02-A2",
    "serie": "A",
-   "theme": "Calculer et développer",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Traduire <span class=\"arithmatex\">\\(x\\in[-3;4[\\)<\/span> par une double inégalité.",
+   "enonce": "Résoudre <span class=\"arithmatex\">\\(3x-7=2x+5\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(x\\in[-3;4[\\Longleftrightarrow\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{-3\\leq x&lt;4}\\)<\/span>.",
-   "methode": "Repérer la structure avant de calculer : identité remarquable, facteur commun ou calcul direct."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x=12}\\)<\/span> (Seconde : équation)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(x^2+2x-3x-6\\)<\/span>. Q3 : dénominateur commun <span class=\"arithmatex\">\\(12\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(72=36\\times2\\)<\/span>. Q5 : abscisse du point d'ordonnée <span class=\"arithmatex\">\\(3\\)<\/span>."
   },
   {
    "id": "N02-A3",
    "serie": "A",
-   "theme": "Calculer et développer",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Développer <span class=\"arithmatex\">\\((x+3)^2\\)<\/span>.",
+   "enonce": "Calculer <span class=\"arithmatex\">\\(\\dfrac23+\\dfrac34\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\((x+3)^2=\\boxed{x^2+6x+9}\\)<\/span>.",
-   "methode": "Repérer la structure avant de calculer : identité remarquable, facteur commun ou calcul direct."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\dfrac{17}{12}}\\)<\/span> (fractions)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(x^2+2x-3x-6\\)<\/span>. Q3 : dénominateur commun <span class=\"arithmatex\">\\(12\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(72=36\\times2\\)<\/span>. Q5 : abscisse du point d'ordonnée <span class=\"arithmatex\">\\(3\\)<\/span>."
   },
   {
    "id": "N02-A4",
    "serie": "A",
-   "theme": "Calculer et développer",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Développer <span class=\"arithmatex\">\\(3(2x-5)\\)<\/span>.",
+   "enonce": "Écrire <span class=\"arithmatex\">\\(\\sqrt{72}\\)<\/span> sous la forme <span class=\"arithmatex\">\\(a\\sqrt2\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(3(2x-5)=\\boxed{6x-15}\\)<\/span>.",
-   "methode": "Repérer la structure avant de calculer : identité remarquable, facteur commun ou calcul direct."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{6\\sqrt2}\\)<\/span> (racines)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(x^2+2x-3x-6\\)<\/span>. Q3 : dénominateur commun <span class=\"arithmatex\">\\(12\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(72=36\\times2\\)<\/span>. Q5 : abscisse du point d'ordonnée <span class=\"arithmatex\">\\(3\\)<\/span>."
   },
   {
    "id": "N02-A5",
    "serie": "A",
-   "theme": "Calculer et développer",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Factoriser <span class=\"arithmatex\">\\(4x+4y\\)<\/span>.",
+   "enonce": "Figure 1 : résoudre graphiquement <span class=\"arithmatex\">\\(f(x)=3\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(4x+4y=\\boxed{4(x+y)}\\)<\/span>.",
-   "methode": "Repérer la structure avant de calculer : identité remarquable, facteur commun ou calcul direct."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x=1}\\)<\/span> (lecture graphique)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(x^2+2x-3x-6\\)<\/span>. Q3 : dénominateur commun <span class=\"arithmatex\">\\(12\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(72=36\\times2\\)<\/span>. Q5 : abscisse du point d'ordonnée <span class=\"arithmatex\">\\(3\\)<\/span>."
   },
   {
    "id": "N02-A6",
    "serie": "A",
-   "theme": "Calculer et développer",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Compléter : <span class=\"arithmatex\">\\(x^2+10x=\\)<\/span><wbr><span class=\"arithmatex\">\\((x+\\ldots)^2-\\ldots\\)<\/span>",
+   "enonce": "Calculer la moyenne de <span class=\"arithmatex\">\\(6\\)<\/span> ; <span class=\"arithmatex\">\\(9\\)<\/span> ; <span class=\"arithmatex\">\\(10\\)<\/span> ; <span class=\"arithmatex\">\\(15\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(x^2+10x=(x+5)^2-25\\)<\/span>. Réponses : <span class=\"arithmatex\">\\(\\boxed{5}\\)<\/span> et <span class=\"arithmatex\">\\(\\boxed{25}\\)<\/span>.",
-   "methode": "Repérer la structure avant de calculer : identité remarquable, facteur commun ou calcul direct."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{10}\\)<\/span> (moyenne)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(x^2+2x-3x-6\\)<\/span>. Q3 : dénominateur commun <span class=\"arithmatex\">\\(12\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(72=36\\times2\\)<\/span>. Q5 : abscisse du point d'ordonnée <span class=\"arithmatex\">\\(3\\)<\/span>."
   },
   {
    "id": "N02-B1",

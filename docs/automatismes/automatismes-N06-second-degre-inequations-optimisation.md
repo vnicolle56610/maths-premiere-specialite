@@ -13,40 +13,39 @@ description: "24 questions d'automatismes de Première spécialité (second degr
 [📖 Revoir la notion](../notions/N06-second-degre-ii.md){ .md-button }
 </div>
 
-## Série A — Signe, intervalles et méthodes courtes
+## Série A — Réactivation : notions des chapitres précédents
 
-<p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
+<p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Répondre sans rédiger un tableau complet.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
+<div class="auto-figure"><img src="../figures/N06-second-degre-inequations-optimisation-f2bd4ba9ac.svg" alt="Figure de la série A" width="360"></div>
+
+<div class="auto-figure"><img src="../figures/N06-second-degre-inequations-optimisation-0b7c9e4f39.svg" alt="Figure de la série A" width="373"></div>
+
 <ol class="auto-questions">
-<li value="1">Racines de <span class="arithmatex">\((x+2)(x-5)\)</span>.</li>
-<li value="2">Signe de <span class="arithmatex">\((x+2)(x-5)\)</span> sur <span class="arithmatex">\(]-2;5[\)</span>.</li>
-<li value="3">Résoudre <span class="arithmatex">\((x-3)(x+1)\leqslant0\)</span>.</li>
-<li value="4">Résoudre <span class="arithmatex">\((x-4)^2&lt;0\)</span>.</li>
-<li value="5">Écrire <span class="arithmatex">\(x\in[-1;6[\)</span> sous forme d'inégalité.</li>
-<li value="6">Factoriser <span class="arithmatex">\(x^2-7x+12\)</span>.</li>
+<li value="1">Résoudre <span class="arithmatex">\(x^2-7x+10=0\)</span>.</li>
+<li value="2">Résoudre <span class="arithmatex">\(4-2x&gt;0\)</span>.</li>
+<li value="3">Donner <span class="arithmatex">\([1\,;\,4]\cap[3\,;\,7]\)</span>.</li>
+<li value="4">Figure 1 : lire <span class="arithmatex">\(f(1)\)</span> et un antécédent de <span class="arithmatex">\(3\)</span>.</li>
+<li value="5"><span class="arithmatex">\(f\)</span> décroît de <span class="arithmatex">\(5\)</span> à <span class="arithmatex">\(-1\)</span> sur <span class="arithmatex">\([0\,;\,3]\)</span> puis croît jusqu'à <span class="arithmatex">\(4\)</span> sur <span class="arithmatex">\([3\,;\,6]\)</span>. Donner le minimum de <span class="arithmatex">\(f\)</span>.</li>
+<li value="6">Figure 2 : diagramme en boîte. Donner la médiane et l'écart interquartile.</li>
 </ol>
-
-??? tip "Coup de pouce"
-
-    <p><strong>Conseils</strong></p><ul><li>Lire les racines dans les facteurs.</li><li>Avec un coefficient dominant positif, le signe est négatif entre les racines.</li><li>Un carré est toujours positif ou nul.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Les crochets dépendent du symbole.</li><li>Une inéquation impossible a pour solution <span class="arithmatex">\(\varnothing\)</span>.</li></ul>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(\boxed{x=-2}\)</span> et <span class="arithmatex">\(\boxed{x=5}\)</span>.</li>
-    <li value="2">Le signe est <span class="arithmatex">\(\boxed{-}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(\boxed{\mathscr S=[-1;3]}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(\boxed{\mathscr S=\varnothing}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(\boxed{-1\leqslant x&lt;6}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(\boxed{x^2-7x+12=(x-3)(x-4)}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{2}\)</span> et <span class="arithmatex">\(\boxed{5}\)</span> (N06 : racines)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{x&lt;2}\)</span> (N02 : inéquation)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{[3\,;\,4]}\)</span> (N01 : intersection)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{f(1)=1}\)</span> ; antécédent : <span class="arithmatex">\(\boxed{2}\)</span> (N03 : image et antécédent)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{-1}\)</span> (tableau de variations)</li>
+    <li value="6">médiane <span class="arithmatex">\(\boxed{7}\)</span> ; écart <span class="arithmatex">\(\boxed{5}\)</span> (diagramme en boîte)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Racines, signe, puis lecture du symbole. Avant <span class="arithmatex">\(\Delta\)</span>, chercher une factorisation immédiate.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Pour <span class="arithmatex">\(P(x)\leqslant0\)</span>, les racines sont incluses. Pour <span class="arithmatex">\(P(x)&lt;0\)</span>, elles sont exclues.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\((x-2)(x-5)=0\)</span>. Q3 : valeurs communes aux deux intervalles. Q6 : <span class="arithmatex">\(Q_3-Q_1=9-4\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q2 : <span class="arithmatex">\(-2x&gt;-4\)</span>, on divise par <span class="arithmatex">\(-2\)</span> : le sens change. Q4 : image = ordonnée, antécédent = abscisse.</div>
 
 ## Série B — Comparaison et forme canonique
 
@@ -131,8 +130,8 @@ description: "24 questions d'automatismes de Première spécialité (second degr
 <li value="2">Donner le maximum de <span class="arithmatex">\(x\mapsto-2(x-3)^2+8\)</span> sur <span class="arithmatex">\(\mathbb R\)</span>.</li>
 <li value="3">Un trinôme vérifie <span class="arithmatex">\(\Delta&lt;0\)</span> et <span class="arithmatex">\(a&lt;0\)</span>. Donner son signe sur <span class="arithmatex">\(\mathbb R\)</span>.</li>
 <li value="4">Compléter : <span class="arithmatex">\(f(x)\leq g(x)\Longleftrightarrow\)</span><wbr><span class="arithmatex">\( f(x)-g(x)\ldots0\)</span>.</li>
-<li value="5">Donner les valeurs de <span class="arithmatex">\(x\)</span> pour lesquelles les longueurs <span class="arithmatex">\(x\)</span> et <span class="arithmatex">\(20-2x\)</span> sont strictement positives.</li>
-<li value="6">Résoudre <span class="arithmatex">\((x-1)^2&gt;0\)</span>.</li>
+<li value="5">Le trinôme <span class="arithmatex">\(x^2-4x+7\)</span> admet-il un maximum ou un minimum ? Donner sa valeur.</li>
+<li value="6">Donner les coordonnées du milieu de <span class="arithmatex">\([AB]\)</span>, <span class="arithmatex">\(A(-2\,;\,3)\)</span> et <span class="arithmatex">\(B(4\,;\,-1)\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -147,8 +146,8 @@ description: "24 questions d'automatismes de Première spécialité (second degr
     <li value="2"><span class="arithmatex">\(\boxed{8}\)</span></li>
     <li value="3">Strictement négatif.</li>
     <li value="4"><span class="arithmatex">\(\boxed{f(x)-g(x)\leq0}\)</span></li>
-    <li value="5"><span class="arithmatex">\(\boxed{x\in]0;10[}\)</span></li>
-    <li value="6"><span class="arithmatex">\(\boxed{\mathscr S=\mathbb R\setminus\{1\}}\)</span></li>
+    <li value="5">minimum <span class="arithmatex">\(\boxed{3}\)</span> en <span class="arithmatex">\(x=2\)</span> (retour N05)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{(1\,;\,1)}\)</span> (retour N04)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

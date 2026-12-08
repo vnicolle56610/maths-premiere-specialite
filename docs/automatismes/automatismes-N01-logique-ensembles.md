@@ -13,40 +13,39 @@ description: "22 questions d'automatismes de Première spécialité (logique, en
 [📖 Revoir la notion](../notions/N01-logique-ensembles.md){ .md-button }
 </div>
 
-## Série A — Réactivation : vrai, faux, résoudre
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Répondre rapidement. Lorsqu'une résolution est demandée, conclure par l'ensemble des solutions.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
 <ol class="auto-questions">
-<li value="1">Vrai ou faux : <span class="arithmatex">\(5^2=10\)</span>.</li>
-<li value="2">Vrai ou faux : <span class="arithmatex">\(-3&lt;2\)</span>.</li>
-<li value="3">Résoudre dans <span class="arithmatex">\(\mathbb R\)</span> : <span class="arithmatex">\(x+4=9\)</span>.</li>
-<li value="4">Résoudre dans <span class="arithmatex">\(\mathbb R\)</span> : <span class="arithmatex">\(2x&lt;6\)</span>.</li>
-<li value="5">Donner un réel qui vérifie <span class="arithmatex">\(x^2=9\)</span>.</li>
-<li value="6">« <span class="arithmatex">\(x+1=4\)</span> » est-elle vraie ou fausse sans valeur de <span class="arithmatex">\(x\)</span> ?</li>
+<li value="1">Écrire <span class="arithmatex">\(-1&lt;x\leqslant4\)</span> sous forme d'intervalle.</li>
+<li value="2">Vrai ou faux : <span class="arithmatex">\((a+b)^2=a^2+b^2\)</span> ? Donner un contre-exemple.</li>
+<li value="3">Résoudre <span class="arithmatex">\(2x-5\geqslant3\)</span>.</li>
+<li value="4">Écrire <span class="arithmatex">\(\sqrt{50}\)</span> sous la forme <span class="arithmatex">\(a\sqrt2\)</span>.</li>
+<li value="5">Un prix de <span class="arithmatex">\(120\)</span> € baisse de <span class="arithmatex">\(15\,\%\)</span>. Calculer le prix final.</li>
+<li value="6">Donner le signe de <span class="arithmatex">\(-2x+6\)</span> pour <span class="arithmatex">\(x=5\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
 
-    <p><strong>Conseils</strong></p><ul><li>Distinguer calcul et conclusion.</li><li>Pour une équation ou inéquation, transformer les deux membres.</li><li>Une lettre non fixée doit alerter.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Un seul cas ne donne pas toutes les solutions.</li><li>Une variable libre donne une phrase ouverte.</li></ul>
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes et nature de la réponse.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><strong class="auto-resultat">Faux</strong> : <span class="arithmatex">\(5^2=25\)</span>.</li>
-    <li value="2"><strong class="auto-resultat">Vrai</strong>.</li>
-    <li value="3"><span class="arithmatex">\(x+4=9\Longleftrightarrow\)</span><wbr><span class="arithmatex">\( x=5\)</span>, donc <span class="arithmatex">\(\mathscr S=\boxed{\{5\}}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(2x&lt;6\Longleftrightarrow\)</span><wbr><span class="arithmatex">\( x&lt;3\)</span>, donc <span class="arithmatex">\(\mathscr S=\)</span><wbr><span class="arithmatex">\(\boxed{]-\infty;3[}\)</span>.</li>
-    <li value="5">Par exemple <span class="arithmatex">\(\boxed{3}\)</span> ; <span class="arithmatex">\(-3\)</span> convient aussi.</li>
-    <li value="6"><strong class="auto-resultat">Phrase ouverte</strong> : sans précision sur <span class="arithmatex">\(x\)</span>, elle n'a pas encore de valeur de vérité.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{]-1\,;\,4]}\)</span> (Seconde : intervalles)</li>
+    <li value="2">faux : <span class="arithmatex">\(a=b=1\)</span> donne <span class="arithmatex">\(4\neq2\)</span> (Seconde : contre-exemple)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{x\geqslant4}\)</span> (Seconde : inéquation)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{5\sqrt2}\)</span> (Seconde : racines)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{102}\)</span> € (appliquer un taux)</li>
+    <li value="6"><strong class="auto-resultat">négatif</strong> : <span class="arithmatex">\(-4\)</span> (signe de ax+b)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Une résolution cherche toutes les valeurs convenables et se termine par <span class="arithmatex">\(\mathscr S=\cdots\)</span>.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Un exemple qui fonctionne ne suffit pas à résoudre une équation.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q3 : <span class="arithmatex">\(2x\geqslant8\)</span>. Q4 : <span class="arithmatex">\(50=25\times2\)</span>. Q5 : multiplier par <span class="arithmatex">\(0{,}85\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q1 : crochet ouvert en <span class="arithmatex">\(-1\)</span>, fermé en <span class="arithmatex">\(4\)</span>. Q2 : un seul contre-exemple suffit.</div>
 
 ## Série B — Ensembles et intervalles
 

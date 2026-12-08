@@ -20,11 +20,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "Réactivation : coordonnées et calculs",
+   "theme": "Réactivation — notions des chapitres précédents",
    "duree": "6 min",
-   "consigne": "Répondre rapidement. Donner des résultats exacts.",
+   "consigne": "Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.",
    "qcm": false,
-   "figure": ""
+   "figure": "<div class=\"auto-figure\"><img src=\"../figures/N04-reperage-vecteurs-ab5d963bd4.svg\" alt=\"Figure de la série A\" width=\"362\"><\/div>"
   },
   {
    "lettre": "B",
@@ -55,74 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N04-A1",
    "serie": "A",
-   "theme": "Réactivation : coordonnées et calculs",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Avec <span class=\"arithmatex\">\\(A(2;-1)\\)<\/span> et <span class=\"arithmatex\">\\(B(5;3)\\)<\/span>, donner les coordonnées de <span class=\"arithmatex\">\\(\\overrightarrow{AB}\\)<\/span>.",
+   "enonce": "Calculer les coordonnées du milieu de <span class=\"arithmatex\">\\([AB]\\)<\/span>, <span class=\"arithmatex\">\\(A(2\\,;\\,-1)\\)<\/span> et <span class=\"arithmatex\">\\(B(6\\,;\\,5)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\overrightarrow{AB}\\left(\\begin{smallmatrix}5-2\\\\3-(-1)\\end{smallmatrix}\\right)=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{\\left(\\begin{smallmatrix}3\\\\4\\end{smallmatrix}\\right)}\\)<\/span>.",
-   "methode": "Coordonnées d'un vecteur : arrivée moins départ. Coordonnées d'un milieu : moyenne des coordonnées."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{(4\\,;\\,2)}\\)<\/span> (Seconde : milieu)",
+   "methode": "Q1 : moyenne des coordonnées. Q4 : <span class=\"arithmatex\">\\(-3x\\geqslant-6\\)<\/span>, on divise par <span class=\"arithmatex\">\\(-3\\)<\/span>. Q6 : courbe strictement sous <span class=\"arithmatex\">\\(y=2\\)<\/span>."
   },
   {
    "id": "N04-A2",
    "serie": "A",
-   "theme": "Réactivation : coordonnées et calculs",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Avec <span class=\"arithmatex\">\\(C(-4;2)\\)<\/span> et <span class=\"arithmatex\">\\(D(1;-5)\\)<\/span>, donner les coordonnées de <span class=\"arithmatex\">\\(\\overrightarrow{CD}\\)<\/span>.",
+   "enonce": "Calculer <span class=\"arithmatex\">\\((-2)^3+3\\times(-4)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\overrightarrow{CD}\\left(\\begin{smallmatrix}1-(-4)\\\\-5-2\\end{smallmatrix}\\right)=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{\\left(\\begin{smallmatrix}5\\\\-7\\end{smallmatrix}\\right)}\\)<\/span>.",
-   "methode": "Coordonnées d'un vecteur : arrivée moins départ. Coordonnées d'un milieu : moyenne des coordonnées."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{-20}\\)<\/span> (N02 : calcul numérique)",
+   "methode": "Q1 : moyenne des coordonnées. Q4 : <span class=\"arithmatex\">\\(-3x\\geqslant-6\\)<\/span>, on divise par <span class=\"arithmatex\">\\(-3\\)<\/span>. Q6 : courbe strictement sous <span class=\"arithmatex\">\\(y=2\\)<\/span>."
   },
   {
    "id": "N04-A3",
    "serie": "A",
-   "theme": "Réactivation : coordonnées et calculs",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Donner les coordonnées du milieu de <span class=\"arithmatex\">\\([AB]\\)<\/span> avec <span class=\"arithmatex\">\\(A(2;-1)\\)<\/span> et <span class=\"arithmatex\">\\(B(6;5)\\)<\/span>.",
+   "enonce": "Écrire <span class=\"arithmatex\">\\(x\\in[-3\\,;\\,2[\\)<\/span> avec des inégalités.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(M\\left(\\dfrac{2+6}{2};\\dfrac{-1+5}{2}\\right)=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{(4;2)}\\)<\/span>.",
-   "methode": "Coordonnées d'un vecteur : arrivée moins départ. Coordonnées d'un milieu : moyenne des coordonnées."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{-3\\leqslant x&lt;2}\\)<\/span> (N01 : intervalles)",
+   "methode": "Q1 : moyenne des coordonnées. Q4 : <span class=\"arithmatex\">\\(-3x\\geqslant-6\\)<\/span>, on divise par <span class=\"arithmatex\">\\(-3\\)<\/span>. Q6 : courbe strictement sous <span class=\"arithmatex\">\\(y=2\\)<\/span>."
   },
   {
    "id": "N04-A4",
    "serie": "A",
-   "theme": "Réactivation : coordonnées et calculs",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Résoudre <span class=\"arithmatex\">\\(3x-7=8\\)<\/span>.",
+   "enonce": "Résoudre <span class=\"arithmatex\">\\(-3x+6\\geqslant0\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(3x-7=8\\Longleftrightarrow\\)<\/span><wbr><span class=\"arithmatex\">\\( 3x=15\\Longleftrightarrow\\)<\/span><wbr><span class=\"arithmatex\">\\( x=5\\)<\/span>. Donc <span class=\"arithmatex\">\\(\\mathscr S=\\boxed{\\{5\\}}\\)<\/span>.",
-   "methode": "Coordonnées d'un vecteur : arrivée moins départ. Coordonnées d'un milieu : moyenne des coordonnées."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x\\leqslant2}\\)<\/span> (N02 : inéquation, division par un négatif)",
+   "methode": "Q1 : moyenne des coordonnées. Q4 : <span class=\"arithmatex\">\\(-3x\\geqslant-6\\)<\/span>, on divise par <span class=\"arithmatex\">\\(-3\\)<\/span>. Q6 : courbe strictement sous <span class=\"arithmatex\">\\(y=2\\)<\/span>."
   },
   {
    "id": "N04-A5",
    "serie": "A",
-   "theme": "Réactivation : coordonnées et calculs",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Pour <span class=\"arithmatex\">\\(f(x)=2x-3\\)<\/span>, calculer <span class=\"arithmatex\">\\(f(4)\\)<\/span>.",
+   "enonce": "Résoudre <span class=\"arithmatex\">\\((x+3)(x-5)=0\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(f(4)=\\)<\/span><wbr><span class=\"arithmatex\">\\(2\\times 4-3=\\)<\/span><wbr><span class=\"arithmatex\">\\(8-3=\\)<\/span><wbr><span class=\"arithmatex\">\\(\\boxed{5}\\)<\/span>.",
-   "methode": "Coordonnées d'un vecteur : arrivée moins départ. Coordonnées d'un milieu : moyenne des coordonnées."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{-3}\\)<\/span> et <span class=\"arithmatex\">\\(\\boxed{5}\\)<\/span> (produit nul)",
+   "methode": "Q1 : moyenne des coordonnées. Q4 : <span class=\"arithmatex\">\\(-3x\\geqslant-6\\)<\/span>, on divise par <span class=\"arithmatex\">\\(-3\\)<\/span>. Q6 : courbe strictement sous <span class=\"arithmatex\">\\(y=2\\)<\/span>."
   },
   {
    "id": "N04-A6",
    "serie": "A",
-   "theme": "Réactivation : coordonnées et calculs",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Les vecteurs <span class=\"arithmatex\">\\(\\left(\\begin{smallmatrix}6\\\\-4\\end{smallmatrix}\\right)\\)<\/span> et <span class=\"arithmatex\">\\(\\left(\\begin{smallmatrix}3\\\\-2\\end{smallmatrix}\\right)\\)<\/span> sont-ils colinéaires ?",
+   "enonce": "Figure 1 : résoudre graphiquement <span class=\"arithmatex\">\\(f(x)&lt;2\\)<\/span> sur <span class=\"arithmatex\">\\([-2\\,;\\,4]\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\left(\\begin{smallmatrix}6\\\\-4\\end{smallmatrix}\\right)=\\)<\/span><wbr><span class=\"arithmatex\">\\(2\\times\\left(\\begin{smallmatrix}3\\\\-2\\end{smallmatrix}\\right)\\)<\/span>. Les vecteurs sont <strong class=\"auto-resultat\">colinéaires<\/strong>.",
-   "methode": "Coordonnées d'un vecteur : arrivée moins départ. Coordonnées d'un milieu : moyenne des coordonnées."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{[-2\\,;\\,1[}\\)<\/span> (résolution graphique)",
+   "methode": "Q1 : moyenne des coordonnées. Q4 : <span class=\"arithmatex\">\\(-3x\\geqslant-6\\)<\/span>, on divise par <span class=\"arithmatex\">\\(-3\\)<\/span>. Q6 : courbe strictement sous <span class=\"arithmatex\">\\(y=2\\)<\/span>."
   },
   {
    "id": "N04-B1",

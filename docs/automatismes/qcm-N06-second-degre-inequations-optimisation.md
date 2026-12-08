@@ -20,11 +20,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
  "series": [
   {
    "lettre": "A",
-   "theme": "Signe, intervalles et méthodes courtes",
-   "duree": "7 min",
-   "consigne": "Répondre sans rédiger un tableau complet.",
+   "theme": "Réactivation — notions des chapitres précédents",
+   "duree": "6 min",
+   "consigne": "Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.",
    "qcm": false,
-   "figure": ""
+   "figure": "<div class=\"auto-figure\"><img src=\"../figures/N06-second-degre-inequations-optimisation-f2bd4ba9ac.svg\" alt=\"Figure de la série A\" width=\"360\"><\/div><div class=\"auto-figure\"><img src=\"../figures/N06-second-degre-inequations-optimisation-0b7c9e4f39.svg\" alt=\"Figure de la série A\" width=\"373\"><\/div>"
   },
   {
    "lettre": "B",
@@ -55,74 +55,74 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
   {
    "id": "N06-2-A1",
    "serie": "A",
-   "theme": "Signe, intervalles et méthodes courtes",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Racines de <span class=\"arithmatex\">\\((x+2)(x-5)\\)<\/span>.",
+   "enonce": "Résoudre <span class=\"arithmatex\">\\(x^2-7x+10=0\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x=-2}\\)<\/span> et <span class=\"arithmatex\">\\(\\boxed{x=5}\\)<\/span>.",
-   "methode": "Racines, signe, puis lecture du symbole. Avant <span class=\"arithmatex\">\\(\\Delta\\)<\/span>, chercher une factorisation immédiate."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{2}\\)<\/span> et <span class=\"arithmatex\">\\(\\boxed{5}\\)<\/span> (N06 : racines)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\((x-2)(x-5)=0\\)<\/span>. Q3 : valeurs communes aux deux intervalles. Q6 : <span class=\"arithmatex\">\\(Q_3-Q_1=9-4\\)<\/span>."
   },
   {
    "id": "N06-2-A2",
    "serie": "A",
-   "theme": "Signe, intervalles et méthodes courtes",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Signe de <span class=\"arithmatex\">\\((x+2)(x-5)\\)<\/span> sur <span class=\"arithmatex\">\\(]-2;5[\\)<\/span>.",
+   "enonce": "Résoudre <span class=\"arithmatex\">\\(4-2x&gt;0\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "Le signe est <span class=\"arithmatex\">\\(\\boxed{-}\\)<\/span>.",
-   "methode": "Racines, signe, puis lecture du symbole. Avant <span class=\"arithmatex\">\\(\\Delta\\)<\/span>, chercher une factorisation immédiate."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x&lt;2}\\)<\/span> (N02 : inéquation)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\((x-2)(x-5)=0\\)<\/span>. Q3 : valeurs communes aux deux intervalles. Q6 : <span class=\"arithmatex\">\\(Q_3-Q_1=9-4\\)<\/span>."
   },
   {
    "id": "N06-2-A3",
    "serie": "A",
-   "theme": "Signe, intervalles et méthodes courtes",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Résoudre <span class=\"arithmatex\">\\((x-3)(x+1)\\leqslant0\\)<\/span>.",
+   "enonce": "Donner <span class=\"arithmatex\">\\([1\\,;\\,4]\\cap[3\\,;\\,7]\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\mathscr S=[-1;3]}\\)<\/span>.",
-   "methode": "Racines, signe, puis lecture du symbole. Avant <span class=\"arithmatex\">\\(\\Delta\\)<\/span>, chercher une factorisation immédiate."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{[3\\,;\\,4]}\\)<\/span> (N01 : intersection)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\((x-2)(x-5)=0\\)<\/span>. Q3 : valeurs communes aux deux intervalles. Q6 : <span class=\"arithmatex\">\\(Q_3-Q_1=9-4\\)<\/span>."
   },
   {
    "id": "N06-2-A4",
    "serie": "A",
-   "theme": "Signe, intervalles et méthodes courtes",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Résoudre <span class=\"arithmatex\">\\((x-4)^2&lt;0\\)<\/span>.",
+   "enonce": "Figure 1 : lire <span class=\"arithmatex\">\\(f(1)\\)<\/span> et un antécédent de <span class=\"arithmatex\">\\(3\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\mathscr S=\\varnothing}\\)<\/span>.",
-   "methode": "Racines, signe, puis lecture du symbole. Avant <span class=\"arithmatex\">\\(\\Delta\\)<\/span>, chercher une factorisation immédiate."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{f(1)=1}\\)<\/span> ; antécédent : <span class=\"arithmatex\">\\(\\boxed{2}\\)<\/span> (N03 : image et antécédent)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\((x-2)(x-5)=0\\)<\/span>. Q3 : valeurs communes aux deux intervalles. Q6 : <span class=\"arithmatex\">\\(Q_3-Q_1=9-4\\)<\/span>."
   },
   {
    "id": "N06-2-A5",
    "serie": "A",
-   "theme": "Signe, intervalles et méthodes courtes",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Écrire <span class=\"arithmatex\">\\(x\\in[-1;6[\\)<\/span> sous forme d'inégalité.",
+   "enonce": "<span class=\"arithmatex\">\\(f\\)<\/span> décroît de <span class=\"arithmatex\">\\(5\\)<\/span> à <span class=\"arithmatex\">\\(-1\\)<\/span> sur <span class=\"arithmatex\">\\([0\\,;\\,3]\\)<\/span> puis croît jusqu'à <span class=\"arithmatex\">\\(4\\)<\/span> sur <span class=\"arithmatex\">\\([3\\,;\\,6]\\)<\/span>. Donner le minimum de <span class=\"arithmatex\">\\(f\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{-1\\leqslant x&lt;6}\\)<\/span>.",
-   "methode": "Racines, signe, puis lecture du symbole. Avant <span class=\"arithmatex\">\\(\\Delta\\)<\/span>, chercher une factorisation immédiate."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{-1}\\)<\/span> (tableau de variations)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\((x-2)(x-5)=0\\)<\/span>. Q3 : valeurs communes aux deux intervalles. Q6 : <span class=\"arithmatex\">\\(Q_3-Q_1=9-4\\)<\/span>."
   },
   {
    "id": "N06-2-A6",
    "serie": "A",
-   "theme": "Signe, intervalles et méthodes courtes",
+   "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Factoriser <span class=\"arithmatex\">\\(x^2-7x+12\\)<\/span>.",
+   "enonce": "Figure 2 : diagramme en boîte. Donner la médiane et l'écart interquartile.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x^2-7x+12=(x-3)(x-4)}\\)<\/span>.",
-   "methode": "Racines, signe, puis lecture du symbole. Avant <span class=\"arithmatex\">\\(\\Delta\\)<\/span>, chercher une factorisation immédiate."
+   "corrige": "médiane <span class=\"arithmatex\">\\(\\boxed{7}\\)<\/span> ; écart <span class=\"arithmatex\">\\(\\boxed{5}\\)<\/span> (diagramme en boîte)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\((x-2)(x-5)=0\\)<\/span>. Q3 : valeurs communes aux deux intervalles. Q6 : <span class=\"arithmatex\">\\(Q_3-Q_1=9-4\\)<\/span>."
   },
   {
    "id": "N06-2-B1",
@@ -326,11 +326,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "Donner les valeurs de <span class=\"arithmatex\">\\(x\\)<\/span> pour lesquelles les longueurs <span class=\"arithmatex\">\\(x\\)<\/span> et <span class=\"arithmatex\">\\(20-2x\\)<\/span> sont strictement positives.",
+   "enonce": "Le trinôme <span class=\"arithmatex\">\\(x^2-4x+7\\)<\/span> admet-il un maximum ou un minimum ? Donner sa valeur.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x\\in]0;10[}\\)<\/span>",
+   "corrige": "minimum <span class=\"arithmatex\">\\(\\boxed{3}\\)<\/span> en <span class=\"arithmatex\">\\(x=2\\)<\/span> (retour N05)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
@@ -338,11 +338,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "Résoudre <span class=\"arithmatex\">\\((x-1)^2&gt;0\\)<\/span>.",
+   "enonce": "Donner les coordonnées du milieu de <span class=\"arithmatex\">\\([AB]\\)<\/span>, <span class=\"arithmatex\">\\(A(-2\\,;\\,3)\\)<\/span> et <span class=\"arithmatex\">\\(B(4\\,;\\,-1)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\mathscr S=\\mathbb R\\setminus\\{1\\}}\\)<\/span>",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{(1\\,;\\,1)}\\)<\/span> (retour N04)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]

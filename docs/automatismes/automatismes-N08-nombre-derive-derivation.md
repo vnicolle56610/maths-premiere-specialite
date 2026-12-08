@@ -13,40 +13,37 @@ description: "24 questions d'automatismes de Première spécialité (nombre dér
 [📖 Revoir la notion](../notions/N08-nombre-derive-derivation.md){ .md-button }
 </div>
 
-## Série A — Réactiver pentes et calculs
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Répondre rapidement. Écrire seulement les étapes utiles.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
+<div class="auto-figure"><img src="../figures/N08-nombre-derive-derivation-8e2defe5c4.svg" alt="Figure de la série A" width="362"></div>
+
 <ol class="auto-questions">
-<li value="1"><span class="arithmatex">\(f(x)=x^2\)</span>. Taux de variation entre <span class="arithmatex">\(1\)</span> et <span class="arithmatex">\(3\)</span>.</li>
-<li value="2"><span class="arithmatex">\(g(x)=2x+5\)</span>. Taux de variation entre <span class="arithmatex">\(-2\)</span> et <span class="arithmatex">\(4\)</span>.</li>
-<li value="3">Droite de pente <span class="arithmatex">\(4\)</span> passant par <span class="arithmatex">\(A(1;3)\)</span> : donner une équation.</li>
-<li value="4">Développer puis réduire <span class="arithmatex">\((x+1)^2-x^2\)</span>.</li>
-<li value="5">Résoudre <span class="arithmatex">\(3x-6=0\)</span>.</li>
-<li value="6">Factoriser <span class="arithmatex">\(x^2-4\)</span>.</li>
+<li value="1"><span class="arithmatex">\(f(1)=3\)</span> et <span class="arithmatex">\(f(4)=9\)</span>. Calculer le taux de variation entre <span class="arithmatex">\(1\)</span> et <span class="arithmatex">\(4\)</span>.</li>
+<li value="2">Donner l'équation réduite de la droite de pente <span class="arithmatex">\(3\)</span> passant par <span class="arithmatex">\((1\,;\,5)\)</span>.</li>
+<li value="3">Factoriser <span class="arithmatex">\(4x^2-9\)</span>.</li>
+<li value="4">Calculer <span class="arithmatex">\(\Delta\)</span> pour <span class="arithmatex">\(x^2-5x+3\)</span>.</li>
+<li value="5">Factoriser <span class="arithmatex">\(6x^2-9x\)</span>.</li>
+<li value="6">Figure 1 : donner le signe de <span class="arithmatex">\(f\)</span> sur <span class="arithmatex">\([-2\,;\,4]\)</span>.</li>
 </ol>
-
-??? tip "Coup de pouce"
-
-    <p><strong>Conseils</strong></p><ul><li>Un taux de variation est un quotient.</li><li>Pour une droite, la pente est le coefficient directeur.</li><li>Surveiller les identités remarquables.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Ne pas confondre image et antécédent.</li><li>Dans une équation de droite, <span class="arithmatex">\(x\)</span> et <span class="arithmatex">\(y\)</span> sont des nombres.</li></ul>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(\dfrac{f(3)-f(1)}{3-1}=\)</span><wbr><span class="arithmatex">\(\dfrac{9-1}{2}=\)</span><wbr><span class="arithmatex">\(\boxed{4}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(\dfrac{g(4)-g(-2)}{4-(-2)}=\)</span><wbr><span class="arithmatex">\(\dfrac{13-1}{6}=\)</span><wbr><span class="arithmatex">\(\boxed{2}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\(y=4x+b\)</span>. Or <span class="arithmatex">\(3=4\times1+b\)</span>, donc <span class="arithmatex">\(b=-1\)</span>. <span class="arithmatex">\(\boxed{y=4x-1}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\((x+1)^2-x^2=\)</span><wbr><span class="arithmatex">\(x^2+2x+1-x^2=\)</span><wbr><span class="arithmatex">\(\boxed{2x+1}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(3x-6=0 \iff\)</span><wbr><span class="arithmatex">\( 3x=6 \iff\)</span><wbr><span class="arithmatex">\( \boxed{x=2}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(x^2-4=\)</span><wbr><span class="arithmatex">\(x^2-2^2=\)</span><wbr><span class="arithmatex">\(\boxed{(x-2)(x+2)}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{2}\)</span> (N07 : taux de variation)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{y=3x+2}\)</span> (Seconde : équation de droite)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{(2x-3)(2x+3)}\)</span> (N02 : différence de carrés)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{13}\)</span> (N06 : discriminant)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{3x(2x-3)}\)</span> (factorisation)</li>
+    <li value="6"><span class="arithmatex">\(f&lt;0\)</span> sur <span class="arithmatex">\(\boxed{[-2\,;\,1[}\)</span>, <span class="arithmatex">\(f&gt;0\)</span> sur <span class="arithmatex">\(\boxed{]1\,;\,4]}\)</span> (signe lu sur la courbe)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> La pente entre deux points est une variation verticale divisée par une variation horizontale.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Éviter l'expression « passer de l'autre côté » : on effectue la même opération sur les deux membres.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(\frac{9-3}{4-1}\)</span>. Q2 : <span class="arithmatex">\(5=3\times1+p\)</span>. Q3 : <span class="arithmatex">\(a^2-b^2=(a-b)(a+b)\)</span>. Q4 : <span class="arithmatex">\(b^2-4ac=25-12\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : <span class="arithmatex">\(4x^2=(2x)^2\)</span> et <span class="arithmatex">\(9=3^2\)</span>. Q4 : <span class="arithmatex">\(-4ac=-4\times1\times3\)</span>.</div>
 
 ## Série B — Nombre dérivé par calcul
 
@@ -131,8 +128,8 @@ description: "24 questions d'automatismes de Première spécialité (nombre dér
 <li value="2"><span class="arithmatex">\(f(1)=4\)</span> et <span class="arithmatex">\(f'(1)=-3\)</span>. Donner l'équation réduite de la tangente en <span class="arithmatex">\(1\)</span>.</li>
 <li value="3">Écrire le quotient dont la limite, lorsque <span class="arithmatex">\(h\)</span> tend vers <span class="arithmatex">\(0\)</span>, donne <span class="arithmatex">\(f'(a)\)</span>.</li>
 <li value="4">Compléter l'approximation affine : <span class="arithmatex">\(f(a+h)\approx\ldots\)</span>.</li>
-<li value="5">La tangente en <span class="arithmatex">\(a\)</span> est horizontale. Donner <span class="arithmatex">\(f'(a)\)</span>.</li>
-<li value="6">Pour <span class="arithmatex">\(f(x)=x^2\)</span>, donner <span class="arithmatex">\(f'(3)\)</span>.</li>
+<li value="5">Résoudre <span class="arithmatex">\((x-2)(x+3)\geqslant0\)</span>.</li>
+<li value="6">Développer <span class="arithmatex">\(2(x-1)^2+3\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -147,8 +144,8 @@ description: "24 questions d'automatismes de Première spécialité (nombre dér
     <li value="2"><span class="arithmatex">\(\boxed{y=-3x+7}\)</span></li>
     <li value="3"><span class="arithmatex">\(\boxed{\dfrac{f(a+h)-f(a)}{h}\quad(h\ne0)}\)</span></li>
     <li value="4"><span class="arithmatex">\(\boxed{f(a)+h f'(a)}\)</span></li>
-    <li value="5"><span class="arithmatex">\(\boxed{f'(a)=0}\)</span></li>
-    <li value="6"><span class="arithmatex">\(\boxed{f'(3)=6}\)</span></li>
+    <li value="5"><span class="arithmatex">\(\boxed{]-\infty\,;\,-3]\cup[2\,;\,+\infty[}\)</span> (retour N06)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{2x^2-4x+5}\)</span> (retour N05)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

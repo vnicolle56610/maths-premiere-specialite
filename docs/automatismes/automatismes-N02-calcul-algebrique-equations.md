@@ -13,40 +13,37 @@ description: "24 questions d'automatismes de Première spécialité (calcul alg�
 [📖 Revoir la notion](../notions/N02-calcul-algebrique-equations.md){ .md-button }
 </div>
 
-## Série A — Calculer et développer
+## Série A — Réactivation : notions des chapitres précédents
 
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Calculer ou développer sans calculatrice. Écrire seulement les étapes utiles.
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
+<div class="auto-figure"><img src="../figures/N02-calcul-algebrique-equations-5a56bcaeea.svg" alt="Figure de la série A" width="360"></div>
+
 <ol class="auto-questions">
-<li value="1"><span class="arithmatex">\(4-3\times5\)</span></li>
-<li value="2">Traduire <span class="arithmatex">\(x\in[-3;4[\)</span> par une double inégalité.</li>
-<li value="3">Développer <span class="arithmatex">\((x+3)^2\)</span>.</li>
-<li value="4">Développer <span class="arithmatex">\(3(2x-5)\)</span>.</li>
-<li value="5">Factoriser <span class="arithmatex">\(4x+4y\)</span>.</li>
-<li value="6">Compléter : <span class="arithmatex">\(x^2+10x=\)</span><wbr><span class="arithmatex">\((x+\ldots)^2-\ldots\)</span></li>
+<li value="1">Développer <span class="arithmatex">\((x-3)(x+2)\)</span>.</li>
+<li value="2">Résoudre <span class="arithmatex">\(3x-7=2x+5\)</span>.</li>
+<li value="3">Calculer <span class="arithmatex">\(\dfrac23+\dfrac34\)</span>.</li>
+<li value="4">Écrire <span class="arithmatex">\(\sqrt{72}\)</span> sous la forme <span class="arithmatex">\(a\sqrt2\)</span>.</li>
+<li value="5">Figure 1 : résoudre graphiquement <span class="arithmatex">\(f(x)=3\)</span>.</li>
+<li value="6">Calculer la moyenne de <span class="arithmatex">\(6\)</span> ; <span class="arithmatex">\(9\)</span> ; <span class="arithmatex">\(10\)</span> ; <span class="arithmatex">\(15\)</span>.</li>
 </ol>
-
-??? tip "Coup de pouce"
-
-    <p><strong>Conseils</strong></p><ul><li>Priorité aux produits avant les sommes.</li><li><span class="arithmatex">\((a+b)^2=a^2+2ab+b^2\)</span>.</li><li>Chercher un facteur commun à tous les termes.</li></ul>
-    <p><strong>Vigilance</strong></p><ul><li>Ne pas oublier le double produit dans un carré.</li><li>Un facteur commun se factorise entièrement, pas partiellement.</li></ul>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
-    <li value="1"><span class="arithmatex">\(4-15=\boxed{-11}\)</span>.</li>
-    <li value="2"><span class="arithmatex">\(x\in[-3;4[\Longleftrightarrow\)</span><wbr><span class="arithmatex">\(\boxed{-3\leq x&lt;4}\)</span>.</li>
-    <li value="3"><span class="arithmatex">\((x+3)^2=\boxed{x^2+6x+9}\)</span>.</li>
-    <li value="4"><span class="arithmatex">\(3(2x-5)=\boxed{6x-15}\)</span>.</li>
-    <li value="5"><span class="arithmatex">\(4x+4y=\boxed{4(x+y)}\)</span>.</li>
-    <li value="6"><span class="arithmatex">\(x^2+10x=(x+5)^2-25\)</span>. Réponses : <span class="arithmatex">\(\boxed{5}\)</span> et <span class="arithmatex">\(\boxed{25}\)</span>.</li>
+    <li value="1"><span class="arithmatex">\(\boxed{x^2-x-6}\)</span> (Seconde : développer)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{x=12}\)</span> (Seconde : équation)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{\dfrac{17}{12}}\)</span> (fractions)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{6\sqrt2}\)</span> (racines)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{x=1}\)</span> (lecture graphique)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{10}\)</span> (moyenne)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Repérer la structure avant de calculer : identité remarquable, facteur commun ou calcul direct.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Un carré développé possède toujours trois termes ; en oublier un est l'erreur la plus fréquente.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(x^2+2x-3x-6\)</span>. Q3 : dénominateur commun <span class="arithmatex">\(12\)</span>. Q4 : <span class="arithmatex">\(72=36\times2\)</span>. Q5 : abscisse du point d'ordonnée <span class="arithmatex">\(3\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q1 : <span class="arithmatex">\(2x-3x=-x\)</span>. Q5 : on lit une abscisse.</div>
 
 ## Série B — Résoudre équations et inéquations
 
