@@ -10,21 +10,69 @@ hide:
   <div>
     <p class="maths-eyebrow">Mathématiques</p>
     <h1>Première spécialité</h1>
-    <p>Un espace de travail pour construire les méthodes, consolider les automatismes et préparer progressivement les exigences du cycle terminal.</p>
+    <p>Cours, méthodes et entraînements pour construire votre raisonnement.</p>
   </div>
 </section>
+
+<!-- AUTO-NOW:START -->
+<section class="maths-now" id="en-ce-moment" aria-labelledby="travail-du-moment">
+  <h2 id="travail-du-moment">En ce moment</h2>
+  <div class="maths-now-grid">
+    <div class="maths-now-evaluation">
+      <p class="maths-now-label">Prochaine évaluation</p>
+      <h3>Mini-test 3</h3>
+      <p class="maths-now-date">lundi 14 décembre</p>
+      <p class="maths-now-meta">30 min · Calculatrice interdite</p>
+      <div class="maths-now-actions">
+        <a class="maths-button" href="preparer-evaluation/2026-2027/DEVOIR_BLANC_MT3_1S.pdf">Ouvrir le devoir blanc</a>
+        <a class="maths-now-link" href="preparer-evaluation/#mt3-2026-2027">Savoir quoi réviser →</a>
+      </div>
+      <p class="maths-now-note">Corrigé prévu le vendredi 11 décembre.</p>
+    </div>
+    <div class="maths-now-revisions">
+      <p class="maths-now-label">Notions à réviser</p>
+      <ul class="maths-now-topics">
+        <li>
+          <a class="maths-now-topic" href="notions/N07-taux-de-variation/">Taux de variation</a>
+          <div class="maths-now-resources">
+            <a href="notions/N07-taux-de-variation/#documents" aria-label="Cours et TD : Taux de variation">Cours et TD</a>
+            <a href="automatismes/qcm-N07-taux-de-variation/" aria-label="Entraînement court : Taux de variation">Entraînement court</a>
+            <a href="notions/N07-taux-de-variation/#parcours-guide" aria-label="Parcours guidé : Taux de variation">Parcours guidé</a>
+          </div>
+        </li>
+        <li>
+          <a class="maths-now-topic" href="notions/N08-nombre-derive-derivation/">Nombre dérivé et dérivation</a>
+          <div class="maths-now-resources">
+            <a href="notions/N08-nombre-derive-derivation/#documents" aria-label="Cours et TD : Nombre dérivé et dérivation">Cours et TD</a>
+            <a href="automatismes/qcm-N08-nombre-derive-derivation/" aria-label="Entraînement court : Nombre dérivé et dérivation">Entraînement court</a>
+            <a href="notions/N08-nombre-derive-derivation/#parcours-guide" aria-label="Parcours guidé : Nombre dérivé et dérivation">Parcours guidé</a>
+          </div>
+        </li>
+        <li>
+          <a class="maths-now-topic" href="notions/N04-reperages-vecteurs/">Repérage et vecteurs</a>
+          <div class="maths-now-resources">
+            <a href="notions/N04-reperages-vecteurs/#documents" aria-label="Cours et TD : Repérage et vecteurs">Cours et TD</a>
+            <a href="automatismes/qcm-N04-reperage-vecteurs/" aria-label="Entraînement court : Repérage et vecteurs">Entraînement court</a>
+            <a href="notions/N04-reperages-vecteurs/#parcours-guide" aria-label="Parcours guidé : Repérage et vecteurs">Parcours guidé</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+<!-- AUTO-NOW:END -->
 
 <section class="maths-hero">
   <div>
     <h2>Comprendre, s'entraîner, progresser.</h2>
     <p>Bienvenue sur le site de mathématiques du lycée Franklin. Vous y retrouverez les cours, les TD, les automatismes, les corrigés publiés et les ressources utiles pour travailler avec régularité.</p>
     <div class="maths-actions">
-      <a class="maths-button" href="#acces-rapide">🚀 Commencer à travailler</a>
+      <a class="maths-button" href="#en-ce-moment">Choisir mon travail</a>
       <a class="maths-link-button" href="progression/">Voir la progression →</a>
     </div>
   </div>
   <div class="maths-illustration">
-    <img src="assets/images/hero_bureau_maths.png" alt="Cahier de mathématiques ouvert avec formules et instruments de géométrie">
+    <img src="assets/images/hero_bureau_maths-960.webp" srcset="assets/images/hero_bureau_maths-480.webp 480w, assets/images/hero_bureau_maths-960.webp 960w" sizes="(max-width: 640px) 112px, (max-width: 1000px) 42vw, 520px" width="1672" height="941" loading="lazy" decoding="async" alt="Cahier de mathématiques ouvert avec formules et instruments de géométrie">
   </div>
 </section>
 
