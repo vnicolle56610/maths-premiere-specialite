@@ -12,6 +12,24 @@ description: Cours et exercices de Première spécialité pour découvrir la fon
 </nav>
 <!-- NOTION-NAV:END -->
 
+<!-- CHOIX-RESSOURCES:START -->
+<nav class="notion-work" aria-labelledby="choisir-mon-travail">
+  <h2 id="choisir-mon-travail">Par où commencer ?</h2>
+  <div class="notion-work-grid">
+    <a class="notion-work-card" href="../../cours/COURS_N20_FONCTION_EXPONENTIELLE.pdf">
+      <strong>Je découvre</strong>
+      <span class="notion-work-advice">Lire le cours et ses exemples.</span>
+      <span class="notion-work-action">Ouvrir le cours <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="notion-work-card" href="../../automatismes/qcm-N20-fonction-exponentielle/">
+      <strong>Je m’entraîne</strong>
+      <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
+      <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
+    </a>
+  </div>
+</nav>
+<!-- CHOIX-RESSOURCES:END -->
+
 La fonction exponentielle modélise des évolutions où le taux de variation garde une structure particulière. Cette première approche installe la définition, les propriétés algébriques et les premières lectures graphiques. Elle sera prolongée par des modèles plus complets.
 
 ## Objectifs

@@ -12,6 +12,24 @@ description: Cours et exercices de Première spécialité pour résoudre des pro
 </nav>
 <!-- NOTION-NAV:END -->
 
+<!-- CHOIX-RESSOURCES:START -->
+<nav class="notion-work" aria-labelledby="choisir-mon-travail">
+  <h2 id="choisir-mon-travail">Par où commencer ?</h2>
+  <div class="notion-work-grid">
+    <a class="notion-work-card" href="../../cours/COURS_N19_GEOMETRIE_REPEREE.pdf">
+      <strong>Je découvre</strong>
+      <span class="notion-work-advice">Lire le cours et ses exemples.</span>
+      <span class="notion-work-action">Ouvrir le cours <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="notion-work-card" href="../../automatismes/qcm-N19-geometrie-reperee/">
+      <strong>Je m’entraîne</strong>
+      <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
+      <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
+    </a>
+  </div>
+</nav>
+<!-- CHOIX-RESSOURCES:END -->
+
 La géométrie repérée rassemble les outils de coordonnées, droites, distances et produit scalaire. Les exercices demandent de choisir une représentation, de calculer avec précision et de conclure géométriquement. Cette synthèse prépare les problèmes mêlant plusieurs méthodes.
 
 ## Objectifs

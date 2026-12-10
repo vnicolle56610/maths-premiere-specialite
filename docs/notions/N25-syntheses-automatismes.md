@@ -11,6 +11,19 @@ description: Cours et exercices de Première spécialité pour consolider les au
 </nav>
 <!-- NOTION-NAV:END -->
 
+<!-- CHOIX-RESSOURCES:START -->
+<nav class="notion-work" aria-labelledby="choisir-mon-travail">
+  <h2 id="choisir-mon-travail">Par où commencer ?</h2>
+  <div class="notion-work-grid">
+    <a class="notion-work-card" href="../../automatismes/qcm-N25-syntheses-automatismes/">
+      <strong>Je m’entraîne</strong>
+      <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
+      <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
+    </a>
+  </div>
+</nav>
+<!-- CHOIX-RESSOURCES:END -->
+
 Cette page rassemble les ressources de synthèse et d’automatismes. Elle sert à reprendre les techniques essentielles, vérifier les réflexes de calcul et préparer le passage vers les chapitres suivants. Le travail privilégie des entraînements courts et réguliers.
 
 ## Objectifs

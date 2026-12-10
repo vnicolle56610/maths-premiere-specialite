@@ -29,7 +29,12 @@ Notions : [N07 — Taux de variation](../notions/N07-taux-de-variation.md) · [N
 
 Les devoirs blancs des évaluations passées restent en ligne pour les révisions.
 
-### DS1 — lundi 23 novembre 2026 {#ds1-2026-2027}
+<details class="evaluation-archive" id="ds1-2026-2027" markdown="1">
+<summary>
+<span class="evaluation-archive-title">DS1 — lundi 23 novembre 2026</span>
+<span class="evaluation-archive-notions">N01 — Logique, ensembles et intervalles · N02 — Calcul algébrique et équations · N04 — Repérage et vecteurs · N05 — Second degré I : fonction carré et forme canonique · N06 — Second degré II : racines, signe et discriminant</span>
+<span class="evaluation-archive-hint">Documents, corrigés et conseils</span>
+</summary>
 
 **Devoir surveillé · 80 min · calculatrice interdite**  
 Notions : [N01 — Logique, ensembles et intervalles](../notions/N01-logique-ensembles.md) · [N02 — Calcul algébrique et équations](../notions/N02-calcul-algebrique-equations.md) · [N04 — Repérage et vecteurs](../notions/N04-reperages-vecteurs.md) · [N05 — Second degré I : fonction carré et forme canonique](../notions/N05-second-degre-i.md) · [N06 — Second degré II : racines, signe et discriminant](../notions/N06-second-degre-ii.md)
@@ -45,7 +50,14 @@ Notions : [N01 — Logique, ensembles et intervalles](../notions/N01-logique-ens
 
 > La fiche de reprise travaille l'erreur la plus fréquente du DS : multiplier les deux membres d'une équation ou d'une inéquation, chaque membre en entier, et changer le sens quand on multiplie par un nombre négatif. Ne lisez le corrigé qu'après avoir cherché.
 
-### Mini-test 2 — lundi 9 novembre 2026 {#mt2-2026-2027}
+</details>
+
+<details class="evaluation-archive" id="mt2-2026-2027" markdown="1">
+<summary>
+<span class="evaluation-archive-title">Mini-test 2 — lundi 9 novembre 2026</span>
+<span class="evaluation-archive-notions">N03 — Fonctions : lectures graphiques et variations · N04 — Repérage et vecteurs · N05 — Second degré I : fonction carré et forme canonique</span>
+<span class="evaluation-archive-hint">Documents, corrigés et conseils</span>
+</summary>
 
 **Mini-test · 30 min · calculatrice interdite**  
 Notions : [N03 — Fonctions : lectures graphiques et variations](../notions/N03-fonctions-lectures-variations.md) · [N04 — Repérage et vecteurs](../notions/N04-reperages-vecteurs.md) · [N05 — Second degré I : fonction carré et forme canonique](../notions/N05-second-degre-i.md)
@@ -61,7 +73,14 @@ Notions : [N03 — Fonctions : lectures graphiques et variations](../notions/N03
 
 > La fiche de reprise travaille la confusion la plus fréquente du mini-test : les valeurs de x (ligne du haut du tableau) et les valeurs de f(x) (flèches). Ne lisez le corrigé qu'après avoir cherché.
 
-### Mini-test 1 — mercredi 7 octobre 2026 {#mt1-2026-2027}
+</details>
+
+<details class="evaluation-archive" id="mt1-2026-2027" markdown="1">
+<summary>
+<span class="evaluation-archive-title">Mini-test 1 — mercredi 7 octobre 2026</span>
+<span class="evaluation-archive-notions">N01 — Logique, ensembles et intervalles · N02 — Calcul algébrique et équations · N03 — Fonctions : lectures graphiques et variations</span>
+<span class="evaluation-archive-hint">Documents, corrigés et conseils</span>
+</summary>
 
 **Mini-test · 30 min · calculatrice interdite**  
 Notions : [N01 — Logique, ensembles et intervalles](../notions/N01-logique-ensembles.md) · [N02 — Calcul algébrique et équations](../notions/N02-calcul-algebrique-equations.md) · [N03 — Fonctions : lectures graphiques et variations](../notions/N03-fonctions-lectures-variations.md)
@@ -75,4 +94,6 @@ Pas de devoir blanc pour cette évaluation.
 - ✔️ Corrigés détaillés : [parcours R](2026-2027/apres-mt1/CORRIGE_FICHE_R_REMEDIATION_MT1_1S.pdf) · [parcours C](2026-2027/apres-mt1/CORRIGE_FICHE_C_REMEDIATION_MT1_1S.pdf) · [parcours A](2026-2027/apres-mt1/CORRIGE_FICHE_A_REMEDIATION_MT1_1S.pdf)
 
 > Quelle fiche prendre ? Le parcours indiqué en classe. Sinon : R si l'équation et l'inéquation (questions B-2 et B-3) n'étaient pas réussies, C si une seule l'était, A si les deux l'étaient. Utile avant le DS1 : résoudre une inéquation jusqu'à l'ensemble des solutions. Ne lisez le corrigé qu'après avoir cherché.
+
+</details>
 <!-- AUTO-EVAL:END -->

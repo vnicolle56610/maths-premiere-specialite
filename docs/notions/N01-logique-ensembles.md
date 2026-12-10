@@ -11,6 +11,34 @@ description: Cours et exercices de Première spécialité pour consolider logiqu
 </nav>
 <!-- NOTION-NAV:END -->
 
+<!-- CHOIX-RESSOURCES:START -->
+<nav class="notion-work" aria-labelledby="choisir-mon-travail">
+  <h2 id="choisir-mon-travail">Par où commencer ?</h2>
+  <div class="notion-work-grid">
+    <a class="notion-work-card" href="../../cours/COURS_N01_LOGIQUE_ENSEMBLES.pdf">
+      <strong>Je découvre</strong>
+      <span class="notion-work-advice">Lire le cours et ses exemples.</span>
+      <span class="notion-work-action">Ouvrir le cours <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="notion-work-card" href="../../automatismes/qcm-N01-logique-ensembles/">
+      <strong>Je m’entraîne</strong>
+      <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
+      <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="notion-work-card" href="#parcours-guide">
+      <strong>Je reprends les bases</strong>
+      <span class="notion-work-advice">Choisir une fiche avec un exemple résolu.</span>
+      <span class="notion-work-action">Voir les fiches guidées <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="notion-work-card" href="../../preparer-evaluation/#ds1-2026-2027">
+      <strong>Je prépare un contrôle</strong>
+      <span class="notion-work-advice">Retrouver les savoir-faire et les devoirs blancs.</span>
+      <span class="notion-work-action">Préparer une évaluation <span aria-hidden="true">→</span></span>
+    </a>
+  </div>
+</nav>
+<!-- CHOIX-RESSOURCES:END -->
+
 Les premières notations structurent tout le travail de spécialité mathématiques. Cette notion consolide les ensembles, les intervalles, les implications et la rédaction courte. Elle sert de base pour écrire clairement les calculs, les résolutions d’équations et les raisonnements sur les fonctions.
 
 ## Objectifs

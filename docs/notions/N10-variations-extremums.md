@@ -12,6 +12,24 @@ description: Cours et exercices de Première spécialité pour étudier les vari
 </nav>
 <!-- NOTION-NAV:END -->
 
+<!-- CHOIX-RESSOURCES:START -->
+<nav class="notion-work" aria-labelledby="choisir-mon-travail">
+  <h2 id="choisir-mon-travail">Par où commencer ?</h2>
+  <div class="notion-work-grid">
+    <a class="notion-work-card" href="../../cours/COURS_N10_VARIATIONS_EXTREMUMS.pdf">
+      <strong>Je découvre</strong>
+      <span class="notion-work-advice">Lire le cours et ses exemples.</span>
+      <span class="notion-work-action">Ouvrir le cours <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="notion-work-card" href="../../automatismes/qcm-N10-variations-extremums/">
+      <strong>Je m’entraîne</strong>
+      <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
+      <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
+    </a>
+  </div>
+</nav>
+<!-- CHOIX-RESSOURCES:END -->
+
 L’étude des variations met la dérivée au service de la résolution de problèmes. On cherche le signe de la dérivée, on construit un tableau de variations et on identifie des extremums. Cette méthode relie calcul formel, lecture graphique et optimisation.
 
 ## Objectifs

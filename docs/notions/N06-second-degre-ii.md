@@ -12,6 +12,34 @@ description: Cours et exercices de Première spécialité pour résoudre des éq
 </nav>
 <!-- NOTION-NAV:END -->
 
+<!-- CHOIX-RESSOURCES:START -->
+<nav class="notion-work" aria-labelledby="choisir-mon-travail">
+  <h2 id="choisir-mon-travail">Par où commencer ?</h2>
+  <div class="notion-work-grid">
+    <a class="notion-work-card" href="#documents">
+      <strong>Je découvre</strong>
+      <span class="notion-work-advice">Lire le cours et ses exemples.</span>
+      <span class="notion-work-action">Choisir une partie du cours <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="notion-work-card" href="#documents">
+      <strong>Je m’entraîne</strong>
+      <span class="notion-work-advice">Chercher les exercices du TD avant de me corriger.</span>
+      <span class="notion-work-action">Choisir une partie du TD <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="notion-work-card" href="#parcours-guide">
+      <strong>Je reprends les bases</strong>
+      <span class="notion-work-advice">Choisir une fiche avec un exemple résolu.</span>
+      <span class="notion-work-action">Voir les fiches guidées <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="notion-work-card" href="../../preparer-evaluation/#ds1-2026-2027">
+      <strong>Je prépare un contrôle</strong>
+      <span class="notion-work-advice">Retrouver les savoir-faire et les devoirs blancs.</span>
+      <span class="notion-work-action">Préparer une évaluation <span aria-hidden="true">→</span></span>
+    </a>
+  </div>
+</nav>
+<!-- CHOIX-RESSOURCES:END -->
+
 Cette notion complète l’étude du second degré avec les racines, le discriminant, la factorisation et le signe. Les exercices conduisent à résoudre des équations, des inéquations et des problèmes. Le second degré devient alors un outil de modélisation et de décision.
 
 ## Objectifs
