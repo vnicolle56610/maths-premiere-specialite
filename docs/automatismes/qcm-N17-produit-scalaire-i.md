@@ -338,7 +338,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\vec u(3\\,;2)}\\)<\/span> (retour N15)",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\vec u\\left(\\begin{smallmatrix}3\\\\2\\end{smallmatrix}\\right)}\\)<\/span> ou tout vecteur non nul colinéaire (retour N15)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {

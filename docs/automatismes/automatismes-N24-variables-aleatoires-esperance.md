@@ -24,7 +24,7 @@ description: "24 questions d'automatismes de Première spécialité (variables a
 <ol class="auto-questions">
 <li value="1"><span class="arithmatex">\(P(A)=0{,}3\)</span>, <span class="arithmatex">\(P_A(B)=0{,}2\)</span> et <span class="arithmatex">\(P_{\overline A}(B)=0{,}5\)</span>. Calculer <span class="arithmatex">\(P(B)\)</span>.</li>
 <li value="2">Notes : <span class="arithmatex">\(10\)</span> de coefficient <span class="arithmatex">\(2\)</span> et <span class="arithmatex">\(16\)</span> de coefficient <span class="arithmatex">\(3\)</span>. Calculer la moyenne pondérée.</li>
-<li value="3"><span class="arithmatex">\(A(1\,;5)\)</span> et <span class="arithmatex">\(B(4\,;-1)\)</span>. Donner le coefficient directeur de <span class="arithmatex">\((AB)\)</span>.</li>
+<li value="3"><span class="arithmatex">\(A(-1\,;2)\)</span> et <span class="arithmatex">\(B(3\,;14)\)</span>. Donner le coefficient directeur de <span class="arithmatex">\((AB)\)</span>.</li>
 <li value="4">Le point <span class="arithmatex">\(C(3\,;4)\)</span> appartient-il à la droite d'équation <span class="arithmatex">\(y=2x-1\)</span> ?</li>
 <li value="5">Sur <span class="arithmatex">\(250\)</span> élèves, <span class="arithmatex">\(60\)</span> viennent à vélo. Donner la fréquence en pourcentage.</li>
 <li value="6">Une urne contient <span class="arithmatex">\(3\)</span> boules rouges et <span class="arithmatex">\(5\)</span> bleues. Donner la probabilité de tirer une rouge.</li>
@@ -39,12 +39,12 @@ description: "24 questions d'automatismes de Première spécialité (variables a
     <ol class="auto-corrige">
     <li value="1"><span class="arithmatex">\(\boxed{0{,}41}\)</span> (N23 : arbre)</li>
     <li value="2"><span class="arithmatex">\(\boxed{13{,}6}\)</span> (moyenne pondérée)</li>
-    <li value="3"><span class="arithmatex">\(\boxed{-2}\)</span> (N07 : coefficient directeur)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{3}\)</span> (N07 : coefficient directeur)</li>
     <li value="4"><span class="arithmatex">\(\boxed{\text{non}}\)</span> : <span class="arithmatex">\(2\times3-1=5\neq4\)</span> (N15 : point sur une droite)</li>
     <li value="5"><span class="arithmatex">\(\boxed{24\,\%}\)</span> (fréquence)</li>
     <li value="6"><span class="arithmatex">\(\boxed{\tfrac38}\)</span> (probabilité simple)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(0{,}3\times0{,}2+0{,}7\times0{,}5=\)</span><wbr><span class="arithmatex">\(0{,}06+0{,}35\)</span>. Q2 : <span class="arithmatex">\(\frac{2\times10+3\times16}{5}\)</span>. Q3 : <span class="arithmatex">\(\frac{-1-5}{4-1}\)</span>.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(0{,}3\times0{,}2+0{,}7\times0{,}5=\)</span><wbr><span class="arithmatex">\(0{,}06+0{,}35\)</span>. Q2 : <span class="arithmatex">\(\frac{2\times10+3\times16}{5}\)</span>. Q3 : <span class="arithmatex">\(\frac{14-2}{3-(-1)}\)</span>.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : <span class="arithmatex">\(\frac{y_B-y_A}{x_B-x_A}\)</span>, dans le même ordre. Q4 : on remplace <span class="arithmatex">\(x\)</span> par <span class="arithmatex">\(3\)</span> et on compare à <span class="arithmatex">\(4\)</span>.</div>
 
 ## Série B — 

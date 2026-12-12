@@ -93,7 +93,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "A",
    "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(g(x)=2(x-3)^2+1\\)<\/span>. Donner les coordonnées du sommet de la parabole.",
+   "enonce": "<span class=\"arithmatex\">\\(g(x)=2(x-3)^2+1\\)<\/span>. Donner les coordonnées du sommet de la parabole qui représente <span class=\"arithmatex\">\\(g\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,

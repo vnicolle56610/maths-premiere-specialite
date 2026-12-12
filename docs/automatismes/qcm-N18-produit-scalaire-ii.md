@@ -337,7 +337,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "Un tableau croisé compte <span class=\"arithmatex\">\\(80\\)<\/span> internes, dont <span class=\"arithmatex\">\\(60\\)<\/span> sportifs. On choisit un élève au hasard. Donner <span class=\"arithmatex\">\\(P_I(S)\\)<\/span>.",
+   "enonce": "Un tableau croisé compte <span class=\"arithmatex\">\\(80\\)<\/span> internes, dont <span class=\"arithmatex\">\\(60\\)<\/span> sportifs. On choisit un élève au hasard ; <span class=\"arithmatex\">\\(I\\)<\/span> : « interne », <span class=\"arithmatex\">\\(S\\)<\/span> : « sportif ». Donner <span class=\"arithmatex\">\\(P_I(S)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,

@@ -27,7 +27,7 @@ description: "24 questions d'automatismes de Première spécialité (indépendan
 <li value="1"><span class="arithmatex">\(P(A)=0{,}4\)</span> et <span class="arithmatex">\(P_A(B)=0{,}5\)</span>. Calculer <span class="arithmatex">\(P(A\cap B)\)</span>.</li>
 <li value="2"><span class="arithmatex">\(P(A)=0{,}6\)</span>, <span class="arithmatex">\(P(B)=0{,}5\)</span> et <span class="arithmatex">\(P(A\cap B)=0{,}3\)</span>. <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span> sont-ils indépendants ?</li>
 <li value="3"><span class="arithmatex">\(A(-1\,;3)\)</span> et <span class="arithmatex">\(B(2\,;-4)\)</span>. Donner les coordonnées de <span class="arithmatex">\(\overrightarrow{AB}\)</span>.</li>
-<li value="4"><span class="arithmatex">\(g(x)=2(x-3)^2+1\)</span>. Donner les coordonnées du sommet de la parabole.</li>
+<li value="4"><span class="arithmatex">\(g(x)=2(x-3)^2+1\)</span>. Donner les coordonnées du sommet de la parabole qui représente <span class="arithmatex">\(g\)</span>.</li>
 <li value="5">Factoriser <span class="arithmatex">\(6x^2-9x\)</span>.</li>
 <li value="6">Figure 1 : résoudre graphiquement <span class="arithmatex">\(f(x)&gt;0\)</span>.</li>
 </ol>

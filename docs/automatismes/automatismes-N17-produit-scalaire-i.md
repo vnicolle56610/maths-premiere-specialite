@@ -146,7 +146,7 @@ description: "24 questions d'automatismes de Première spécialité (produit sca
     <li value="2">Ils sont orthogonaux.</li>
     <li value="3"><span class="arithmatex">\(\boxed{\|\vec u\|^2}\)</span></li>
     <li value="4">Obtus.</li>
-    <li value="5"><span class="arithmatex">\(\boxed{\vec u(3\,;2)}\)</span> (retour N15)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{\vec u\left(\begin{smallmatrix}3\\2\end{smallmatrix}\right)}\)</span> ou tout vecteur non nul colinéaire (retour N15)</li>
     <li value="6"><span class="arithmatex">\(\boxed{0{,}4}\)</span> (retour N22 : <span class="arithmatex">\(\tfrac{0{,}2}{0{,}5}\)</span>)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>

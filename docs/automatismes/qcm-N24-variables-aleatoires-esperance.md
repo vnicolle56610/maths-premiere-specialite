@@ -62,7 +62,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{0{,}41}\\)<\/span> (N23 : arbre)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(0{,}3\\times0{,}2+0{,}7\\times0{,}5=\\)<\/span><wbr><span class=\"arithmatex\">\\(0{,}06+0{,}35\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{2\\times10+3\\times16}{5}\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(\\frac{-1-5}{4-1}\\)<\/span>."
+   "methode": "Q1 : <span class=\"arithmatex\">\\(0{,}3\\times0{,}2+0{,}7\\times0{,}5=\\)<\/span><wbr><span class=\"arithmatex\">\\(0{,}06+0{,}35\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{2\\times10+3\\times16}{5}\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(\\frac{14-2}{3-(-1)}\\)<\/span>."
   },
   {
    "id": "N24-A2",
@@ -74,19 +74,19 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{13{,}6}\\)<\/span> (moyenne pondérée)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(0{,}3\\times0{,}2+0{,}7\\times0{,}5=\\)<\/span><wbr><span class=\"arithmatex\">\\(0{,}06+0{,}35\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{2\\times10+3\\times16}{5}\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(\\frac{-1-5}{4-1}\\)<\/span>."
+   "methode": "Q1 : <span class=\"arithmatex\">\\(0{,}3\\times0{,}2+0{,}7\\times0{,}5=\\)<\/span><wbr><span class=\"arithmatex\">\\(0{,}06+0{,}35\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{2\\times10+3\\times16}{5}\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(\\frac{14-2}{3-(-1)}\\)<\/span>."
   },
   {
    "id": "N24-A3",
    "serie": "A",
    "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(A(1\\,;5)\\)<\/span> et <span class=\"arithmatex\">\\(B(4\\,;-1)\\)<\/span>. Donner le coefficient directeur de <span class=\"arithmatex\">\\((AB)\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(A(-1\\,;2)\\)<\/span> et <span class=\"arithmatex\">\\(B(3\\,;14)\\)<\/span>. Donner le coefficient directeur de <span class=\"arithmatex\">\\((AB)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{-2}\\)<\/span> (N07 : coefficient directeur)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(0{,}3\\times0{,}2+0{,}7\\times0{,}5=\\)<\/span><wbr><span class=\"arithmatex\">\\(0{,}06+0{,}35\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{2\\times10+3\\times16}{5}\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(\\frac{-1-5}{4-1}\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{3}\\)<\/span> (N07 : coefficient directeur)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(0{,}3\\times0{,}2+0{,}7\\times0{,}5=\\)<\/span><wbr><span class=\"arithmatex\">\\(0{,}06+0{,}35\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{2\\times10+3\\times16}{5}\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(\\frac{14-2}{3-(-1)}\\)<\/span>."
   },
   {
    "id": "N24-A4",
@@ -98,7 +98,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\text{non}}\\)<\/span> : <span class=\"arithmatex\">\\(2\\times3-1=5\\neq4\\)<\/span> (N15 : point sur une droite)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(0{,}3\\times0{,}2+0{,}7\\times0{,}5=\\)<\/span><wbr><span class=\"arithmatex\">\\(0{,}06+0{,}35\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{2\\times10+3\\times16}{5}\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(\\frac{-1-5}{4-1}\\)<\/span>."
+   "methode": "Q1 : <span class=\"arithmatex\">\\(0{,}3\\times0{,}2+0{,}7\\times0{,}5=\\)<\/span><wbr><span class=\"arithmatex\">\\(0{,}06+0{,}35\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{2\\times10+3\\times16}{5}\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(\\frac{14-2}{3-(-1)}\\)<\/span>."
   },
   {
    "id": "N24-A5",
@@ -110,7 +110,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{24\\,\\%}\\)<\/span> (fréquence)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(0{,}3\\times0{,}2+0{,}7\\times0{,}5=\\)<\/span><wbr><span class=\"arithmatex\">\\(0{,}06+0{,}35\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{2\\times10+3\\times16}{5}\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(\\frac{-1-5}{4-1}\\)<\/span>."
+   "methode": "Q1 : <span class=\"arithmatex\">\\(0{,}3\\times0{,}2+0{,}7\\times0{,}5=\\)<\/span><wbr><span class=\"arithmatex\">\\(0{,}06+0{,}35\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{2\\times10+3\\times16}{5}\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(\\frac{14-2}{3-(-1)}\\)<\/span>."
   },
   {
    "id": "N24-A6",
@@ -122,7 +122,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\tfrac38}\\)<\/span> (probabilité simple)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(0{,}3\\times0{,}2+0{,}7\\times0{,}5=\\)<\/span><wbr><span class=\"arithmatex\">\\(0{,}06+0{,}35\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{2\\times10+3\\times16}{5}\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(\\frac{-1-5}{4-1}\\)<\/span>."
+   "methode": "Q1 : <span class=\"arithmatex\">\\(0{,}3\\times0{,}2+0{,}7\\times0{,}5=\\)<\/span><wbr><span class=\"arithmatex\">\\(0{,}06+0{,}35\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{2\\times10+3\\times16}{5}\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(\\frac{14-2}{3-(-1)}\\)<\/span>."
   },
   {
    "id": "N24-B1",

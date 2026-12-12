@@ -24,7 +24,7 @@ description: "24 questions d'automatismes de Première spécialité (droites et 
 <ol class="auto-questions">
 <li value="1"><span class="arithmatex">\(\vec u\begin{pmatrix}3\\-6\end{pmatrix}\)</span> et <span class="arithmatex">\(\vec v\begin{pmatrix}-1\\2\end{pmatrix}\)</span> sont-ils colinéaires ?</li>
 <li value="2">Donner le coefficient directeur de la droite passant par <span class="arithmatex">\(A(-1\,;3)\)</span> et <span class="arithmatex">\(B(2\,;9)\)</span>.</li>
-<li value="3">Résoudre <span class="arithmatex">\(1-4x\geq9\)</span>.</li>
+<li value="3">Résoudre <span class="arithmatex">\(-3x\leq2x+10\)</span>.</li>
 <li value="4">Sur quel intervalle <span class="arithmatex">\((x-2)(5-x)\)</span> est-il positif ou nul ?</li>
 <li value="5">Après une hausse de <span class="arithmatex">\(25\,\%\)</span>, un prix vaut <span class="arithmatex">\(150\)</span> €. Donner le prix initial.</li>
 <li value="6">Pour quelles valeurs de <span class="arithmatex">\(x\)</span> a-t-on <span class="arithmatex">\(4-2x&gt;0\)</span> ?</li>
@@ -39,12 +39,12 @@ description: "24 questions d'automatismes de Première spécialité (droites et 
     <ol class="auto-corrige">
     <li value="1"><span class="arithmatex">\(\boxed{\text{oui}}\)</span> (N04 : colinéarité)</li>
     <li value="2"><span class="arithmatex">\(\boxed{2}\)</span> (N07 : coefficient directeur)</li>
-    <li value="3"><span class="arithmatex">\(\boxed{x\leq-2}\)</span> (N02 : inéquation)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{x\geq-2}\)</span> (N02 : inéquation)</li>
     <li value="4"><span class="arithmatex">\(\boxed{[2;5]}\)</span> (N06 : signe d'un produit)</li>
     <li value="5"><span class="arithmatex">\(\boxed{120\ \text{€}}\)</span> (valeur initiale)</li>
     <li value="6"><span class="arithmatex">\(\boxed{x&lt;2}\)</span> (signe de <span class="arithmatex">\(ax+b\)</span>)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(\vec u=-3\vec v\)</span>. Q3 : <span class="arithmatex">\(-4x\geq8\)</span>, on divise par <span class="arithmatex">\(-4\)</span>. Q5 : <span class="arithmatex">\(150\div1{,}25\)</span>.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(\vec u=-3\vec v\)</span>. Q3 : <span class="arithmatex">\(-5x\leq10\)</span>, on divise par <span class="arithmatex">\(-5\)</span>. Q5 : <span class="arithmatex">\(150\div1{,}25\)</span>.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : diviser par un négatif change le sens de l'inégalité. Q4 : <span class="arithmatex">\(5-x\)</span> change de signe en <span class="arithmatex">\(5\)</span>. Q5 : on divise par <span class="arithmatex">\(1{,}25\)</span>.</div>
 
 ## Série B — Déterminer une équation

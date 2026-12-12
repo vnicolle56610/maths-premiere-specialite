@@ -18,12 +18,12 @@ description: "24 questions d'automatismes de Première spécialité (exponentiel
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite. Tableau de variations de <span class="arithmatex">\(f\)</span> 3pt
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite. Tableau de variations de <span class="arithmatex">\(f\)</span>
 </div>
 
-<div class="auto-figure"><table class="auto-tableau"><tr><th><span class="arithmatex">\(x\)</span></th><th><span class="arithmatex">\(-2\)</span></th><th></th><th><span class="arithmatex">\(1\)</span></th><th></th><th><span class="arithmatex">\(4\)</span></th></tr><tr><th><span class="arithmatex">\(f(x)\)</span></th><td><span class="arithmatex">\(3\)</span></td><td><span class="arithmatex">\(\searrow\)</span></td><td><span class="arithmatex">\(-1\)</span></td><td><span class="arithmatex">\(\nearrow\)</span></td><td><span class="arithmatex">\(2\)</span></td></tr><tr><th></th></tr></table></div>
+<div class="auto-figure"><img src="../figures/N21-exponentielle-ii-e26771355b.svg" alt="Figure de la série A" width="371"></div>
 
-<div class="auto-figure"><img src="../figures/N21-exponentielle-ii-a309326f8e.svg" alt="Figure de la série A" width="324"></div>
+<div class="auto-figure"><img src="../figures/N21-exponentielle-ii-66f7b34e32.svg" alt="Figure de la série A" width="324"></div>
 
 <ol class="auto-questions">
 <li value="1">Simplifier <span class="arithmatex">\(e^5\times e^{-2}\)</span>.</li>
@@ -126,7 +126,7 @@ description: "24 questions d'automatismes de Première spécialité (exponentiel
 <li value="2"><span class="arithmatex">\(f(t)=7e^{-0{,}3t}\)</span>. Donner le sens de variation de <span class="arithmatex">\(f\)</span> sur <span class="arithmatex">\(\mathbb R\)</span>.</li>
 <li value="3"><span class="arithmatex">\(N(t)=25e^{0{,}4t}\)</span>. Donner <span class="arithmatex">\(N(0)\)</span>.</li>
 <li value="4"><span class="arithmatex">\(u_n=6\times1{,}1^n\)</span>, <span class="arithmatex">\(n\in\mathbb N\)</span>. Le temps est-il discret ou continu dans ce modèle ?</li>
-<li value="5">Un prix baisse de <span class="arithmatex">\(15\,\%\)</span>. Donner le coefficient multiplicateur.</li>
+<li value="5">Une population augmente de <span class="arithmatex">\(4\,\%\)</span> par an ; on la modélise par une suite géométrique. Donner sa raison.</li>
 <li value="6"><span class="arithmatex">\(S\leftarrow1\)</span>. Pour <span class="arithmatex">\(i\)</span> de <span class="arithmatex">\(1\)</span> à <span class="arithmatex">\(3\)</span> : <span class="arithmatex">\(S\leftarrow2S\)</span>. Valeur finale de <span class="arithmatex">\(S\)</span> ?</li>
 </ol>
 
@@ -142,7 +142,7 @@ description: "24 questions d'automatismes de Première spécialité (exponentiel
     <li value="2">Strictement décroissante.</li>
     <li value="3"><span class="arithmatex">\(\boxed{25}\)</span></li>
     <li value="4">Discret.</li>
-    <li value="5"><span class="arithmatex">\(\boxed{0{,}85}\)</span> (retour N12)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{q=1{,}04}\)</span> (retour N12)</li>
     <li value="6"><span class="arithmatex">\(\boxed{8}\)</span> (retour N14)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>

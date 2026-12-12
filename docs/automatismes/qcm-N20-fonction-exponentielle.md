@@ -93,7 +93,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "A",
    "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(f'(x)=4-2x\\)<\/span>. Donner l'intervalle sur lequel <span class=\"arithmatex\">\\(f\\)<\/span> est croissante.",
+   "enonce": "<span class=\"arithmatex\">\\(f\\)<\/span> est dérivable sur <span class=\"arithmatex\">\\(\\mathbb R\\)<\/span> et <span class=\"arithmatex\">\\(f'(x)=4-2x\\)<\/span>. Donner le plus grand intervalle sur lequel <span class=\"arithmatex\">\\(f\\)<\/span> est croissante.",
    "contexte": [],
    "choix": [],
    "bonne": null,

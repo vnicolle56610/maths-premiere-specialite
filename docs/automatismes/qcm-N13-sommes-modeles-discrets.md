@@ -62,7 +62,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{35}\\)<\/span> (N12 : suite arithmétique)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(u_{10}=u_0+10r\\)<\/span>. Q4 : la dérivée <span class=\"arithmatex\">\\(-2x+4\\)<\/span> s'annule en <span class=\"arithmatex\">\\(2\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(5=2\\times1+p\\)<\/span>."
+   "methode": "Q1 : <span class=\"arithmatex\">\\(u_{10}=u_0+10r\\)<\/span>. Q4 : si <span class=\"arithmatex\">\\(f(x)=-x^2+4x\\)<\/span>, alors <span class=\"arithmatex\">\\(f'(x)=-2x+4\\)<\/span>, positif puis négatif, nul en <span class=\"arithmatex\">\\(2\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(5=2\\times1+p\\)<\/span>."
   },
   {
    "id": "N13-A2",
@@ -74,7 +74,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{8}\\)<\/span> (N11 : terme explicite)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(u_{10}=u_0+10r\\)<\/span>. Q4 : la dérivée <span class=\"arithmatex\">\\(-2x+4\\)<\/span> s'annule en <span class=\"arithmatex\">\\(2\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(5=2\\times1+p\\)<\/span>."
+   "methode": "Q1 : <span class=\"arithmatex\">\\(u_{10}=u_0+10r\\)<\/span>. Q4 : si <span class=\"arithmatex\">\\(f(x)=-x^2+4x\\)<\/span>, alors <span class=\"arithmatex\">\\(f'(x)=-2x+4\\)<\/span>, positif puis négatif, nul en <span class=\"arithmatex\">\\(2\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(5=2\\times1+p\\)<\/span>."
   },
   {
    "id": "N13-A3",
@@ -86,7 +86,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{]-\\infty;-2[\\,\\cup\\,]2;+\\infty[}\\)<\/span> (N06 : second degré)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(u_{10}=u_0+10r\\)<\/span>. Q4 : la dérivée <span class=\"arithmatex\">\\(-2x+4\\)<\/span> s'annule en <span class=\"arithmatex\">\\(2\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(5=2\\times1+p\\)<\/span>."
+   "methode": "Q1 : <span class=\"arithmatex\">\\(u_{10}=u_0+10r\\)<\/span>. Q4 : si <span class=\"arithmatex\">\\(f(x)=-x^2+4x\\)<\/span>, alors <span class=\"arithmatex\">\\(f'(x)=-2x+4\\)<\/span>, positif puis négatif, nul en <span class=\"arithmatex\">\\(2\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(5=2\\times1+p\\)<\/span>."
   },
   {
    "id": "N13-A4",
@@ -98,7 +98,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{x=2}\\)<\/span> (N10 : extremum)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(u_{10}=u_0+10r\\)<\/span>. Q4 : la dérivée <span class=\"arithmatex\">\\(-2x+4\\)<\/span> s'annule en <span class=\"arithmatex\">\\(2\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(5=2\\times1+p\\)<\/span>."
+   "methode": "Q1 : <span class=\"arithmatex\">\\(u_{10}=u_0+10r\\)<\/span>. Q4 : si <span class=\"arithmatex\">\\(f(x)=-x^2+4x\\)<\/span>, alors <span class=\"arithmatex\">\\(f'(x)=-2x+4\\)<\/span>, positif puis négatif, nul en <span class=\"arithmatex\">\\(2\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(5=2\\times1+p\\)<\/span>."
   },
   {
    "id": "N13-A5",
@@ -110,7 +110,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{5\\sqrt2}\\)<\/span> (racines)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(u_{10}=u_0+10r\\)<\/span>. Q4 : la dérivée <span class=\"arithmatex\">\\(-2x+4\\)<\/span> s'annule en <span class=\"arithmatex\">\\(2\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(5=2\\times1+p\\)<\/span>."
+   "methode": "Q1 : <span class=\"arithmatex\">\\(u_{10}=u_0+10r\\)<\/span>. Q4 : si <span class=\"arithmatex\">\\(f(x)=-x^2+4x\\)<\/span>, alors <span class=\"arithmatex\">\\(f'(x)=-2x+4\\)<\/span>, positif puis négatif, nul en <span class=\"arithmatex\">\\(2\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(5=2\\times1+p\\)<\/span>."
   },
   {
    "id": "N13-A6",
@@ -122,7 +122,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{y=2x+3}\\)<\/span> (droites)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(u_{10}=u_0+10r\\)<\/span>. Q4 : la dérivée <span class=\"arithmatex\">\\(-2x+4\\)<\/span> s'annule en <span class=\"arithmatex\">\\(2\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(5=2\\times1+p\\)<\/span>."
+   "methode": "Q1 : <span class=\"arithmatex\">\\(u_{10}=u_0+10r\\)<\/span>. Q4 : si <span class=\"arithmatex\">\\(f(x)=-x^2+4x\\)<\/span>, alors <span class=\"arithmatex\">\\(f'(x)=-2x+4\\)<\/span>, positif puis négatif, nul en <span class=\"arithmatex\">\\(2\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(5=2\\times1+p\\)<\/span>."
   },
   {
    "id": "N13-B1",

@@ -44,7 +44,7 @@ description: "24 questions d'automatismes de Première spécialité (sommes et m
     <li value="5"><span class="arithmatex">\(\boxed{5\sqrt2}\)</span> (racines)</li>
     <li value="6"><span class="arithmatex">\(\boxed{y=2x+3}\)</span> (droites)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(u_{10}=u_0+10r\)</span>. Q4 : la dérivée <span class="arithmatex">\(-2x+4\)</span> s'annule en <span class="arithmatex">\(2\)</span>. Q6 : <span class="arithmatex">\(5=2\times1+p\)</span>.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(u_{10}=u_0+10r\)</span>. Q4 : si <span class="arithmatex">\(f(x)=-x^2+4x\)</span>, alors <span class="arithmatex">\(f'(x)=-2x+4\)</span>, positif puis négatif, nul en <span class="arithmatex">\(2\)</span>. Q6 : <span class="arithmatex">\(5=2\times1+p\)</span>.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : <span class="arithmatex">\(a&gt;0\)</span> : positif à l'extérieur des racines, bornes exclues.</div>
 
 ## Série B — Sommes arithmétiques
