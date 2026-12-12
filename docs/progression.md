@@ -15,7 +15,7 @@ La carte ci-dessous montre les notions de Première spécialité mathématiques,
 <button type="button" class="carte-fermer" aria-label="Fermer la carte agrandie">✕ Fermer</button>
 <div class="carte-progression" markdown="1" style="--ratio:1.7768">
 
-![Progression spiralée en Première spécialité mathématiques](assets/images/Progression_1S.png)
+![Progression en Première spécialité mathématiques](assets/images/Progression_1S.png)
 
 [N01 – Logique, ensembles](notions/N01-logique-ensembles.md){.bulle-progression style="left:3.17%;top:9.56%;width:7.12%;height:9.78%" title="N01 – Logique, ensembles"}
 [N02 – Calcul algébrique, équations](notions/N02-calcul-algebrique-equations.md){.bulle-progression style="left:15.13%;top:9.03%;width:9.09%;height:9.25%" title="N02 – Calcul algébrique, équations"}
