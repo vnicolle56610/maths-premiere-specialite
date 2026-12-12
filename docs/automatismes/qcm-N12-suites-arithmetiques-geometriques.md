@@ -22,9 +22,9 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "lettre": "A",
    "theme": "Réactivation — notions des chapitres précédents",
    "duree": "6 min",
-   "consigne": "Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite. Tableau 3pt",
+   "consigne": "Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite. Tableau de variations de <span class=\"arithmatex\">\\(f\\)<\/span> 3pt Tableau croisé 3pt",
    "qcm": false,
-   "figure": "<div class=\"auto-figure\"><table class=\"auto-tableau\"><tr><th><\/th><th>Demi-pens.<\/th><th>Externe<\/th><\/tr><tr><th>Filles<\/th><td><span class=\"arithmatex\">\\(30\\)<\/span><\/td><td><span class=\"arithmatex\">\\(20\\)<\/span><\/td><\/tr><tr><th>Garçons<\/th><td><span class=\"arithmatex\">\\(15\\)<\/span><\/td><td><span class=\"arithmatex\">\\(35\\)<\/span><\/td><\/tr><tr><th><\/th><\/tr><\/table><\/div>"
+   "figure": "<div class=\"auto-figure\"><table class=\"auto-tableau\"><tr><th><span class=\"arithmatex\">\\(x\\)<\/span><\/th><th><span class=\"arithmatex\">\\(0\\)<\/span><\/th><th><\/th><th><span class=\"arithmatex\">\\(2\\)<\/span><\/th><th><\/th><th><span class=\"arithmatex\">\\(6\\)<\/span><\/th><\/tr><tr><th><span class=\"arithmatex\">\\(f(x)\\)<\/span><\/th><td><span class=\"arithmatex\">\\(1\\)<\/span><\/td><td><span class=\"arithmatex\">\\(\\nearrow\\)<\/span><\/td><td><span class=\"arithmatex\">\\(5\\)<\/span><\/td><td><span class=\"arithmatex\">\\(\\searrow\\)<\/span><\/td><td><span class=\"arithmatex\">\\(-1\\)<\/span><\/td><\/tr><tr><th><\/th><\/tr><\/table><\/div><div class=\"auto-figure\"><table class=\"auto-tableau\"><tr><th><\/th><th>Demi-pens.<\/th><th>Externe<\/th><\/tr><tr><th>Filles<\/th><td><span class=\"arithmatex\">\\(30\\)<\/span><\/td><td><span class=\"arithmatex\">\\(20\\)<\/span><\/td><\/tr><tr><th>Garçons<\/th><td><span class=\"arithmatex\">\\(15\\)<\/span><\/td><td><span class=\"arithmatex\">\\(35\\)<\/span><\/td><\/tr><tr><th><\/th><\/tr><\/table><\/div>"
   },
   {
    "lettre": "B",
@@ -62,7 +62,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{u_2=9}\\)<\/span> (N11 : calcul de termes)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(u_1=5\\)<\/span> puis <span class=\"arithmatex\">\\(u_2=2\\times5-1\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(-3x\\geq-6\\)<\/span>, on divise par <span class=\"arithmatex\">\\(-3\\)<\/span>. Q5 : on se restreint à la ligne « Garçons »."
+   "methode": "Q1 : <span class=\"arithmatex\">\\(u_1=5\\)<\/span> puis <span class=\"arithmatex\">\\(u_2=2\\times5-1\\)<\/span>. Q3 : minimum <span class=\"arithmatex\">\\(-1\\)<\/span> en <span class=\"arithmatex\">\\(6\\)<\/span>, maximum <span class=\"arithmatex\">\\(5\\)<\/span> en <span class=\"arithmatex\">\\(2\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(\\frac{-1-5}{4-1}\\)<\/span>. Q5 : ligne « Garçons »."
   },
   {
    "id": "N12-A2",
@@ -74,43 +74,43 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{1{,}08}\\)<\/span> (évolutions)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(u_1=5\\)<\/span> puis <span class=\"arithmatex\">\\(u_2=2\\times5-1\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(-3x\\geq-6\\)<\/span>, on divise par <span class=\"arithmatex\">\\(-3\\)<\/span>. Q5 : on se restreint à la ligne « Garçons »."
+   "methode": "Q1 : <span class=\"arithmatex\">\\(u_1=5\\)<\/span> puis <span class=\"arithmatex\">\\(u_2=2\\times5-1\\)<\/span>. Q3 : minimum <span class=\"arithmatex\">\\(-1\\)<\/span> en <span class=\"arithmatex\">\\(6\\)<\/span>, maximum <span class=\"arithmatex\">\\(5\\)<\/span> en <span class=\"arithmatex\">\\(2\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(\\frac{-1-5}{4-1}\\)<\/span>. Q5 : ligne « Garçons »."
   },
   {
    "id": "N12-A3",
    "serie": "A",
    "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Résoudre <span class=\"arithmatex\">\\(-3x+7\\geq1\\)<\/span>.",
+   "enonce": "Tableau de variations : donner le meilleur encadrement de <span class=\"arithmatex\">\\(f(x)\\)<\/span> pour <span class=\"arithmatex\">\\(x\\in[0\\,;6]\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x\\leq2}\\)<\/span> (N02 : inéquation)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(u_1=5\\)<\/span> puis <span class=\"arithmatex\">\\(u_2=2\\times5-1\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(-3x\\geq-6\\)<\/span>, on divise par <span class=\"arithmatex\">\\(-3\\)<\/span>. Q5 : on se restreint à la ligne « Garçons »."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{-1\\leq f(x)\\leq5}\\)<\/span> (N03 : encadrement)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(u_1=5\\)<\/span> puis <span class=\"arithmatex\">\\(u_2=2\\times5-1\\)<\/span>. Q3 : minimum <span class=\"arithmatex\">\\(-1\\)<\/span> en <span class=\"arithmatex\">\\(6\\)<\/span>, maximum <span class=\"arithmatex\">\\(5\\)<\/span> en <span class=\"arithmatex\">\\(2\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(\\frac{-1-5}{4-1}\\)<\/span>. Q5 : ligne « Garçons »."
   },
   {
    "id": "N12-A4",
    "serie": "A",
    "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Sur quel intervalle <span class=\"arithmatex\">\\((x-2)(5-x)\\)<\/span> est-il positif ou nul ?",
+   "enonce": "<span class=\"arithmatex\">\\(A(1\\,;5)\\)<\/span> et <span class=\"arithmatex\">\\(B(4\\,;-1)\\)<\/span>. Donner le coefficient directeur de <span class=\"arithmatex\">\\((AB)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{[2;5]}\\)<\/span> (N06 : signe d'un produit)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(u_1=5\\)<\/span> puis <span class=\"arithmatex\">\\(u_2=2\\times5-1\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(-3x\\geq-6\\)<\/span>, on divise par <span class=\"arithmatex\">\\(-3\\)<\/span>. Q5 : on se restreint à la ligne « Garçons »."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{-2}\\)<\/span> (N07 : coefficient directeur)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(u_1=5\\)<\/span> puis <span class=\"arithmatex\">\\(u_2=2\\times5-1\\)<\/span>. Q3 : minimum <span class=\"arithmatex\">\\(-1\\)<\/span> en <span class=\"arithmatex\">\\(6\\)<\/span>, maximum <span class=\"arithmatex\">\\(5\\)<\/span> en <span class=\"arithmatex\">\\(2\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(\\frac{-1-5}{4-1}\\)<\/span>. Q5 : ligne « Garçons »."
   },
   {
    "id": "N12-A5",
    "serie": "A",
    "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Tableau : parmi les garçons, quelle proportion est demi-pensionnaire ?",
+   "enonce": "Tableau croisé : parmi les garçons, quelle proportion est demi-pensionnaire ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\tfrac{15}{50}=0{,}3}\\)<\/span> (fréquence conditionnelle)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(u_1=5\\)<\/span> puis <span class=\"arithmatex\">\\(u_2=2\\times5-1\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(-3x\\geq-6\\)<\/span>, on divise par <span class=\"arithmatex\">\\(-3\\)<\/span>. Q5 : on se restreint à la ligne « Garçons »."
+   "methode": "Q1 : <span class=\"arithmatex\">\\(u_1=5\\)<\/span> puis <span class=\"arithmatex\">\\(u_2=2\\times5-1\\)<\/span>. Q3 : minimum <span class=\"arithmatex\">\\(-1\\)<\/span> en <span class=\"arithmatex\">\\(6\\)<\/span>, maximum <span class=\"arithmatex\">\\(5\\)<\/span> en <span class=\"arithmatex\">\\(2\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(\\frac{-1-5}{4-1}\\)<\/span>. Q5 : ligne « Garçons »."
   },
   {
    "id": "N12-A6",
@@ -122,7 +122,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{840}\\)<\/span> (valeur finale)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(u_1=5\\)<\/span> puis <span class=\"arithmatex\">\\(u_2=2\\times5-1\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(-3x\\geq-6\\)<\/span>, on divise par <span class=\"arithmatex\">\\(-3\\)<\/span>. Q5 : on se restreint à la ligne « Garçons »."
+   "methode": "Q1 : <span class=\"arithmatex\">\\(u_1=5\\)<\/span> puis <span class=\"arithmatex\">\\(u_2=2\\times5-1\\)<\/span>. Q3 : minimum <span class=\"arithmatex\">\\(-1\\)<\/span> en <span class=\"arithmatex\">\\(6\\)<\/span>, maximum <span class=\"arithmatex\">\\(5\\)<\/span> en <span class=\"arithmatex\">\\(2\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(\\frac{-1-5}{4-1}\\)<\/span>. Q5 : ligne « Garçons »."
   },
   {
    "id": "N12-B1",
@@ -321,11 +321,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(f(x)=x^3-4x^2+5x-1\\)<\/span>. Donner <span class=\"arithmatex\">\\(f'(x)\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(f'(x)=-3x+6\\)<\/span>. Donner l'intervalle où <span class=\"arithmatex\">\\(f\\)<\/span> est croissante.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{f'(x)=3x^2-8x+5}\\)<\/span> (retour N09)",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{]-\\infty;2]}\\)<\/span> (retour N10)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
@@ -333,11 +333,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(f(x)=x^2-6x+1\\)<\/span>. Pour quelle valeur de <span class=\"arithmatex\">\\(x\\)<\/span> <span class=\"arithmatex\">\\(f\\)<\/span> admet-elle un minimum ?",
+   "enonce": "<span class=\"arithmatex\">\\(g(x)=(2x+1)(x-3)\\)<\/span>. Donner <span class=\"arithmatex\">\\(g'(x)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x=3}\\)<\/span> (retour N10 : <span class=\"arithmatex\">\\(f'(x)=2x-6\\)<\/span>)",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{g'(x)=4x-5}\\)<\/span> (retour N09)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]

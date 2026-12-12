@@ -21,14 +21,16 @@ description: "24 questions d'automatismes de Première spécialité (géométrie
 **Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
-<div class="auto-figure"><img src="../figures/N19-geometrie-reperee-59ff27f148.svg" alt="Figure de la série A" width="373"></div>
+<div class="auto-figure"><img src="../figures/N19-geometrie-reperee-1f9c9b6a6d.svg" alt="Figure de la série A" width="347"></div>
+
+<div class="auto-figure"><img src="../figures/N19-geometrie-reperee-05d25677f0.svg" alt="Figure de la série A" width="373"></div>
 
 <ol class="auto-questions">
 <li value="1">Donner l'équation réduite de la droite de coefficient directeur <span class="arithmatex">\(-2\)</span> passant par <span class="arithmatex">\((1\,;4)\)</span>.</li>
 <li value="2"><span class="arithmatex">\(\vec u\begin{pmatrix}3\\-2\end{pmatrix}\)</span> et <span class="arithmatex">\(\vec v\begin{pmatrix}4\\6\end{pmatrix}\)</span> sont-ils orthogonaux ?</li>
-<li value="3"><span class="arithmatex">\(A(-1\,;3)\)</span> et <span class="arithmatex">\(B(2\,;-4)\)</span>. Donner les coordonnées de <span class="arithmatex">\(\overrightarrow{AB}\)</span>.</li>
-<li value="4"><span class="arithmatex">\(f(x)=2(x-3)^2+1\)</span>. Donner les coordonnées du sommet de la parabole.</li>
-<li value="5">Figure 1 : diagramme en boîte. Donner la médiane et l'étendue.</li>
+<li value="3">Figure 1 : résoudre graphiquement <span class="arithmatex">\(f(x)\geq0\)</span>.</li>
+<li value="4"><span class="arithmatex">\(g(x)=x^3-3x^2+2\)</span>. Donner <span class="arithmatex">\(g'(x)\)</span>.</li>
+<li value="5">Figure 2 : diagramme en boîte. Donner la médiane et l'étendue.</li>
 <li value="6">On tire une carte dans un jeu de <span class="arithmatex">\(32\)</span> cartes. Donner la probabilité de ne pas tirer un cœur.</li>
 </ol>
 
@@ -37,13 +39,13 @@ description: "24 questions d'automatismes de Première spécialité (géométrie
     <ol class="auto-corrige">
     <li value="1"><span class="arithmatex">\(\boxed{y=-2x+6}\)</span> (N15 : équation de droite)</li>
     <li value="2"><span class="arithmatex">\(\boxed{\text{oui}}\)</span> (N17 : orthogonalité)</li>
-    <li value="3"><span class="arithmatex">\(\boxed{(3\,;-7)}\)</span> (N04 : coordonnées de <span class="arithmatex">\(\overrightarrow{AB}\)</span>)</li>
-    <li value="4"><span class="arithmatex">\(\boxed{S(3\,;1)}\)</span> (N05 : forme canonique)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{[1;3]}\)</span> (N03 : <span class="arithmatex">\(f(x)\geq k\)</span>)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{g'(x)=3x^2-6x}\)</span> (N09 : polynôme)</li>
     <li value="5">médiane <span class="arithmatex">\(\boxed{7}\)</span> ; étendue <span class="arithmatex">\(\boxed{10}\)</span> (statistiques)</li>
     <li value="6"><span class="arithmatex">\(\boxed{\tfrac34}\)</span> (événement contraire)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(4=-2\times1+p\)</span>. Q2 : <span class="arithmatex">\(3\times4+(-2)\times6=0\)</span>. Q6 : <span class="arithmatex">\(1-\frac{8}{32}\)</span>.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : extrémité moins origine. Q5 : étendue : maximum moins minimum.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(4=-2\times1+p\)</span>. Q2 : <span class="arithmatex">\(3\times4+(-2)\times6=0\)</span>. Q3 : courbe au-dessus de l'axe des <span class="arithmatex">\(x\)</span>. Q6 : <span class="arithmatex">\(1-\frac{8}{32}\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : bornes <span class="arithmatex">\(1\)</span> et <span class="arithmatex">\(3\)</span> incluses (<span class="arithmatex">\(\geq\)</span>). Q5 : étendue : maximum moins minimum.</div>
 
 ## Série B — Droites en repère
 
@@ -128,8 +130,8 @@ description: "24 questions d'automatismes de Première spécialité (géométrie
 <li value="2">Donner un vecteur normal à <span class="arithmatex">\(4x+y-1=0\)</span>.</li>
 <li value="3">Donner les coordonnées d'un vecteur directeur de la droite <span class="arithmatex">\(x=3\)</span>.</li>
 <li value="4">Donner les coordonnées du milieu <span class="arithmatex">\(I\)</span> de <span class="arithmatex">\([AB]\)</span>, avec <span class="arithmatex">\(A(2;-1)\)</span> et <span class="arithmatex">\(B(6;5)\)</span>.</li>
-<li value="5"><span class="arithmatex">\(f(x)=\dfrac{x+1}{x-2}\)</span>. Donner <span class="arithmatex">\(f'(x)\)</span>.</li>
-<li value="6">Une grandeur subit deux hausses successives de <span class="arithmatex">\(10\,\%\)</span>. Donner la hausse globale.</li>
+<li value="5">Donner <span class="arithmatex">\(\cos\dfrac\pi4\)</span> et <span class="arithmatex">\(\sin\dfrac\pi6\)</span>.</li>
+<li value="6"><span class="arithmatex">\(\vec u\begin{pmatrix}2\\5\end{pmatrix}\)</span> et <span class="arithmatex">\(\vec v\begin{pmatrix}3\\-1\end{pmatrix}\)</span>. Calculer <span class="arithmatex">\(\vec u\cdot\vec v\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -144,8 +146,8 @@ description: "24 questions d'automatismes de Première spécialité (géométrie
     <li value="2"><span class="arithmatex">\(\boxed{\vec n\left(\begin{smallmatrix}4\\1\end{smallmatrix}\right)}\)</span></li>
     <li value="3"><span class="arithmatex">\(\boxed{\vec u\left(\begin{smallmatrix}0\\1\end{smallmatrix}\right)}\)</span></li>
     <li value="4"><span class="arithmatex">\(\boxed{I(4;2)}\)</span></li>
-    <li value="5"><span class="arithmatex">\(\boxed{f'(x)=\dfrac{-3}{(x-2)^2}}\)</span> (retour N09)</li>
-    <li value="6"><span class="arithmatex">\(\boxed{+21\,\%}\)</span> (retour N13)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{\tfrac{\sqrt2}2}\)</span> et <span class="arithmatex">\(\boxed{\tfrac12}\)</span> (retour N16)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{1}\)</span> (retour N17)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

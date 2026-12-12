@@ -26,8 +26,8 @@ description: "24 questions d'automatismes de Première spécialité (probabilit�
 <ol class="auto-questions">
 <li value="1">On lance un dé équilibré. Donner la probabilité d'obtenir un nombre pair.</li>
 <li value="2">Tableau : on choisit une personne au hasard. Donner la probabilité que ce soit une femme sportive.</li>
-<li value="3">Donner le coefficient directeur de la droite passant par <span class="arithmatex">\(A(0\,;5)\)</span> et <span class="arithmatex">\(B(4\,;1)\)</span>.</li>
-<li value="4">Un prix baisse de <span class="arithmatex">\(15\,\%\)</span>. Donner le coefficient multiplicateur.</li>
+<li value="3">Écrire sous forme d'intervalle : <span class="arithmatex">\(-3&lt;x\leq2\)</span>.</li>
+<li value="4">Sur quel intervalle <span class="arithmatex">\(-2(x-1)(x-4)\)</span> est-il positif ou nul ?</li>
 <li value="5">Tableau : parmi les hommes, quelle est la proportion de sportifs ?</li>
 <li value="6">Un prix passe de <span class="arithmatex">\(50\)</span> € à <span class="arithmatex">\(58\)</span> €. Donner le taux d'évolution.</li>
 </ol>
@@ -37,13 +37,13 @@ description: "24 questions d'automatismes de Première spécialité (probabilit�
     <ol class="auto-corrige">
     <li value="1"><span class="arithmatex">\(\boxed{\tfrac12}\)</span> (Seconde : probabilités)</li>
     <li value="2"><span class="arithmatex">\(\boxed{0{,}24}\)</span> (tableau croisé)</li>
-    <li value="3"><span class="arithmatex">\(\boxed{-1}\)</span> (N07 : coefficient directeur)</li>
-    <li value="4"><span class="arithmatex">\(\boxed{0{,}85}\)</span> (N12 : coefficient multiplicateur)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{]-3;2]}\)</span> (N01 : intervalles)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{[1;4]}\)</span> (N06 : signe d'un trinôme)</li>
     <li value="5"><span class="arithmatex">\(\boxed{\tfrac{28}{40}=0{,}7}\)</span> (fréquence conditionnelle)</li>
     <li value="6"><span class="arithmatex">\(\boxed{+16\,\%}\)</span> (taux d'évolution)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Q2 : <span class="arithmatex">\(\frac{24}{100}\)</span>. Q4 : <span class="arithmatex">\(1-0{,}15\)</span>. Q5 : on se restreint à la ligne « Hommes ». Q6 : <span class="arithmatex">\(\frac{58-50}{50}\)</span>.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Q2 et Q5 : ne pas confondre « parmi tous » (total <span class="arithmatex">\(100\)</span>) et « parmi les hommes » (total <span class="arithmatex">\(40\)</span>).</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q2 : <span class="arithmatex">\(\frac{24}{100}\)</span>. Q4 : <span class="arithmatex">\(a=-2&lt;0\)</span> : positif entre les racines. Q5 : on se restreint à la ligne « Hommes ». Q6 : <span class="arithmatex">\(\frac{58-50}{50}\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q2 et Q5 : « parmi tous » (total <span class="arithmatex">\(100\)</span>) ou « parmi les hommes » (total <span class="arithmatex">\(40\)</span>). Q3 : crochet fermé sur <span class="arithmatex">\(2\)</span>, ouvert sur <span class="arithmatex">\(-3\)</span>.</div>
 
 ## Série B — 
 
@@ -124,8 +124,8 @@ description: "24 questions d'automatismes de Première spécialité (probabilit�
 <li value="2"><span class="arithmatex">\(P(A)=0{,}4\)</span>, <span class="arithmatex">\(P_A(B)=0{,}5\)</span>. Calculer <span class="arithmatex">\(P(A\cap B)\)</span>.</li>
 <li value="3">Sur les deux branches issues d'un même nœud, on lit <span class="arithmatex">\(B\)</span> et <span class="arithmatex">\(\overline B\)</span>. Que vaut la somme des deux probabilités ?</li>
 <li value="4">Lire <span class="arithmatex">\(P(A\cap B)\)</span> avec les mots « probabilité », « et ».</li>
-<li value="5">Convertir <span class="arithmatex">\(120^\circ\)</span> en radians.</li>
-<li value="6"><span class="arithmatex">\(\vec u\begin{pmatrix}2\\5\end{pmatrix}\)</span> et <span class="arithmatex">\(\vec v\begin{pmatrix}3\\-1\end{pmatrix}\)</span>. Calculer <span class="arithmatex">\(\vec u\cdot\vec v\)</span>.</li>
+<li value="5"><span class="arithmatex">\(f(x)=\sqrt x\)</span>. Calculer <span class="arithmatex">\(f'(4)\)</span>.</li>
+<li value="6">Donner l'équation réduite de la droite passant par <span class="arithmatex">\(A(0\,;3)\)</span> et <span class="arithmatex">\(B(2\,;7)\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -140,8 +140,8 @@ description: "24 questions d'automatismes de Première spécialité (probabilit�
     <li value="2"><span class="arithmatex">\(\boxed{0{,}2}\)</span></li>
     <li value="3"><span class="arithmatex">\(\boxed{1}\)</span></li>
     <li value="4">La probabilité que <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span> se réalisent.</li>
-    <li value="5"><span class="arithmatex">\(\boxed{\tfrac{2\pi}3}\)</span> (retour N16)</li>
-    <li value="6"><span class="arithmatex">\(\boxed{1}\)</span> (retour N17)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{\tfrac14}\)</span> (retour N09 : <span class="arithmatex">\(f'(x)=\tfrac1{2\sqrt x}\)</span>)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{y=2x+3}\)</span> (retour N15)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

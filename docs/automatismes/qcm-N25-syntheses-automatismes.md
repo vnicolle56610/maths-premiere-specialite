@@ -57,24 +57,24 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "A",
    "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Le point <span class=\"arithmatex\">\\(A(2\\,;5)\\)<\/span> appartient-il à la droite d'équation <span class=\"arithmatex\">\\(y=3x-1\\)<\/span> ?",
+   "enonce": "<span class=\"arithmatex\">\\(\\vec u(2\\,;-3)\\)<\/span> et <span class=\"arithmatex\">\\(\\vec v(6\\,;4)\\)<\/span> sont-ils orthogonaux ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\text{oui}}\\)<\/span> : <span class=\"arithmatex\">\\(3\\times2-1=5\\)<\/span> (N15 : point sur une droite)",
-   "methode": "Q3 : <span class=\"arithmatex\">\\(2x-3y+c=0\\)<\/span> puis <span class=\"arithmatex\">\\(c=-2+3\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(e^{kt}\\)<\/span> a le sens de <span class=\"arithmatex\">\\(k\\)<\/span> (ici <span class=\"arithmatex\">\\(k&lt;0\\)<\/span>). Q6 : <span class=\"arithmatex\">\\(\\frac{0{,}3}{0{,}4}\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\text{oui}}\\)<\/span> : <span class=\"arithmatex\">\\(12-12=0\\)<\/span> (N17 : orthogonalité)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\(9+16-2\\times3\\times4\\times\\frac12\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(2x-3y+c=0\\)<\/span> puis <span class=\"arithmatex\">\\(c=-2+3\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(e^{kt}\\)<\/span> a le sens de <span class=\"arithmatex\">\\(k\\)<\/span> (ici <span class=\"arithmatex\">\\(k&lt;0\\)<\/span>). Q6 : <span class=\"arithmatex\">\\(\\frac{0{,}3}{0{,}4}\\)<\/span>."
   },
   {
    "id": "N25-A2",
    "serie": "A",
    "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Développer <span class=\"arithmatex\">\\(\\|\\vec u+\\vec v\\|^2\\)<\/span> à l'aide de <span class=\"arithmatex\">\\(\\|\\vec u\\|^2\\)<\/span>, <span class=\"arithmatex\">\\(\\|\\vec v\\|^2\\)<\/span> et <span class=\"arithmatex\">\\(\\vec u\\cdot\\vec v\\)<\/span>.",
+   "enonce": "Dans <span class=\"arithmatex\">\\(ABC\\)<\/span>, <span class=\"arithmatex\">\\(AB=3\\)<\/span>, <span class=\"arithmatex\">\\(AC=4\\)<\/span> et <span class=\"arithmatex\">\\(\\widehat A=60^\\circ\\)<\/span>. Calculer <span class=\"arithmatex\">\\(BC^2\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\|\\vec u\\|^2+2\\,\\vec u\\cdot\\vec v+\\|\\vec v\\|^2}\\)<\/span> (N18 : carré scalaire)",
-   "methode": "Q3 : <span class=\"arithmatex\">\\(2x-3y+c=0\\)<\/span> puis <span class=\"arithmatex\">\\(c=-2+3\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(e^{kt}\\)<\/span> a le sens de <span class=\"arithmatex\">\\(k\\)<\/span> (ici <span class=\"arithmatex\">\\(k&lt;0\\)<\/span>). Q6 : <span class=\"arithmatex\">\\(\\frac{0{,}3}{0{,}4}\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{BC^2=13}\\)<\/span> (N18 : Al-Kashi)",
+   "methode": "Q2 : <span class=\"arithmatex\">\\(9+16-2\\times3\\times4\\times\\frac12\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(2x-3y+c=0\\)<\/span> puis <span class=\"arithmatex\">\\(c=-2+3\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(e^{kt}\\)<\/span> a le sens de <span class=\"arithmatex\">\\(k\\)<\/span> (ici <span class=\"arithmatex\">\\(k&lt;0\\)<\/span>). Q6 : <span class=\"arithmatex\">\\(\\frac{0{,}3}{0{,}4}\\)<\/span>."
   },
   {
    "id": "N25-A3",
@@ -86,7 +86,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{2x-3y+1=0}\\)<\/span> (N19 : vecteur normal)",
-   "methode": "Q3 : <span class=\"arithmatex\">\\(2x-3y+c=0\\)<\/span> puis <span class=\"arithmatex\">\\(c=-2+3\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(e^{kt}\\)<\/span> a le sens de <span class=\"arithmatex\">\\(k\\)<\/span> (ici <span class=\"arithmatex\">\\(k&lt;0\\)<\/span>). Q6 : <span class=\"arithmatex\">\\(\\frac{0{,}3}{0{,}4}\\)<\/span>."
+   "methode": "Q2 : <span class=\"arithmatex\">\\(9+16-2\\times3\\times4\\times\\frac12\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(2x-3y+c=0\\)<\/span> puis <span class=\"arithmatex\">\\(c=-2+3\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(e^{kt}\\)<\/span> a le sens de <span class=\"arithmatex\">\\(k\\)<\/span> (ici <span class=\"arithmatex\">\\(k&lt;0\\)<\/span>). Q6 : <span class=\"arithmatex\">\\(\\frac{0{,}3}{0{,}4}\\)<\/span>."
   },
   {
    "id": "N25-A4",
@@ -98,7 +98,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{e^{x}}\\)<\/span> (N20 : règles sur <span class=\"arithmatex\">\\(e^x\\)<\/span>)",
-   "methode": "Q3 : <span class=\"arithmatex\">\\(2x-3y+c=0\\)<\/span> puis <span class=\"arithmatex\">\\(c=-2+3\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(e^{kt}\\)<\/span> a le sens de <span class=\"arithmatex\">\\(k\\)<\/span> (ici <span class=\"arithmatex\">\\(k&lt;0\\)<\/span>). Q6 : <span class=\"arithmatex\">\\(\\frac{0{,}3}{0{,}4}\\)<\/span>."
+   "methode": "Q2 : <span class=\"arithmatex\">\\(9+16-2\\times3\\times4\\times\\frac12\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(2x-3y+c=0\\)<\/span> puis <span class=\"arithmatex\">\\(c=-2+3\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(e^{kt}\\)<\/span> a le sens de <span class=\"arithmatex\">\\(k\\)<\/span> (ici <span class=\"arithmatex\">\\(k&lt;0\\)<\/span>). Q6 : <span class=\"arithmatex\">\\(\\frac{0{,}3}{0{,}4}\\)<\/span>."
   },
   {
    "id": "N25-A5",
@@ -110,7 +110,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\text{strictement décroissante}}\\)<\/span> (N21 : <span class=\"arithmatex\">\\(e^{kt}\\)<\/span>)",
-   "methode": "Q3 : <span class=\"arithmatex\">\\(2x-3y+c=0\\)<\/span> puis <span class=\"arithmatex\">\\(c=-2+3\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(e^{kt}\\)<\/span> a le sens de <span class=\"arithmatex\">\\(k\\)<\/span> (ici <span class=\"arithmatex\">\\(k&lt;0\\)<\/span>). Q6 : <span class=\"arithmatex\">\\(\\frac{0{,}3}{0{,}4}\\)<\/span>."
+   "methode": "Q2 : <span class=\"arithmatex\">\\(9+16-2\\times3\\times4\\times\\frac12\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(2x-3y+c=0\\)<\/span> puis <span class=\"arithmatex\">\\(c=-2+3\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(e^{kt}\\)<\/span> a le sens de <span class=\"arithmatex\">\\(k\\)<\/span> (ici <span class=\"arithmatex\">\\(k&lt;0\\)<\/span>). Q6 : <span class=\"arithmatex\">\\(\\frac{0{,}3}{0{,}4}\\)<\/span>."
   },
   {
    "id": "N25-A6",
@@ -122,7 +122,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{0{,}75}\\)<\/span> (N22 : <span class=\"arithmatex\">\\(P_A(B)\\)<\/span>)",
-   "methode": "Q3 : <span class=\"arithmatex\">\\(2x-3y+c=0\\)<\/span> puis <span class=\"arithmatex\">\\(c=-2+3\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(e^{kt}\\)<\/span> a le sens de <span class=\"arithmatex\">\\(k\\)<\/span> (ici <span class=\"arithmatex\">\\(k&lt;0\\)<\/span>). Q6 : <span class=\"arithmatex\">\\(\\frac{0{,}3}{0{,}4}\\)<\/span>."
+   "methode": "Q2 : <span class=\"arithmatex\">\\(9+16-2\\times3\\times4\\times\\frac12\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(2x-3y+c=0\\)<\/span> puis <span class=\"arithmatex\">\\(c=-2+3\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(e^{kt}\\)<\/span> a le sens de <span class=\"arithmatex\">\\(k\\)<\/span> (ici <span class=\"arithmatex\">\\(k&lt;0\\)<\/span>). Q6 : <span class=\"arithmatex\">\\(\\frac{0{,}3}{0{,}4}\\)<\/span>."
   },
   {
    "id": "N25-B1",

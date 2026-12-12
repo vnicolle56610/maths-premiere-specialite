@@ -26,8 +26,8 @@ description: "24 questions d'automatismes de Première spécialité (indépendan
 <ol class="auto-questions">
 <li value="1"><span class="arithmatex">\(P(A)=0{,}4\)</span> et <span class="arithmatex">\(P_A(B)=0{,}5\)</span>. Calculer <span class="arithmatex">\(P(A\cap B)\)</span>.</li>
 <li value="2"><span class="arithmatex">\(P(A)=0{,}6\)</span>, <span class="arithmatex">\(P(B)=0{,}5\)</span> et <span class="arithmatex">\(P(A\cap B)=0{,}3\)</span>. <span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span> sont-ils indépendants ?</li>
-<li value="3">Factoriser <span class="arithmatex">\(4x^2-25\)</span>.</li>
-<li value="4"><span class="arithmatex">\(f(2)=3\)</span> et <span class="arithmatex">\(f'(2)=-1\)</span>. Donner l'équation de la tangente en <span class="arithmatex">\(2\)</span>.</li>
+<li value="3"><span class="arithmatex">\(A(-1\,;3)\)</span> et <span class="arithmatex">\(B(2\,;-4)\)</span>. Donner les coordonnées de <span class="arithmatex">\(\overrightarrow{AB}\)</span>.</li>
+<li value="4"><span class="arithmatex">\(g(x)=2(x-3)^2+1\)</span>. Donner les coordonnées du sommet de la parabole.</li>
 <li value="5">Factoriser <span class="arithmatex">\(6x^2-9x\)</span>.</li>
 <li value="6">Figure 1 : résoudre graphiquement <span class="arithmatex">\(f(x)&gt;0\)</span>.</li>
 </ol>
@@ -37,13 +37,13 @@ description: "24 questions d'automatismes de Première spécialité (indépendan
     <ol class="auto-corrige">
     <li value="1"><span class="arithmatex">\(\boxed{0{,}2}\)</span> (N22 : arbres pondérés)</li>
     <li value="2"><span class="arithmatex">\(\boxed{\text{oui}}\)</span> : <span class="arithmatex">\(0{,}6\times0{,}5=0{,}3\)</span> (N22 : indépendance)</li>
-    <li value="3"><span class="arithmatex">\(\boxed{(2x-5)(2x+5)}\)</span> (N02 : différence de carrés)</li>
-    <li value="4"><span class="arithmatex">\(\boxed{y=-x+5}\)</span> (N08 : tangente)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{(3\,;-7)}\)</span> (N04 : coordonnées de <span class="arithmatex">\(\overrightarrow{AB}\)</span>)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{S(3\,;1)}\)</span> (N05 : forme canonique)</li>
     <li value="5"><span class="arithmatex">\(\boxed{3x(2x-3)}\)</span> (factorisation)</li>
     <li value="6"><span class="arithmatex">\(\boxed{]1;3[}\)</span> (signe lu sur la courbe)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(P(A)\times P_A(B)\)</span>. Q3 : <span class="arithmatex">\(a^2-b^2=(a-b)(a+b)\)</span> avec <span class="arithmatex">\(a=2x\)</span>, <span class="arithmatex">\(b=5\)</span>. Q4 : <span class="arithmatex">\(y=f(2)+f'(2)(x-2)\)</span>.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : <span class="arithmatex">\(4x^2=(2x)^2\)</span>. Q6 : les bornes <span class="arithmatex">\(1\)</span> et <span class="arithmatex">\(3\)</span> sont exclues.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(P(A)\times P_A(B)\)</span>. Q2 : comparer <span class="arithmatex">\(P(A)\times P(B)\)</span> et <span class="arithmatex">\(P(A\cap B)\)</span>. Q4 : <span class="arithmatex">\(a(x-\alpha)^2+\beta\)</span> a pour sommet <span class="arithmatex">\((\alpha\,;\beta)\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : extrémité moins origine. Q6 : les bornes <span class="arithmatex">\(1\)</span> et <span class="arithmatex">\(3\)</span> sont exclues.</div>
 
 ## Série B — 
 
@@ -124,8 +124,8 @@ description: "24 questions d'automatismes de Première spécialité (indépendan
 <li value="2"><span class="arithmatex">\(P(A)&gt;0\)</span> et <span class="arithmatex">\(P_A(B)=P(B)\)</span>. Que conclure sur <span class="arithmatex">\(A,B\)</span> ?</li>
 <li value="3">Sur un arbre pondéré, quelle opération donne la probabilité d'un chemin ?</li>
 <li value="4">Deux événements incompatibles de probabilités non nulles peuvent-ils être indépendants ?</li>
-<li value="5">Calculer <span class="arithmatex">\(1+2+3+\dots+20\)</span>.</li>
-<li value="6"><span class="arithmatex">\(\vec u(2\,;-3)\)</span> et <span class="arithmatex">\(\vec v(3\,;2)\)</span> sont-ils orthogonaux ?</li>
+<li value="5"><span class="arithmatex">\(f(x)=\dfrac{x+1}{x-2}\)</span>. Donner <span class="arithmatex">\(f'(x)\)</span>.</li>
+<li value="6"><span class="arithmatex">\((u_n)\)</span> est arithmétique de premier terme <span class="arithmatex">\(u_0=1\)</span> et de raison <span class="arithmatex">\(4\)</span>. Donner <span class="arithmatex">\(u_n\)</span> en fonction de <span class="arithmatex">\(n\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -140,8 +140,8 @@ description: "24 questions d'automatismes de Première spécialité (indépendan
     <li value="2">Ils sont indépendants.</li>
     <li value="3">Le produit des probabilités des branches.</li>
     <li value="4">Non.</li>
-    <li value="5"><span class="arithmatex">\(\boxed{210}\)</span> (retour N13)</li>
-    <li value="6"><span class="arithmatex">\(\boxed{\text{oui}}\)</span> (retour N17 : <span class="arithmatex">\(6-6=0\)</span>)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{f'(x)=\dfrac{-3}{(x-2)^2}}\)</span> (retour N09)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{u_n=1+4n}\)</span> (retour N12)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

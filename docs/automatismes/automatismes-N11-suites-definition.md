@@ -21,9 +21,9 @@ description: "24 questions d'automatismes de Première spécialité (suites : d�
 **Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
-<div class="auto-figure"><img src="../figures/N11-suites-definition-12c4ed31e4.svg" alt="Figure de la série A" width="373"></div>
+<div class="auto-figure"><img src="../figures/N11-suites-definition-7198970ab6.svg" alt="Figure de la série A" width="373"></div>
 
-<div class="auto-figure"><img src="../figures/N11-suites-definition-dbc20ff6ec.svg" alt="Figure de la série A" width="378"></div>
+<div class="auto-figure"><img src="../figures/N11-suites-definition-b16446e971.svg" alt="Figure de la série A" width="378"></div>
 
 <ol class="auto-questions">
 <li value="1">Soit <span class="arithmatex">\(f(x)=2x^2-3x\)</span>. Calculer <span class="arithmatex">\(f(-2)\)</span>.</li>

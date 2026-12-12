@@ -24,8 +24,8 @@ description: "24 questions d'automatismes de Première spécialité (algorithmiq
 <ol class="auto-questions">
 <li value="1"><span class="arithmatex">\(u_0=3\)</span> et <span class="arithmatex">\(u_{n+1}=3u_n-4\)</span>. Calculer <span class="arithmatex">\(u_2\)</span>.</li>
 <li value="2">Calculer <span class="arithmatex">\(1+2+3+\dots+10\)</span>.</li>
-<li value="3"><span class="arithmatex">\(A(1\,;-2)\)</span> et <span class="arithmatex">\(B(4\,;2)\)</span>. Calculer la distance <span class="arithmatex">\(AB\)</span>.</li>
-<li value="4">Développer <span class="arithmatex">\(2(x-1)^2-3\)</span>.</li>
+<li value="3">Développer <span class="arithmatex">\((3x-2)^2\)</span>.</li>
+<li value="4"><span class="arithmatex">\(f(x)=x^2+1\)</span>. Donner le taux de variation de <span class="arithmatex">\(f\)</span> entre <span class="arithmatex">\(1\)</span> et <span class="arithmatex">\(3\)</span>.</li>
 <li value="5">Calculer la moyenne de la série <span class="arithmatex">\(8\,;12\,;15\,;9\,;11\)</span>.</li>
 <li value="6">On lance un dé équilibré à six faces. Donner la probabilité d'obtenir un multiple de <span class="arithmatex">\(3\)</span>.</li>
 </ol>
@@ -39,13 +39,13 @@ description: "24 questions d'automatismes de Première spécialité (algorithmiq
     <ol class="auto-corrige">
     <li value="1"><span class="arithmatex">\(\boxed{11}\)</span> (N11 : récurrence)</li>
     <li value="2"><span class="arithmatex">\(\boxed{55}\)</span> (N13 : sommes)</li>
-    <li value="3"><span class="arithmatex">\(\boxed{5}\)</span> (N04 : distance)</li>
-    <li value="4"><span class="arithmatex">\(\boxed{2x^2-4x-1}\)</span> (N05 : forme canonique)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{9x^2-12x+4}\)</span> (N02 : identité remarquable)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{4}\)</span> (N07 : taux de variation)</li>
     <li value="5"><span class="arithmatex">\(\boxed{11}\)</span> (statistiques)</li>
     <li value="6"><span class="arithmatex">\(\boxed{\tfrac13}\)</span> (probabilités)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(u_1=5\)</span>, <span class="arithmatex">\(u_2=11\)</span>. Q2 : <span class="arithmatex">\(\frac{10\times11}{2}\)</span>. Q3 : <span class="arithmatex">\(\sqrt{3^2+4^2}\)</span>. Q6 : <span class="arithmatex">\(3\)</span> et <span class="arithmatex">\(6\)</span> sur <span class="arithmatex">\(6\)</span> issues.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : <span class="arithmatex">\(AB=\)</span><wbr><span class="arithmatex">\(\sqrt{(x_B-x_A)^2+(y_B-y_A)^2}\)</span>, sans oublier la racine.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(u_1=5\)</span>, <span class="arithmatex">\(u_2=11\)</span>. Q2 : <span class="arithmatex">\(\frac{10\times11}{2}\)</span>. Q4 : <span class="arithmatex">\(\frac{10-2}{3-1}\)</span>. Q6 : <span class="arithmatex">\(3\)</span> et <span class="arithmatex">\(6\)</span> sur <span class="arithmatex">\(6\)</span> issues.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : <span class="arithmatex">\((a-b)^2=a^2-2ab+b^2\)</span> : ne pas oublier le double produit <span class="arithmatex">\(-12x\)</span>.</div>
 
 ## Série B — Boucles et répétitions
 
@@ -130,8 +130,8 @@ description: "24 questions d'automatismes de Première spécialité (algorithmiq
 <li value="2">Donner les entiers parcourus par <code>range(3)</code>.</li>
 <li value="3">Partant de <span class="arithmatex">\(u=2\)</span>, on effectue trois fois <span class="arithmatex">\(u\leftarrow3u\)</span>. Donner la valeur finale.</li>
 <li value="4"><span class="arithmatex">\(u_0=10\)</span> et <span class="arithmatex">\(u_{n+1}=2u_n\)</span>. Donner le premier rang <span class="arithmatex">\(n\)</span> tel que <span class="arithmatex">\(u_n\geq50\)</span>.</li>
-<li value="5"><span class="arithmatex">\(f(x)=x^2\)</span>. Donner l'équation de la tangente à la courbe de <span class="arithmatex">\(f\)</span> en <span class="arithmatex">\(3\)</span>.</li>
-<li value="6"><span class="arithmatex">\(u_n=2n^2-3\)</span>. Calculer <span class="arithmatex">\(u_3\)</span>.</li>
+<li value="5"><span class="arithmatex">\(u_0=2\)</span> et <span class="arithmatex">\(u_{n+1}=u_n^2-1\)</span>. Calculer <span class="arithmatex">\(u_2\)</span>.</li>
+<li value="6">Donner <span class="arithmatex">\(\cos\dfrac\pi3\)</span> et <span class="arithmatex">\(\sin\dfrac\pi3\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -146,8 +146,8 @@ description: "24 questions d'automatismes de Première spécialité (algorithmiq
     <li value="2"><span class="arithmatex">\(\boxed{0;1;2}\)</span></li>
     <li value="3"><span class="arithmatex">\(\boxed{54}\)</span></li>
     <li value="4"><span class="arithmatex">\(\boxed{n=3}\)</span></li>
-    <li value="5"><span class="arithmatex">\(\boxed{y=6x-9}\)</span> (retour N08)</li>
-    <li value="6"><span class="arithmatex">\(\boxed{u_3=15}\)</span> (retour N11)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{u_2=8}\)</span> (retour N11 : <span class="arithmatex">\(u_1=3\)</span>)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{\tfrac12}\)</span> et <span class="arithmatex">\(\boxed{\tfrac{\sqrt3}2}\)</span> (retour N16)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

@@ -21,13 +21,15 @@ description: "24 questions d'automatismes de Première spécialité (produit sca
 **Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite. Tableau 3pt
 </div>
 
+<div class="auto-figure"><img src="../figures/N17-produit-scalaire-i-80da57a76b.svg" alt="Figure de la série A" width="356"></div>
+
 <div class="auto-figure"><table class="auto-tableau"><tr><th></th><th>Satisfait</th><th>Insatisfait</th></tr><tr><th>Abonné</th><td><span class="arithmatex">\(30\)</span></td><td><span class="arithmatex">\(10\)</span></td></tr><tr><th>Non abonné</th><td><span class="arithmatex">\(20\)</span></td><td><span class="arithmatex">\(40\)</span></td></tr><tr><th></th></tr></table></div>
 
 <ol class="auto-questions">
 <li value="1"><span class="arithmatex">\(A(1\,;2)\)</span> et <span class="arithmatex">\(B(4\,;-2)\)</span>. Donner les coordonnées de <span class="arithmatex">\(\overrightarrow{AB}\)</span>.</li>
 <li value="2">Donner <span class="arithmatex">\(\cos\dfrac\pi6\)</span> et <span class="arithmatex">\(\sin\dfrac\pi6\)</span>.</li>
-<li value="3">Développer <span class="arithmatex">\((3x-2)^2\)</span>.</li>
-<li value="4"><span class="arithmatex">\(f(x)=x^2+1\)</span>. Donner le taux de variation de <span class="arithmatex">\(f\)</span> entre <span class="arithmatex">\(1\)</span> et <span class="arithmatex">\(3\)</span>.</li>
+<li value="3">Figure 1 : lire <span class="arithmatex">\(f(-2)\)</span> et l'antécédent de <span class="arithmatex">\(-2\)</span>.</li>
+<li value="4">La tangente à <span class="arithmatex">\(\mathscr{C}_g\)</span> en <span class="arithmatex">\(x=2\)</span> passe par <span class="arithmatex">\((2\,;5)\)</span> et <span class="arithmatex">\((4\,;9)\)</span>. Donner <span class="arithmatex">\(g'(2)\)</span>.</li>
 <li value="5">Tableau : un client est choisi au hasard. Donner <span class="arithmatex">\(P(\text{abonné}\cap\text{satisfait})\)</span> et la probabilité d'être satisfait sachant qu'il est abonné.</li>
 <li value="6">Une hausse de <span class="arithmatex">\(10\,\%\)</span> est suivie d'une baisse de <span class="arithmatex">\(10\,\%\)</span>. Donner le taux d'évolution global.</li>
 </ol>
@@ -37,13 +39,13 @@ description: "24 questions d'automatismes de Première spécialité (produit sca
     <ol class="auto-corrige">
     <li value="1"><span class="arithmatex">\(\boxed{(3\,;-4)}\)</span> (N04 : coordonnées de vecteurs)</li>
     <li value="2"><span class="arithmatex">\(\boxed{\tfrac{\sqrt3}2}\)</span> et <span class="arithmatex">\(\boxed{\tfrac12}\)</span> (N16 : angles remarquables)</li>
-    <li value="3"><span class="arithmatex">\(\boxed{9x^2-12x+4}\)</span> (N02 : identité remarquable)</li>
-    <li value="4"><span class="arithmatex">\(\boxed{4}\)</span> (N07 : taux de variation)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{f(-2)=5}\)</span> ; antécédent de <span class="arithmatex">\(-2\)</span> : <span class="arithmatex">\(\boxed{3}\)</span> (N03 : image et antécédent)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{2}\)</span> (N08 : pente de la tangente)</li>
     <li value="5"><span class="arithmatex">\(\boxed{0{,}3}\)</span> et <span class="arithmatex">\(\boxed{\tfrac34}\)</span> (probabilités)</li>
     <li value="6"><span class="arithmatex">\(\boxed{-1\,\%}\)</span> (évolutions successives)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Q3 : <span class="arithmatex">\((a-b)^2=a^2-2ab+b^2\)</span>. Q4 : <span class="arithmatex">\(\frac{10-2}{3-1}\)</span>. Q5 : <span class="arithmatex">\(\frac{30}{100}\)</span> puis <span class="arithmatex">\(\frac{30}{40}\)</span>. Q6 : <span class="arithmatex">\(1{,}1\times0{,}9=0{,}99\)</span>.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : double produit <span class="arithmatex">\(-12x\)</span>. Q6 : les taux ne s'additionnent pas.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q4 : <span class="arithmatex">\(\frac{9-5}{4-2}\)</span>. Q5 : <span class="arithmatex">\(\frac{30}{100}\)</span> puis <span class="arithmatex">\(\frac{30}{40}\)</span>. Q6 : <span class="arithmatex">\(1{,}1\times0{,}9=0{,}99\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : image = ordonnée ; antécédent = valeur de <span class="arithmatex">\(x\)</span>. Q6 : les taux ne s'additionnent pas.</div>
 
 ## Série B — Normes, angles et projection
 
@@ -128,8 +130,8 @@ description: "24 questions d'automatismes de Première spécialité (produit sca
 <li value="2"><span class="arithmatex">\(\vec u\cdot\vec v=0\)</span>. Quelle relation lie ces deux vecteurs ?</li>
 <li value="3">Exprimer <span class="arithmatex">\(\vec u\cdot\vec u\)</span> à l'aide de <span class="arithmatex">\(\|\vec u\|\)</span>.</li>
 <li value="4">Deux vecteurs forment un angle <span class="arithmatex">\(\theta\in]0;\pi[\)</span> et leur produit scalaire est négatif. Qualifier cet angle.</li>
-<li value="5"><span class="arithmatex">\(u_0=1\)</span> et <span class="arithmatex">\(u_{n+1}=2u_n+1\)</span>. Calculer <span class="arithmatex">\(u_3\)</span>.</li>
-<li value="6"><span class="arithmatex">\(x\leftarrow1\)</span>. Répéter <span class="arithmatex">\(3\)</span> fois : <span class="arithmatex">\(x\leftarrow2x\)</span>. Valeur finale de <span class="arithmatex">\(x\)</span> ?</li>
+<li value="5">Donner un vecteur directeur de la droite d'équation <span class="arithmatex">\(2x-3y+1=0\)</span>.</li>
+<li value="6">Sur un arbre pondéré, <span class="arithmatex">\(P(A)=0{,}5\)</span> et <span class="arithmatex">\(P(A\cap B)=0{,}2\)</span>. Donner <span class="arithmatex">\(P_A(B)\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -144,8 +146,8 @@ description: "24 questions d'automatismes de Première spécialité (produit sca
     <li value="2">Ils sont orthogonaux.</li>
     <li value="3"><span class="arithmatex">\(\boxed{\|\vec u\|^2}\)</span></li>
     <li value="4">Obtus.</li>
-    <li value="5"><span class="arithmatex">\(\boxed{15}\)</span> (retour N11 : <span class="arithmatex">\(3\)</span>, <span class="arithmatex">\(7\)</span>, <span class="arithmatex">\(15\)</span>)</li>
-    <li value="6"><span class="arithmatex">\(\boxed{8}\)</span> (retour N14)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{\vec u(3\,;2)}\)</span> (retour N15)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{0{,}4}\)</span> (retour N22 : <span class="arithmatex">\(\tfrac{0{,}2}{0{,}5}\)</span>)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

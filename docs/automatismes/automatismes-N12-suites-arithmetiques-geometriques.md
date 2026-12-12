@@ -18,17 +18,19 @@ description: "24 questions d'automatismes de Première spécialité (suites arit
 <p class="auto-meta">⏱ 6 min · Calculatrice interdite</p>
 
 <div class="auto-consigne" markdown>
-**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite. Tableau 3pt
+**Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite. Tableau de variations de <span class="arithmatex">\(f\)</span> 3pt Tableau croisé 3pt
 </div>
+
+<div class="auto-figure"><table class="auto-tableau"><tr><th><span class="arithmatex">\(x\)</span></th><th><span class="arithmatex">\(0\)</span></th><th></th><th><span class="arithmatex">\(2\)</span></th><th></th><th><span class="arithmatex">\(6\)</span></th></tr><tr><th><span class="arithmatex">\(f(x)\)</span></th><td><span class="arithmatex">\(1\)</span></td><td><span class="arithmatex">\(\nearrow\)</span></td><td><span class="arithmatex">\(5\)</span></td><td><span class="arithmatex">\(\searrow\)</span></td><td><span class="arithmatex">\(-1\)</span></td></tr><tr><th></th></tr></table></div>
 
 <div class="auto-figure"><table class="auto-tableau"><tr><th></th><th>Demi-pens.</th><th>Externe</th></tr><tr><th>Filles</th><td><span class="arithmatex">\(30\)</span></td><td><span class="arithmatex">\(20\)</span></td></tr><tr><th>Garçons</th><td><span class="arithmatex">\(15\)</span></td><td><span class="arithmatex">\(35\)</span></td></tr><tr><th></th></tr></table></div>
 
 <ol class="auto-questions">
 <li value="1"><span class="arithmatex">\(u_0=3\)</span> et <span class="arithmatex">\(u_{n+1}=2u_n-1\)</span>. Calculer <span class="arithmatex">\(u_2\)</span>.</li>
 <li value="2">Une hausse de <span class="arithmatex">\(8\,\%\)</span> correspond à quel coefficient multiplicateur ?</li>
-<li value="3">Résoudre <span class="arithmatex">\(-3x+7\geq1\)</span>.</li>
-<li value="4">Sur quel intervalle <span class="arithmatex">\((x-2)(5-x)\)</span> est-il positif ou nul ?</li>
-<li value="5">Tableau : parmi les garçons, quelle proportion est demi-pensionnaire ?</li>
+<li value="3">Tableau de variations : donner le meilleur encadrement de <span class="arithmatex">\(f(x)\)</span> pour <span class="arithmatex">\(x\in[0\,;6]\)</span>.</li>
+<li value="4"><span class="arithmatex">\(A(1\,;5)\)</span> et <span class="arithmatex">\(B(4\,;-1)\)</span>. Donner le coefficient directeur de <span class="arithmatex">\((AB)\)</span>.</li>
+<li value="5">Tableau croisé : parmi les garçons, quelle proportion est demi-pensionnaire ?</li>
 <li value="6">Un effectif de <span class="arithmatex">\(800\)</span> augmente de <span class="arithmatex">\(5\,\%\)</span>. Donner l'effectif final.</li>
 </ol>
 
@@ -37,13 +39,13 @@ description: "24 questions d'automatismes de Première spécialité (suites arit
     <ol class="auto-corrige">
     <li value="1"><span class="arithmatex">\(\boxed{u_2=9}\)</span> (N11 : calcul de termes)</li>
     <li value="2"><span class="arithmatex">\(\boxed{1{,}08}\)</span> (évolutions)</li>
-    <li value="3"><span class="arithmatex">\(\boxed{x\leq2}\)</span> (N02 : inéquation)</li>
-    <li value="4"><span class="arithmatex">\(\boxed{[2;5]}\)</span> (N06 : signe d'un produit)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{-1\leq f(x)\leq5}\)</span> (N03 : encadrement)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{-2}\)</span> (N07 : coefficient directeur)</li>
     <li value="5"><span class="arithmatex">\(\boxed{\tfrac{15}{50}=0{,}3}\)</span> (fréquence conditionnelle)</li>
     <li value="6"><span class="arithmatex">\(\boxed{840}\)</span> (valeur finale)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(u_1=5\)</span> puis <span class="arithmatex">\(u_2=2\times5-1\)</span>. Q3 : <span class="arithmatex">\(-3x\geq-6\)</span>, on divise par <span class="arithmatex">\(-3\)</span>. Q5 : on se restreint à la ligne « Garçons ».</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : diviser par un négatif change le sens de l'inégalité. Q4 : <span class="arithmatex">\(5-x\)</span> change de signe en <span class="arithmatex">\(5\)</span>.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(u_1=5\)</span> puis <span class="arithmatex">\(u_2=2\times5-1\)</span>. Q3 : minimum <span class="arithmatex">\(-1\)</span> en <span class="arithmatex">\(6\)</span>, maximum <span class="arithmatex">\(5\)</span> en <span class="arithmatex">\(2\)</span>. Q4 : <span class="arithmatex">\(\frac{-1-5}{4-1}\)</span>. Q5 : ligne « Garçons ».</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : l'encadrement utilise le minimum et le maximum, pas les valeurs aux bornes.</div>
 
 ## Série B — Suites arithmétiques
 
@@ -128,8 +130,8 @@ description: "24 questions d'automatismes de Première spécialité (suites arit
 <li value="2"><span class="arithmatex">\(v_n=4\times3^n\)</span>. Donner sa raison géométrique.</li>
 <li value="3">Une suite arithmétique vérifie <span class="arithmatex">\(u_0=2\)</span> et <span class="arithmatex">\(r=5\)</span>. Calculer <span class="arithmatex">\(u_3\)</span>.</li>
 <li value="4">Une suite géométrique vérifie <span class="arithmatex">\(v_0=2\)</span> et <span class="arithmatex">\(q=5\)</span>. Calculer <span class="arithmatex">\(v_3\)</span>.</li>
-<li value="5"><span class="arithmatex">\(f(x)=x^3-4x^2+5x-1\)</span>. Donner <span class="arithmatex">\(f'(x)\)</span>.</li>
-<li value="6"><span class="arithmatex">\(f(x)=x^2-6x+1\)</span>. Pour quelle valeur de <span class="arithmatex">\(x\)</span> <span class="arithmatex">\(f\)</span> admet-elle un minimum ?</li>
+<li value="5"><span class="arithmatex">\(f'(x)=-3x+6\)</span>. Donner l'intervalle où <span class="arithmatex">\(f\)</span> est croissante.</li>
+<li value="6"><span class="arithmatex">\(g(x)=(2x+1)(x-3)\)</span>. Donner <span class="arithmatex">\(g'(x)\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -144,8 +146,8 @@ description: "24 questions d'automatismes de Première spécialité (suites arit
     <li value="2"><span class="arithmatex">\(\boxed{q=3}\)</span></li>
     <li value="3"><span class="arithmatex">\(\boxed{u_3=17}\)</span></li>
     <li value="4"><span class="arithmatex">\(\boxed{v_3=250}\)</span></li>
-    <li value="5"><span class="arithmatex">\(\boxed{f'(x)=3x^2-8x+5}\)</span> (retour N09)</li>
-    <li value="6"><span class="arithmatex">\(\boxed{x=3}\)</span> (retour N10 : <span class="arithmatex">\(f'(x)=2x-6\)</span>)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{]-\infty;2]}\)</span> (retour N10)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{g'(x)=4x-5}\)</span> (retour N09)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

@@ -62,7 +62,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\text{oui}}\\)<\/span> (N04 : colinéarité)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(\\vec u=-3\\vec v\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(a&lt;0\\)<\/span>, donc positif entre les racines. Q5 : <span class=\"arithmatex\">\\(150\\div1{,}25\\)<\/span>."
+   "methode": "Q1 : <span class=\"arithmatex\">\\(\\vec u=-3\\vec v\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(-4x\\geq8\\)<\/span>, on divise par <span class=\"arithmatex\">\\(-4\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(150\\div1{,}25\\)<\/span>."
   },
   {
    "id": "N15-A2",
@@ -74,31 +74,31 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{2}\\)<\/span> (N07 : coefficient directeur)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(\\vec u=-3\\vec v\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(a&lt;0\\)<\/span>, donc positif entre les racines. Q5 : <span class=\"arithmatex\">\\(150\\div1{,}25\\)<\/span>."
+   "methode": "Q1 : <span class=\"arithmatex\">\\(\\vec u=-3\\vec v\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(-4x\\geq8\\)<\/span>, on divise par <span class=\"arithmatex\">\\(-4\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(150\\div1{,}25\\)<\/span>."
   },
   {
    "id": "N15-A3",
    "serie": "A",
    "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Écrire sous forme d'intervalle : <span class=\"arithmatex\">\\(-3&lt;x\\leq2\\)<\/span>.",
+   "enonce": "Résoudre <span class=\"arithmatex\">\\(1-4x\\geq9\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{]-3;2]}\\)<\/span> (N01 : intervalles)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(\\vec u=-3\\vec v\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(a&lt;0\\)<\/span>, donc positif entre les racines. Q5 : <span class=\"arithmatex\">\\(150\\div1{,}25\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x\\leq-2}\\)<\/span> (N02 : inéquation)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(\\vec u=-3\\vec v\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(-4x\\geq8\\)<\/span>, on divise par <span class=\"arithmatex\">\\(-4\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(150\\div1{,}25\\)<\/span>."
   },
   {
    "id": "N15-A4",
    "serie": "A",
    "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Sur quel intervalle <span class=\"arithmatex\">\\(-2(x-1)(x-4)\\)<\/span> est-il positif ou nul ?",
+   "enonce": "Sur quel intervalle <span class=\"arithmatex\">\\((x-2)(5-x)\\)<\/span> est-il positif ou nul ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{[1;4]}\\)<\/span> (N06 : signe d'un trinôme)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(\\vec u=-3\\vec v\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(a&lt;0\\)<\/span>, donc positif entre les racines. Q5 : <span class=\"arithmatex\">\\(150\\div1{,}25\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{[2;5]}\\)<\/span> (N06 : signe d'un produit)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(\\vec u=-3\\vec v\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(-4x\\geq8\\)<\/span>, on divise par <span class=\"arithmatex\">\\(-4\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(150\\div1{,}25\\)<\/span>."
   },
   {
    "id": "N15-A5",
@@ -110,7 +110,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{120\\ \\text{€}}\\)<\/span> (valeur initiale)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(\\vec u=-3\\vec v\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(a&lt;0\\)<\/span>, donc positif entre les racines. Q5 : <span class=\"arithmatex\">\\(150\\div1{,}25\\)<\/span>."
+   "methode": "Q1 : <span class=\"arithmatex\">\\(\\vec u=-3\\vec v\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(-4x\\geq8\\)<\/span>, on divise par <span class=\"arithmatex\">\\(-4\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(150\\div1{,}25\\)<\/span>."
   },
   {
    "id": "N15-A6",
@@ -122,7 +122,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{x&lt;2}\\)<\/span> (signe de <span class=\"arithmatex\">\\(ax+b\\)<\/span>)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(\\vec u=-3\\vec v\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(a&lt;0\\)<\/span>, donc positif entre les racines. Q5 : <span class=\"arithmatex\">\\(150\\div1{,}25\\)<\/span>."
+   "methode": "Q1 : <span class=\"arithmatex\">\\(\\vec u=-3\\vec v\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(-4x\\geq8\\)<\/span>, on divise par <span class=\"arithmatex\">\\(-4\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(150\\div1{,}25\\)<\/span>."
   },
   {
    "id": "N15-B1",
@@ -329,11 +329,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(f(x)=\\sqrt x\\)<\/span>. Calculer <span class=\"arithmatex\">\\(f'(4)\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(f(x)=x^3-4x^2+5x-1\\)<\/span>. Donner <span class=\"arithmatex\">\\(f'(x)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\tfrac14}\\)<\/span> (retour N09 : <span class=\"arithmatex\">\\(f'(x)=\\tfrac1{2\\sqrt x}\\)<\/span>)",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{f'(x)=3x^2-8x+5}\\)<\/span> (retour N09)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
@@ -341,11 +341,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(5\\,;10\\,;20\\,;40\\)<\/span>. Donner la nature de la suite et sa raison.",
+   "enonce": "<span class=\"arithmatex\">\\(f(x)=x^2-6x+1\\)<\/span>. Pour quelle valeur de <span class=\"arithmatex\">\\(x\\)<\/span> <span class=\"arithmatex\">\\(f\\)<\/span> admet-elle un minimum ?",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\text{géométrique, raison }2}\\)<\/span> (retour N12)",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x=3}\\)<\/span> (retour N10 : <span class=\"arithmatex\">\\(f'(x)=2x-6\\)<\/span>)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]

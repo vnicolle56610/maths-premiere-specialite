@@ -21,29 +21,31 @@ description: "24 questions d'automatismes de Première spécialité (variables a
 **Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
-<div class="auto-figure"><img src="../figures/N24-variables-aleatoires-esperance-9402e86105.svg" alt="Figure de la série A" width="369"></div>
-
 <ol class="auto-questions">
 <li value="1"><span class="arithmatex">\(P(A)=0{,}3\)</span>, <span class="arithmatex">\(P_A(B)=0{,}2\)</span> et <span class="arithmatex">\(P_{\overline A}(B)=0{,}5\)</span>. Calculer <span class="arithmatex">\(P(B)\)</span>.</li>
 <li value="2">Notes : <span class="arithmatex">\(10\)</span> de coefficient <span class="arithmatex">\(2\)</span> et <span class="arithmatex">\(16\)</span> de coefficient <span class="arithmatex">\(3\)</span>. Calculer la moyenne pondérée.</li>
-<li value="3">Figure 1 : résoudre graphiquement <span class="arithmatex">\(f(x)\geq0\)</span>.</li>
-<li value="4"><span class="arithmatex">\(f(x)=x^3-3x^2+2\)</span>. Donner <span class="arithmatex">\(f'(x)\)</span>.</li>
+<li value="3"><span class="arithmatex">\(A(1\,;5)\)</span> et <span class="arithmatex">\(B(4\,;-1)\)</span>. Donner le coefficient directeur de <span class="arithmatex">\((AB)\)</span>.</li>
+<li value="4">Le point <span class="arithmatex">\(C(3\,;4)\)</span> appartient-il à la droite d'équation <span class="arithmatex">\(y=2x-1\)</span> ?</li>
 <li value="5">Sur <span class="arithmatex">\(250\)</span> élèves, <span class="arithmatex">\(60\)</span> viennent à vélo. Donner la fréquence en pourcentage.</li>
 <li value="6">Une urne contient <span class="arithmatex">\(3\)</span> boules rouges et <span class="arithmatex">\(5\)</span> bleues. Donner la probabilité de tirer une rouge.</li>
 </ol>
+
+??? tip "Coup de pouce"
+
+    <p><strong>Vigilance</strong></p><p>Seul le résultat est retenu. Relire signes et nature de la réponse.</p>
 
 ??? success "Corrigé de la série A"
 
     <ol class="auto-corrige">
     <li value="1"><span class="arithmatex">\(\boxed{0{,}41}\)</span> (N23 : arbre)</li>
     <li value="2"><span class="arithmatex">\(\boxed{13{,}6}\)</span> (moyenne pondérée)</li>
-    <li value="3"><span class="arithmatex">\(\boxed{[1;3]}\)</span> (N03 : <span class="arithmatex">\(f(x)\geq k\)</span>)</li>
-    <li value="4"><span class="arithmatex">\(\boxed{3x^2-6x}\)</span> (N09 : polynôme)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{-2}\)</span> (N07 : coefficient directeur)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{\text{non}}\)</span> : <span class="arithmatex">\(2\times3-1=5\neq4\)</span> (N15 : point sur une droite)</li>
     <li value="5"><span class="arithmatex">\(\boxed{24\,\%}\)</span> (fréquence)</li>
     <li value="6"><span class="arithmatex">\(\boxed{\tfrac38}\)</span> (probabilité simple)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(0{,}3\times0{,}2+0{,}7\times0{,}5=\)</span><wbr><span class="arithmatex">\(0{,}06+0{,}35\)</span>. Q2 : <span class="arithmatex">\(\frac{2\times10+3\times16}{5}\)</span>.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : cette fois les bornes <span class="arithmatex">\(1\)</span> et <span class="arithmatex">\(3\)</span> sont incluses (<span class="arithmatex">\(\geq\)</span>).</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(0{,}3\times0{,}2+0{,}7\times0{,}5=\)</span><wbr><span class="arithmatex">\(0{,}06+0{,}35\)</span>. Q2 : <span class="arithmatex">\(\frac{2\times10+3\times16}{5}\)</span>. Q3 : <span class="arithmatex">\(\frac{-1-5}{4-1}\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : <span class="arithmatex">\(\frac{y_B-y_A}{x_B-x_A}\)</span>, dans le même ordre. Q4 : on remplace <span class="arithmatex">\(x\)</span> par <span class="arithmatex">\(3\)</span> et on compare à <span class="arithmatex">\(4\)</span>.</div>
 
 ## Série B — 
 
@@ -124,8 +126,8 @@ description: "24 questions d'automatismes de Première spécialité (variables a
 <li value="2"><span class="arithmatex">\(X\)</span> vaut <span class="arithmatex">\(2\)</span> avec probabilité <span class="arithmatex">\(0{,}3\)</span> et <span class="arithmatex">\(5\)</span> avec probabilité <span class="arithmatex">\(0{,}7\)</span>. Calculer <span class="arithmatex">\(E(X)\)</span>.</li>
 <li value="3">Exprimer <span class="arithmatex">\(V(X)\)</span> à l'aide de <span class="arithmatex">\(E(X^2)\)</span> et de <span class="arithmatex">\(E(X)\)</span>.</li>
 <li value="4">Quelle condition sur <span class="arithmatex">\(E(G)\)</span> rend un jeu favorable au joueur, <span class="arithmatex">\(G\)</span> étant son gain net ?</li>
-<li value="5"><span class="arithmatex">\(k\leftarrow0\)</span>. Tant que <span class="arithmatex">\(k&lt;5\)</span> : <span class="arithmatex">\(k\leftarrow k+2\)</span>. Valeur finale de <span class="arithmatex">\(k\)</span> ?</li>
-<li value="6">Dans <span class="arithmatex">\(ABC\)</span>, <span class="arithmatex">\(AB=3\)</span>, <span class="arithmatex">\(AC=4\)</span> et <span class="arithmatex">\(\widehat A=60^\circ\)</span>. Calculer <span class="arithmatex">\(BC^2\)</span>.</li>
+<li value="5">Une grandeur subit deux hausses successives de <span class="arithmatex">\(10\,\%\)</span>. Donner la hausse globale.</li>
+<li value="6"><span class="arithmatex">\(k\leftarrow0\)</span>. Tant que <span class="arithmatex">\(k&lt;5\)</span> : <span class="arithmatex">\(k\leftarrow k+2\)</span>. Valeur finale de <span class="arithmatex">\(k\)</span> ?</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -140,8 +142,8 @@ description: "24 questions d'automatismes de Première spécialité (variables a
     <li value="2"><span class="arithmatex">\(\boxed{E(X)=4{,}1}\)</span></li>
     <li value="3"><span class="arithmatex">\(\boxed{V(X)=E(X^2)-[E(X)]^2}\)</span></li>
     <li value="4"><span class="arithmatex">\(\boxed{E(G)&gt;0}\)</span></li>
-    <li value="5"><span class="arithmatex">\(\boxed{6}\)</span> (retour N14 : <span class="arithmatex">\(2\)</span>, <span class="arithmatex">\(4\)</span>, <span class="arithmatex">\(6\)</span>)</li>
-    <li value="6"><span class="arithmatex">\(\boxed{BC^2=13}\)</span> (retour N18 : <span class="arithmatex">\(9+16-2\times3\times4\times\tfrac12\)</span>)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{+21\,\%}\)</span> (retour N13)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{6}\)</span> (retour N14 : <span class="arithmatex">\(2\)</span>, <span class="arithmatex">\(4\)</span>, <span class="arithmatex">\(6\)</span>)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

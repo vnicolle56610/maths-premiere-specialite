@@ -24,7 +24,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "duree": "6 min",
    "consigne": "Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.",
    "qcm": false,
-   "figure": "<div class=\"auto-figure\"><img src=\"../figures/N16-trigonometrie-22566fcc2e.svg\" alt=\"Figure de la série A\" width=\"360\"><\/div>"
+   "figure": "<div class=\"auto-figure\"><img src=\"../figures/N16-trigonometrie-58bd9a4646.svg\" alt=\"Figure de la série A\" width=\"360\"><\/div>"
   },
   {
    "lettre": "B",
@@ -62,7 +62,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\tfrac35}\\)<\/span> (trigonométrie du triangle)",
-   "methode": "Q1 : côté adjacent sur hypoténuse. Q4 : la dérivée <span class=\"arithmatex\">\\(-2x+4\\)<\/span> s'annule en <span class=\"arithmatex\">\\(2\\)<\/span>. Q6 : rang de <span class=\"arithmatex\">\\(Q_1\\)<\/span> : <span class=\"arithmatex\">\\(\\lceil7/4\\rceil=2\\)<\/span>."
+   "methode": "Q1 : côté adjacent sur hypoténuse. Q3 : <span class=\"arithmatex\">\\(\\sqrt{3^2+4^2}\\)<\/span>. Q6 : rang de <span class=\"arithmatex\">\\(Q_1\\)<\/span> : <span class=\"arithmatex\">\\(\\lceil7/4\\rceil=2\\)<\/span>."
   },
   {
    "id": "N16-A2",
@@ -74,31 +74,31 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{(1\\,;3)}\\)<\/span> (repère)",
-   "methode": "Q1 : côté adjacent sur hypoténuse. Q4 : la dérivée <span class=\"arithmatex\">\\(-2x+4\\)<\/span> s'annule en <span class=\"arithmatex\">\\(2\\)<\/span>. Q6 : rang de <span class=\"arithmatex\">\\(Q_1\\)<\/span> : <span class=\"arithmatex\">\\(\\lceil7/4\\rceil=2\\)<\/span>."
+   "methode": "Q1 : côté adjacent sur hypoténuse. Q3 : <span class=\"arithmatex\">\\(\\sqrt{3^2+4^2}\\)<\/span>. Q6 : rang de <span class=\"arithmatex\">\\(Q_1\\)<\/span> : <span class=\"arithmatex\">\\(\\lceil7/4\\rceil=2\\)<\/span>."
   },
   {
    "id": "N16-A3",
    "serie": "A",
    "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Résoudre <span class=\"arithmatex\">\\(x^2-4&gt;0\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(A(1\\,;-2)\\)<\/span> et <span class=\"arithmatex\">\\(B(4\\,;2)\\)<\/span>. Calculer la distance <span class=\"arithmatex\">\\(AB\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{]-\\infty;-2[\\,\\cup\\,]2;+\\infty[}\\)<\/span> (N06 : second degré)",
-   "methode": "Q1 : côté adjacent sur hypoténuse. Q4 : la dérivée <span class=\"arithmatex\">\\(-2x+4\\)<\/span> s'annule en <span class=\"arithmatex\">\\(2\\)<\/span>. Q6 : rang de <span class=\"arithmatex\">\\(Q_1\\)<\/span> : <span class=\"arithmatex\">\\(\\lceil7/4\\rceil=2\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{5}\\)<\/span> (N04 : distance)",
+   "methode": "Q1 : côté adjacent sur hypoténuse. Q3 : <span class=\"arithmatex\">\\(\\sqrt{3^2+4^2}\\)<\/span>. Q6 : rang de <span class=\"arithmatex\">\\(Q_1\\)<\/span> : <span class=\"arithmatex\">\\(\\lceil7/4\\rceil=2\\)<\/span>."
   },
   {
    "id": "N16-A4",
    "serie": "A",
    "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Pour quelle valeur de <span class=\"arithmatex\">\\(x\\)<\/span> la fonction <span class=\"arithmatex\">\\(x\\mapsto-x^2+4x\\)<\/span> admet-elle un maximum ?",
+   "enonce": "Développer <span class=\"arithmatex\">\\(2(x-1)^2-3\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{x=2}\\)<\/span> (N10 : extremum)",
-   "methode": "Q1 : côté adjacent sur hypoténuse. Q4 : la dérivée <span class=\"arithmatex\">\\(-2x+4\\)<\/span> s'annule en <span class=\"arithmatex\">\\(2\\)<\/span>. Q6 : rang de <span class=\"arithmatex\">\\(Q_1\\)<\/span> : <span class=\"arithmatex\">\\(\\lceil7/4\\rceil=2\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{2x^2-4x-1}\\)<\/span> (N05 : forme canonique)",
+   "methode": "Q1 : côté adjacent sur hypoténuse. Q3 : <span class=\"arithmatex\">\\(\\sqrt{3^2+4^2}\\)<\/span>. Q6 : rang de <span class=\"arithmatex\">\\(Q_1\\)<\/span> : <span class=\"arithmatex\">\\(\\lceil7/4\\rceil=2\\)<\/span>."
   },
   {
    "id": "N16-A5",
@@ -110,7 +110,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{S=\\{-2\\,;2\\}}\\)<\/span> (lecture graphique)",
-   "methode": "Q1 : côté adjacent sur hypoténuse. Q4 : la dérivée <span class=\"arithmatex\">\\(-2x+4\\)<\/span> s'annule en <span class=\"arithmatex\">\\(2\\)<\/span>. Q6 : rang de <span class=\"arithmatex\">\\(Q_1\\)<\/span> : <span class=\"arithmatex\">\\(\\lceil7/4\\rceil=2\\)<\/span>."
+   "methode": "Q1 : côté adjacent sur hypoténuse. Q3 : <span class=\"arithmatex\">\\(\\sqrt{3^2+4^2}\\)<\/span>. Q6 : rang de <span class=\"arithmatex\">\\(Q_1\\)<\/span> : <span class=\"arithmatex\">\\(\\lceil7/4\\rceil=2\\)<\/span>."
   },
   {
    "id": "N16-A6",
@@ -122,7 +122,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(Me=\\boxed{7}\\)<\/span>, <span class=\"arithmatex\">\\(Q_1=\\boxed{4}\\)<\/span>, <span class=\"arithmatex\">\\(Q_3=\\boxed{10}\\)<\/span> (statistiques)",
-   "methode": "Q1 : côté adjacent sur hypoténuse. Q4 : la dérivée <span class=\"arithmatex\">\\(-2x+4\\)<\/span> s'annule en <span class=\"arithmatex\">\\(2\\)<\/span>. Q6 : rang de <span class=\"arithmatex\">\\(Q_1\\)<\/span> : <span class=\"arithmatex\">\\(\\lceil7/4\\rceil=2\\)<\/span>."
+   "methode": "Q1 : côté adjacent sur hypoténuse. Q3 : <span class=\"arithmatex\">\\(\\sqrt{3^2+4^2}\\)<\/span>. Q6 : rang de <span class=\"arithmatex\">\\(Q_1\\)<\/span> : <span class=\"arithmatex\">\\(\\lceil7/4\\rceil=2\\)<\/span>."
   },
   {
    "id": "N16-B1",
@@ -321,11 +321,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "Calculer <span class=\"arithmatex\">\\(3+6+9+\\dots+30\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(f(x)=x^2\\)<\/span>. Donner l'équation de la tangente à la courbe de <span class=\"arithmatex\">\\(f\\)<\/span> en <span class=\"arithmatex\">\\(3\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{165}\\)<\/span> (retour N13 : <span class=\"arithmatex\">\\(\\tfrac{10\\times(3+30)}{2}\\)<\/span>)",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{y=6x-9}\\)<\/span> (retour N08)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
@@ -333,11 +333,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(S\\leftarrow0\\)<\/span>. Pour <span class=\"arithmatex\">\\(i\\)<\/span> de <span class=\"arithmatex\">\\(1\\)<\/span> à <span class=\"arithmatex\">\\(4\\)<\/span> : <span class=\"arithmatex\">\\(S\\leftarrow S+i\\)<\/span>. Valeur finale de <span class=\"arithmatex\">\\(S\\)<\/span> ?",
+   "enonce": "<span class=\"arithmatex\">\\(u_n=2n^2-3\\)<\/span>. Calculer <span class=\"arithmatex\">\\(u_3\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{10}\\)<\/span> (retour N14)",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{u_3=15}\\)<\/span> (retour N11)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]

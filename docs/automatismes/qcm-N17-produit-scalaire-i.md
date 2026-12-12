@@ -24,7 +24,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "duree": "6 min",
    "consigne": "Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite. Tableau 3pt",
    "qcm": false,
-   "figure": "<div class=\"auto-figure\"><table class=\"auto-tableau\"><tr><th><\/th><th>Satisfait<\/th><th>Insatisfait<\/th><\/tr><tr><th>Abonné<\/th><td><span class=\"arithmatex\">\\(30\\)<\/span><\/td><td><span class=\"arithmatex\">\\(10\\)<\/span><\/td><\/tr><tr><th>Non abonné<\/th><td><span class=\"arithmatex\">\\(20\\)<\/span><\/td><td><span class=\"arithmatex\">\\(40\\)<\/span><\/td><\/tr><tr><th><\/th><\/tr><\/table><\/div>"
+   "figure": "<div class=\"auto-figure\"><img src=\"../figures/N17-produit-scalaire-i-80da57a76b.svg\" alt=\"Figure de la série A\" width=\"356\"><\/div><div class=\"auto-figure\"><table class=\"auto-tableau\"><tr><th><\/th><th>Satisfait<\/th><th>Insatisfait<\/th><\/tr><tr><th>Abonné<\/th><td><span class=\"arithmatex\">\\(30\\)<\/span><\/td><td><span class=\"arithmatex\">\\(10\\)<\/span><\/td><\/tr><tr><th>Non abonné<\/th><td><span class=\"arithmatex\">\\(20\\)<\/span><\/td><td><span class=\"arithmatex\">\\(40\\)<\/span><\/td><\/tr><tr><th><\/th><\/tr><\/table><\/div>"
   },
   {
    "lettre": "B",
@@ -62,7 +62,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{(3\\,;-4)}\\)<\/span> (N04 : coordonnées de vecteurs)",
-   "methode": "Q3 : <span class=\"arithmatex\">\\((a-b)^2=a^2-2ab+b^2\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(\\frac{10-2}{3-1}\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(\\frac{30}{100}\\)<\/span> puis <span class=\"arithmatex\">\\(\\frac{30}{40}\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1{,}1\\times0{,}9=0{,}99\\)<\/span>."
+   "methode": "Q4 : <span class=\"arithmatex\">\\(\\frac{9-5}{4-2}\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(\\frac{30}{100}\\)<\/span> puis <span class=\"arithmatex\">\\(\\frac{30}{40}\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1{,}1\\times0{,}9=0{,}99\\)<\/span>."
   },
   {
    "id": "N17-A2",
@@ -74,31 +74,31 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\tfrac{\\sqrt3}2}\\)<\/span> et <span class=\"arithmatex\">\\(\\boxed{\\tfrac12}\\)<\/span> (N16 : angles remarquables)",
-   "methode": "Q3 : <span class=\"arithmatex\">\\((a-b)^2=a^2-2ab+b^2\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(\\frac{10-2}{3-1}\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(\\frac{30}{100}\\)<\/span> puis <span class=\"arithmatex\">\\(\\frac{30}{40}\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1{,}1\\times0{,}9=0{,}99\\)<\/span>."
+   "methode": "Q4 : <span class=\"arithmatex\">\\(\\frac{9-5}{4-2}\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(\\frac{30}{100}\\)<\/span> puis <span class=\"arithmatex\">\\(\\frac{30}{40}\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1{,}1\\times0{,}9=0{,}99\\)<\/span>."
   },
   {
    "id": "N17-A3",
    "serie": "A",
    "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Développer <span class=\"arithmatex\">\\((3x-2)^2\\)<\/span>.",
+   "enonce": "Figure 1 : lire <span class=\"arithmatex\">\\(f(-2)\\)<\/span> et l'antécédent de <span class=\"arithmatex\">\\(-2\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{9x^2-12x+4}\\)<\/span> (N02 : identité remarquable)",
-   "methode": "Q3 : <span class=\"arithmatex\">\\((a-b)^2=a^2-2ab+b^2\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(\\frac{10-2}{3-1}\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(\\frac{30}{100}\\)<\/span> puis <span class=\"arithmatex\">\\(\\frac{30}{40}\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1{,}1\\times0{,}9=0{,}99\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{f(-2)=5}\\)<\/span> ; antécédent de <span class=\"arithmatex\">\\(-2\\)<\/span> : <span class=\"arithmatex\">\\(\\boxed{3}\\)<\/span> (N03 : image et antécédent)",
+   "methode": "Q4 : <span class=\"arithmatex\">\\(\\frac{9-5}{4-2}\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(\\frac{30}{100}\\)<\/span> puis <span class=\"arithmatex\">\\(\\frac{30}{40}\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1{,}1\\times0{,}9=0{,}99\\)<\/span>."
   },
   {
    "id": "N17-A4",
    "serie": "A",
    "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(f(x)=x^2+1\\)<\/span>. Donner le taux de variation de <span class=\"arithmatex\">\\(f\\)<\/span> entre <span class=\"arithmatex\">\\(1\\)<\/span> et <span class=\"arithmatex\">\\(3\\)<\/span>.",
+   "enonce": "La tangente à <span class=\"arithmatex\">\\(\\mathscr{C}_g\\)<\/span> en <span class=\"arithmatex\">\\(x=2\\)<\/span> passe par <span class=\"arithmatex\">\\((2\\,;5)\\)<\/span> et <span class=\"arithmatex\">\\((4\\,;9)\\)<\/span>. Donner <span class=\"arithmatex\">\\(g'(2)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{4}\\)<\/span> (N07 : taux de variation)",
-   "methode": "Q3 : <span class=\"arithmatex\">\\((a-b)^2=a^2-2ab+b^2\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(\\frac{10-2}{3-1}\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(\\frac{30}{100}\\)<\/span> puis <span class=\"arithmatex\">\\(\\frac{30}{40}\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1{,}1\\times0{,}9=0{,}99\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{2}\\)<\/span> (N08 : pente de la tangente)",
+   "methode": "Q4 : <span class=\"arithmatex\">\\(\\frac{9-5}{4-2}\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(\\frac{30}{100}\\)<\/span> puis <span class=\"arithmatex\">\\(\\frac{30}{40}\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1{,}1\\times0{,}9=0{,}99\\)<\/span>."
   },
   {
    "id": "N17-A5",
@@ -110,7 +110,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{0{,}3}\\)<\/span> et <span class=\"arithmatex\">\\(\\boxed{\\tfrac34}\\)<\/span> (probabilités)",
-   "methode": "Q3 : <span class=\"arithmatex\">\\((a-b)^2=a^2-2ab+b^2\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(\\frac{10-2}{3-1}\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(\\frac{30}{100}\\)<\/span> puis <span class=\"arithmatex\">\\(\\frac{30}{40}\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1{,}1\\times0{,}9=0{,}99\\)<\/span>."
+   "methode": "Q4 : <span class=\"arithmatex\">\\(\\frac{9-5}{4-2}\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(\\frac{30}{100}\\)<\/span> puis <span class=\"arithmatex\">\\(\\frac{30}{40}\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1{,}1\\times0{,}9=0{,}99\\)<\/span>."
   },
   {
    "id": "N17-A6",
@@ -122,7 +122,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{-1\\,\\%}\\)<\/span> (évolutions successives)",
-   "methode": "Q3 : <span class=\"arithmatex\">\\((a-b)^2=a^2-2ab+b^2\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(\\frac{10-2}{3-1}\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(\\frac{30}{100}\\)<\/span> puis <span class=\"arithmatex\">\\(\\frac{30}{40}\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1{,}1\\times0{,}9=0{,}99\\)<\/span>."
+   "methode": "Q4 : <span class=\"arithmatex\">\\(\\frac{9-5}{4-2}\\)<\/span>. Q5 : <span class=\"arithmatex\">\\(\\frac{30}{100}\\)<\/span> puis <span class=\"arithmatex\">\\(\\frac{30}{40}\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1{,}1\\times0{,}9=0{,}99\\)<\/span>."
   },
   {
    "id": "N17-B1",
@@ -334,11 +334,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(u_0=1\\)<\/span> et <span class=\"arithmatex\">\\(u_{n+1}=2u_n+1\\)<\/span>. Calculer <span class=\"arithmatex\">\\(u_3\\)<\/span>.",
+   "enonce": "Donner un vecteur directeur de la droite d'équation <span class=\"arithmatex\">\\(2x-3y+1=0\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{15}\\)<\/span> (retour N11 : <span class=\"arithmatex\">\\(3\\)<\/span>, <span class=\"arithmatex\">\\(7\\)<\/span>, <span class=\"arithmatex\">\\(15\\)<\/span>)",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\vec u(3\\,;2)}\\)<\/span> (retour N15)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
@@ -346,11 +346,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(x\\leftarrow1\\)<\/span>. Répéter <span class=\"arithmatex\">\\(3\\)<\/span> fois : <span class=\"arithmatex\">\\(x\\leftarrow2x\\)<\/span>. Valeur finale de <span class=\"arithmatex\">\\(x\\)<\/span> ?",
+   "enonce": "Sur un arbre pondéré, <span class=\"arithmatex\">\\(P(A)=0{,}5\\)<\/span> et <span class=\"arithmatex\">\\(P(A\\cap B)=0{,}2\\)<\/span>. Donner <span class=\"arithmatex\">\\(P_A(B)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{8}\\)<\/span> (retour N14)",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{0{,}4}\\)<\/span> (retour N22 : <span class=\"arithmatex\">\\(\\tfrac{0{,}2}{0{,}5}\\)<\/span>)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]

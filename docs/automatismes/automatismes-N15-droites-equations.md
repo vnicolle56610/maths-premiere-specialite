@@ -24,8 +24,8 @@ description: "24 questions d'automatismes de Première spécialité (droites et 
 <ol class="auto-questions">
 <li value="1"><span class="arithmatex">\(\vec u\begin{pmatrix}3\\-6\end{pmatrix}\)</span> et <span class="arithmatex">\(\vec v\begin{pmatrix}-1\\2\end{pmatrix}\)</span> sont-ils colinéaires ?</li>
 <li value="2">Donner le coefficient directeur de la droite passant par <span class="arithmatex">\(A(-1\,;3)\)</span> et <span class="arithmatex">\(B(2\,;9)\)</span>.</li>
-<li value="3">Écrire sous forme d'intervalle : <span class="arithmatex">\(-3&lt;x\leq2\)</span>.</li>
-<li value="4">Sur quel intervalle <span class="arithmatex">\(-2(x-1)(x-4)\)</span> est-il positif ou nul ?</li>
+<li value="3">Résoudre <span class="arithmatex">\(1-4x\geq9\)</span>.</li>
+<li value="4">Sur quel intervalle <span class="arithmatex">\((x-2)(5-x)\)</span> est-il positif ou nul ?</li>
 <li value="5">Après une hausse de <span class="arithmatex">\(25\,\%\)</span>, un prix vaut <span class="arithmatex">\(150\)</span> €. Donner le prix initial.</li>
 <li value="6">Pour quelles valeurs de <span class="arithmatex">\(x\)</span> a-t-on <span class="arithmatex">\(4-2x&gt;0\)</span> ?</li>
 </ol>
@@ -39,13 +39,13 @@ description: "24 questions d'automatismes de Première spécialité (droites et 
     <ol class="auto-corrige">
     <li value="1"><span class="arithmatex">\(\boxed{\text{oui}}\)</span> (N04 : colinéarité)</li>
     <li value="2"><span class="arithmatex">\(\boxed{2}\)</span> (N07 : coefficient directeur)</li>
-    <li value="3"><span class="arithmatex">\(\boxed{]-3;2]}\)</span> (N01 : intervalles)</li>
-    <li value="4"><span class="arithmatex">\(\boxed{[1;4]}\)</span> (N06 : signe d'un trinôme)</li>
+    <li value="3"><span class="arithmatex">\(\boxed{x\leq-2}\)</span> (N02 : inéquation)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{[2;5]}\)</span> (N06 : signe d'un produit)</li>
     <li value="5"><span class="arithmatex">\(\boxed{120\ \text{€}}\)</span> (valeur initiale)</li>
     <li value="6"><span class="arithmatex">\(\boxed{x&lt;2}\)</span> (signe de <span class="arithmatex">\(ax+b\)</span>)</li>
     </ol>
-    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(\vec u=-3\vec v\)</span>. Q4 : <span class="arithmatex">\(a&lt;0\)</span>, donc positif entre les racines. Q5 : <span class="arithmatex">\(150\div1{,}25\)</span>.</div>
-    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : crochet fermé sur <span class="arithmatex">\(2\)</span> et ouvert sur <span class="arithmatex">\(-3\)</span>. Q5 : on divise par <span class="arithmatex">\(1{,}25\)</span>, on ne retire pas <span class="arithmatex">\(25\,\%\)</span>.</div>
+    <div class="auto-methode"><strong>Méthode.</strong> Q1 : <span class="arithmatex">\(\vec u=-3\vec v\)</span>. Q3 : <span class="arithmatex">\(-4x\geq8\)</span>, on divise par <span class="arithmatex">\(-4\)</span>. Q5 : <span class="arithmatex">\(150\div1{,}25\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q3 : diviser par un négatif change le sens de l'inégalité. Q4 : <span class="arithmatex">\(5-x\)</span> change de signe en <span class="arithmatex">\(5\)</span>. Q5 : on divise par <span class="arithmatex">\(1{,}25\)</span>.</div>
 
 ## Série B — Déterminer une équation
 
@@ -130,8 +130,8 @@ description: "24 questions d'automatismes de Première spécialité (droites et 
 <li value="2">Écrire <span class="arithmatex">\(2x+5=0\)</span> sous la forme <span class="arithmatex">\(x=\ldots\)</span>.</li>
 <li value="3">Le point <span class="arithmatex">\(A(1;4)\)</span> appartient-il à la droite <span class="arithmatex">\(y=3x+1\)</span> ?</li>
 <li value="4">Deux droites ont pour coefficient directeur <span class="arithmatex">\(5\)</span>. Quelle est leur position relative ?</li>
-<li value="5"><span class="arithmatex">\(f(x)=\sqrt x\)</span>. Calculer <span class="arithmatex">\(f'(4)\)</span>.</li>
-<li value="6"><span class="arithmatex">\(5\,;10\,;20\,;40\)</span>. Donner la nature de la suite et sa raison.</li>
+<li value="5"><span class="arithmatex">\(f(x)=x^3-4x^2+5x-1\)</span>. Donner <span class="arithmatex">\(f'(x)\)</span>.</li>
+<li value="6"><span class="arithmatex">\(f(x)=x^2-6x+1\)</span>. Pour quelle valeur de <span class="arithmatex">\(x\)</span> <span class="arithmatex">\(f\)</span> admet-elle un minimum ?</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -146,8 +146,8 @@ description: "24 questions d'automatismes de Première spécialité (droites et 
     <li value="2"><span class="arithmatex">\(\boxed{x=-\dfrac52}\)</span></li>
     <li value="3">Oui.</li>
     <li value="4">Parallèles, éventuellement confondues.</li>
-    <li value="5"><span class="arithmatex">\(\boxed{\tfrac14}\)</span> (retour N09 : <span class="arithmatex">\(f'(x)=\tfrac1{2\sqrt x}\)</span>)</li>
-    <li value="6"><span class="arithmatex">\(\boxed{\text{géométrique, raison }2}\)</span> (retour N12)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{f'(x)=3x^2-8x+5}\)</span> (retour N09)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{x=3}\)</span> (retour N10 : <span class="arithmatex">\(f'(x)=2x-6\)</span>)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

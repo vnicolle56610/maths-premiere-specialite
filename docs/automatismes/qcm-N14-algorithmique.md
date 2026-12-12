@@ -62,7 +62,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{11}\\)<\/span> (N11 : récurrence)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(u_1=5\\)<\/span>, <span class=\"arithmatex\">\\(u_2=11\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{10\\times11}{2}\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(\\sqrt{3^2+4^2}\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(3\\)<\/span> et <span class=\"arithmatex\">\\(6\\)<\/span> sur <span class=\"arithmatex\">\\(6\\)<\/span> issues."
+   "methode": "Q1 : <span class=\"arithmatex\">\\(u_1=5\\)<\/span>, <span class=\"arithmatex\">\\(u_2=11\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{10\\times11}{2}\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(\\frac{10-2}{3-1}\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(3\\)<\/span> et <span class=\"arithmatex\">\\(6\\)<\/span> sur <span class=\"arithmatex\">\\(6\\)<\/span> issues."
   },
   {
    "id": "N14-A2",
@@ -74,31 +74,31 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{55}\\)<\/span> (N13 : sommes)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(u_1=5\\)<\/span>, <span class=\"arithmatex\">\\(u_2=11\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{10\\times11}{2}\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(\\sqrt{3^2+4^2}\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(3\\)<\/span> et <span class=\"arithmatex\">\\(6\\)<\/span> sur <span class=\"arithmatex\">\\(6\\)<\/span> issues."
+   "methode": "Q1 : <span class=\"arithmatex\">\\(u_1=5\\)<\/span>, <span class=\"arithmatex\">\\(u_2=11\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{10\\times11}{2}\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(\\frac{10-2}{3-1}\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(3\\)<\/span> et <span class=\"arithmatex\">\\(6\\)<\/span> sur <span class=\"arithmatex\">\\(6\\)<\/span> issues."
   },
   {
    "id": "N14-A3",
    "serie": "A",
    "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(A(1\\,;-2)\\)<\/span> et <span class=\"arithmatex\">\\(B(4\\,;2)\\)<\/span>. Calculer la distance <span class=\"arithmatex\">\\(AB\\)<\/span>.",
+   "enonce": "Développer <span class=\"arithmatex\">\\((3x-2)^2\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{5}\\)<\/span> (N04 : distance)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(u_1=5\\)<\/span>, <span class=\"arithmatex\">\\(u_2=11\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{10\\times11}{2}\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(\\sqrt{3^2+4^2}\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(3\\)<\/span> et <span class=\"arithmatex\">\\(6\\)<\/span> sur <span class=\"arithmatex\">\\(6\\)<\/span> issues."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{9x^2-12x+4}\\)<\/span> (N02 : identité remarquable)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(u_1=5\\)<\/span>, <span class=\"arithmatex\">\\(u_2=11\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{10\\times11}{2}\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(\\frac{10-2}{3-1}\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(3\\)<\/span> et <span class=\"arithmatex\">\\(6\\)<\/span> sur <span class=\"arithmatex\">\\(6\\)<\/span> issues."
   },
   {
    "id": "N14-A4",
    "serie": "A",
    "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Développer <span class=\"arithmatex\">\\(2(x-1)^2-3\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(f(x)=x^2+1\\)<\/span>. Donner le taux de variation de <span class=\"arithmatex\">\\(f\\)<\/span> entre <span class=\"arithmatex\">\\(1\\)<\/span> et <span class=\"arithmatex\">\\(3\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{2x^2-4x-1}\\)<\/span> (N05 : forme canonique)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(u_1=5\\)<\/span>, <span class=\"arithmatex\">\\(u_2=11\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{10\\times11}{2}\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(\\sqrt{3^2+4^2}\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(3\\)<\/span> et <span class=\"arithmatex\">\\(6\\)<\/span> sur <span class=\"arithmatex\">\\(6\\)<\/span> issues."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{4}\\)<\/span> (N07 : taux de variation)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(u_1=5\\)<\/span>, <span class=\"arithmatex\">\\(u_2=11\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{10\\times11}{2}\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(\\frac{10-2}{3-1}\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(3\\)<\/span> et <span class=\"arithmatex\">\\(6\\)<\/span> sur <span class=\"arithmatex\">\\(6\\)<\/span> issues."
   },
   {
    "id": "N14-A5",
@@ -110,7 +110,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{11}\\)<\/span> (statistiques)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(u_1=5\\)<\/span>, <span class=\"arithmatex\">\\(u_2=11\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{10\\times11}{2}\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(\\sqrt{3^2+4^2}\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(3\\)<\/span> et <span class=\"arithmatex\">\\(6\\)<\/span> sur <span class=\"arithmatex\">\\(6\\)<\/span> issues."
+   "methode": "Q1 : <span class=\"arithmatex\">\\(u_1=5\\)<\/span>, <span class=\"arithmatex\">\\(u_2=11\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{10\\times11}{2}\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(\\frac{10-2}{3-1}\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(3\\)<\/span> et <span class=\"arithmatex\">\\(6\\)<\/span> sur <span class=\"arithmatex\">\\(6\\)<\/span> issues."
   },
   {
    "id": "N14-A6",
@@ -122,7 +122,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\tfrac13}\\)<\/span> (probabilités)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(u_1=5\\)<\/span>, <span class=\"arithmatex\">\\(u_2=11\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{10\\times11}{2}\\)<\/span>. Q3 : <span class=\"arithmatex\">\\(\\sqrt{3^2+4^2}\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(3\\)<\/span> et <span class=\"arithmatex\">\\(6\\)<\/span> sur <span class=\"arithmatex\">\\(6\\)<\/span> issues."
+   "methode": "Q1 : <span class=\"arithmatex\">\\(u_1=5\\)<\/span>, <span class=\"arithmatex\">\\(u_2=11\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(\\frac{10\\times11}{2}\\)<\/span>. Q4 : <span class=\"arithmatex\">\\(\\frac{10-2}{3-1}\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(3\\)<\/span> et <span class=\"arithmatex\">\\(6\\)<\/span> sur <span class=\"arithmatex\">\\(6\\)<\/span> issues."
   },
   {
    "id": "N14-B1",
@@ -323,11 +323,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(f(x)=x^2\\)<\/span>. Donner l'équation de la tangente à la courbe de <span class=\"arithmatex\">\\(f\\)<\/span> en <span class=\"arithmatex\">\\(3\\)<\/span>.",
+   "enonce": "<span class=\"arithmatex\">\\(u_0=2\\)<\/span> et <span class=\"arithmatex\">\\(u_{n+1}=u_n^2-1\\)<\/span>. Calculer <span class=\"arithmatex\">\\(u_2\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{y=6x-9}\\)<\/span> (retour N08)",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{u_2=8}\\)<\/span> (retour N11 : <span class=\"arithmatex\">\\(u_1=3\\)<\/span>)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
@@ -335,11 +335,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(u_n=2n^2-3\\)<\/span>. Calculer <span class=\"arithmatex\">\\(u_3\\)<\/span>.",
+   "enonce": "Donner <span class=\"arithmatex\">\\(\\cos\\dfrac\\pi3\\)<\/span> et <span class=\"arithmatex\">\\(\\sin\\dfrac\\pi3\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{u_3=15}\\)<\/span> (retour N11)",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\tfrac12}\\)<\/span> et <span class=\"arithmatex\">\\(\\boxed{\\tfrac{\\sqrt3}2}\\)<\/span> (retour N16)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]

@@ -126,8 +126,8 @@ description: "24 questions d'automatismes de Première spécialité (fonction ex
 <li value="2">Soit <span class="arithmatex">\(f(x)=4e^x-x\)</span>. Donner <span class="arithmatex">\(f'(x)\)</span>.</li>
 <li value="3">Donner le signe de <span class="arithmatex">\(e^x\)</span> pour tout réel <span class="arithmatex">\(x\)</span>.</li>
 <li value="4"><span class="arithmatex">\(f'(x)=(x-2)e^x\)</span> sur <span class="arithmatex">\(\mathbb R\)</span>. Donner l'intervalle maximal où <span class="arithmatex">\(f\)</span> est décroissante.</li>
-<li value="5"><span class="arithmatex">\(S\leftarrow1\)</span>. Pour <span class="arithmatex">\(i\)</span> de <span class="arithmatex">\(1\)</span> à <span class="arithmatex">\(3\)</span> : <span class="arithmatex">\(S\leftarrow2S\)</span>. Valeur finale de <span class="arithmatex">\(S\)</span> ?</li>
-<li value="6">Donner <span class="arithmatex">\(\cos\dfrac\pi3\)</span> et <span class="arithmatex">\(\sin\dfrac\pi3\)</span>.</li>
+<li value="5">Convertir <span class="arithmatex">\(150^\circ\)</span> en radians.</li>
+<li value="6">Calculer <span class="arithmatex">\(3+6+9+\dots+30\)</span>.</li>
 </ol>
 
 ??? tip "Coup de pouce"
@@ -142,8 +142,8 @@ description: "24 questions d'automatismes de Première spécialité (fonction ex
     <li value="2"><span class="arithmatex">\(\boxed{f'(x)=4e^x-1}\)</span></li>
     <li value="3">Strictement positif.</li>
     <li value="4"><span class="arithmatex">\(\boxed{]-\infty;2]}\)</span></li>
-    <li value="5"><span class="arithmatex">\(\boxed{8}\)</span> (retour N14)</li>
-    <li value="6"><span class="arithmatex">\(\boxed{\tfrac12}\)</span> et <span class="arithmatex">\(\boxed{\tfrac{\sqrt3}2}\)</span> (retour N16)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{\tfrac{5\pi}6}\)</span> (retour N16)</li>
+    <li value="6"><span class="arithmatex">\(\boxed{165}\)</span> (retour N13 : <span class="arithmatex">\(\tfrac{10\times(3+30)}{2}\)</span>)</li>
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>

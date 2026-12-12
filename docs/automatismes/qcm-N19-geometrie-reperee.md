@@ -24,7 +24,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "duree": "6 min",
    "consigne": "Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.",
    "qcm": false,
-   "figure": "<div class=\"auto-figure\"><img src=\"../figures/N19-geometrie-reperee-59ff27f148.svg\" alt=\"Figure de la série A\" width=\"373\"><\/div>"
+   "figure": "<div class=\"auto-figure\"><img src=\"../figures/N19-geometrie-reperee-1f9c9b6a6d.svg\" alt=\"Figure de la série A\" width=\"347\"><\/div><div class=\"auto-figure\"><img src=\"../figures/N19-geometrie-reperee-05d25677f0.svg\" alt=\"Figure de la série A\" width=\"373\"><\/div>"
   },
   {
    "lettre": "B",
@@ -62,7 +62,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{y=-2x+6}\\)<\/span> (N15 : équation de droite)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(4=-2\\times1+p\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(3\\times4+(-2)\\times6=0\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1-\\frac{8}{32}\\)<\/span>."
+   "methode": "Q1 : <span class=\"arithmatex\">\\(4=-2\\times1+p\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(3\\times4+(-2)\\times6=0\\)<\/span>. Q3 : courbe au-dessus de l'axe des <span class=\"arithmatex\">\\(x\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1-\\frac{8}{32}\\)<\/span>."
   },
   {
    "id": "N19-A2",
@@ -74,43 +74,43 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\text{oui}}\\)<\/span> (N17 : orthogonalité)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(4=-2\\times1+p\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(3\\times4+(-2)\\times6=0\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1-\\frac{8}{32}\\)<\/span>."
+   "methode": "Q1 : <span class=\"arithmatex\">\\(4=-2\\times1+p\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(3\\times4+(-2)\\times6=0\\)<\/span>. Q3 : courbe au-dessus de l'axe des <span class=\"arithmatex\">\\(x\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1-\\frac{8}{32}\\)<\/span>."
   },
   {
    "id": "N19-A3",
    "serie": "A",
    "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(A(-1\\,;3)\\)<\/span> et <span class=\"arithmatex\">\\(B(2\\,;-4)\\)<\/span>. Donner les coordonnées de <span class=\"arithmatex\">\\(\\overrightarrow{AB}\\)<\/span>.",
+   "enonce": "Figure 1 : résoudre graphiquement <span class=\"arithmatex\">\\(f(x)\\geq0\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{(3\\,;-7)}\\)<\/span> (N04 : coordonnées de <span class=\"arithmatex\">\\(\\overrightarrow{AB}\\)<\/span>)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(4=-2\\times1+p\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(3\\times4+(-2)\\times6=0\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1-\\frac{8}{32}\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{[1;3]}\\)<\/span> (N03 : <span class=\"arithmatex\">\\(f(x)\\geq k\\)<\/span>)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(4=-2\\times1+p\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(3\\times4+(-2)\\times6=0\\)<\/span>. Q3 : courbe au-dessus de l'axe des <span class=\"arithmatex\">\\(x\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1-\\frac{8}{32}\\)<\/span>."
   },
   {
    "id": "N19-A4",
    "serie": "A",
    "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(f(x)=2(x-3)^2+1\\)<\/span>. Donner les coordonnées du sommet de la parabole.",
+   "enonce": "<span class=\"arithmatex\">\\(g(x)=x^3-3x^2+2\\)<\/span>. Donner <span class=\"arithmatex\">\\(g'(x)\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{S(3\\,;1)}\\)<\/span> (N05 : forme canonique)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(4=-2\\times1+p\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(3\\times4+(-2)\\times6=0\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1-\\frac{8}{32}\\)<\/span>."
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{g'(x)=3x^2-6x}\\)<\/span> (N09 : polynôme)",
+   "methode": "Q1 : <span class=\"arithmatex\">\\(4=-2\\times1+p\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(3\\times4+(-2)\\times6=0\\)<\/span>. Q3 : courbe au-dessus de l'axe des <span class=\"arithmatex\">\\(x\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1-\\frac{8}{32}\\)<\/span>."
   },
   {
    "id": "N19-A5",
    "serie": "A",
    "theme": "Réactivation — notions des chapitres précédents",
    "type": "flash",
-   "enonce": "Figure 1 : diagramme en boîte. Donner la médiane et l'étendue.",
+   "enonce": "Figure 2 : diagramme en boîte. Donner la médiane et l'étendue.",
    "contexte": [],
    "choix": [],
    "bonne": null,
    "corrige": "médiane <span class=\"arithmatex\">\\(\\boxed{7}\\)<\/span> ; étendue <span class=\"arithmatex\">\\(\\boxed{10}\\)<\/span> (statistiques)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(4=-2\\times1+p\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(3\\times4+(-2)\\times6=0\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1-\\frac{8}{32}\\)<\/span>."
+   "methode": "Q1 : <span class=\"arithmatex\">\\(4=-2\\times1+p\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(3\\times4+(-2)\\times6=0\\)<\/span>. Q3 : courbe au-dessus de l'axe des <span class=\"arithmatex\">\\(x\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1-\\frac{8}{32}\\)<\/span>."
   },
   {
    "id": "N19-A6",
@@ -122,7 +122,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "choix": [],
    "bonne": null,
    "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\tfrac34}\\)<\/span> (événement contraire)",
-   "methode": "Q1 : <span class=\"arithmatex\">\\(4=-2\\times1+p\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(3\\times4+(-2)\\times6=0\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1-\\frac{8}{32}\\)<\/span>."
+   "methode": "Q1 : <span class=\"arithmatex\">\\(4=-2\\times1+p\\)<\/span>. Q2 : <span class=\"arithmatex\">\\(3\\times4+(-2)\\times6=0\\)<\/span>. Q3 : courbe au-dessus de l'axe des <span class=\"arithmatex\">\\(x\\)<\/span>. Q6 : <span class=\"arithmatex\">\\(1-\\frac{8}{32}\\)<\/span>."
   },
   {
    "id": "N19-B1",
@@ -330,11 +330,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "<span class=\"arithmatex\">\\(f(x)=\\dfrac{x+1}{x-2}\\)<\/span>. Donner <span class=\"arithmatex\">\\(f'(x)\\)<\/span>.",
+   "enonce": "Donner <span class=\"arithmatex\">\\(\\cos\\dfrac\\pi4\\)<\/span> et <span class=\"arithmatex\">\\(\\sin\\dfrac\\pi6\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{f'(x)=\\dfrac{-3}{(x-2)^2}}\\)<\/span> (retour N09)",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{\\tfrac{\\sqrt2}2}\\)<\/span> et <span class=\"arithmatex\">\\(\\boxed{\\tfrac12}\\)<\/span> (retour N16)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   },
   {
@@ -342,11 +342,11 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "D",
    "theme": "Réponses courtes — type épreuve",
    "type": "flash",
-   "enonce": "Une grandeur subit deux hausses successives de <span class=\"arithmatex\">\\(10\\,\\%\\)<\/span>. Donner la hausse globale.",
+   "enonce": "<span class=\"arithmatex\">\\(\\vec u\\begin{pmatrix}2\\\\5\\end{pmatrix}\\)<\/span> et <span class=\"arithmatex\">\\(\\vec v\\begin{pmatrix}3\\\\-1\\end{pmatrix}\\)<\/span>. Calculer <span class=\"arithmatex\">\\(\\vec u\\cdot\\vec v\\)<\/span>.",
    "contexte": [],
    "choix": [],
    "bonne": null,
-   "corrige": "<span class=\"arithmatex\">\\(\\boxed{+21\\,\\%}\\)<\/span> (retour N13)",
+   "corrige": "<span class=\"arithmatex\">\\(\\boxed{1}\\)<\/span> (retour N17)",
    "methode": "Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis."
   }
  ]
