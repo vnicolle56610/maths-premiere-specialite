@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "source": "PRONOTE",
+  "annee": "2026-2027",
+  "groupes": [
+    {
+      "id": "1S_A",
+      "libelle": "Groupe A"
+    },
+    {
+      "id": "1S_B",
+      "libelle": "Groupe B"
+    }
+  ],
+  "lectures": {
+    "1S_A": {
+      "date": "2026-12-14",
+      "titre": "N09 Dérivées usuelles : De f'(a) à la fonction dérivée",
+      "releve_le": "2026-12-15T00:36:18+01:00",
+      "ressources": [
+        {
+          "libelle": "Cours et TD",
+          "lien": "notions/N09-derivees-usuelles/#documents"
+        },
+        {
+          "libelle": "Entraînement court",
+          "lien": "automatismes/qcm-N09-derivees-usuelles/"
+        },
+        {
+          "libelle": "Parcours guidé",
+          "lien": "notions/N09-derivees-usuelles/#parcours-guide"
+        }
+      ],
+      "devoirs": [
+        {
+          "date": "2026-12-16",
+          "texte": "TD 8 et TD 9 (refaire - finir) ;"
+        }
+      ]
+    }
+  }
+}
