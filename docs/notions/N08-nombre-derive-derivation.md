@@ -59,7 +59,7 @@ La dérivation permet de décrire une variation instantanée. Cette notion intro
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTO-EVAL:START -->
-- 🎯 Évaluée au mini-test 3 du lundi 14 décembre : [voir le devoir blanc](../preparer-evaluation/index.md#mt3-2026-2027)
+- 🎯 Pour réviser : [devoir blanc du mini-test 3 du lundi 14 décembre 2026](../preparer-evaluation/index.md#mt3-2026-2027)
 <!-- AUTO-EVAL:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
