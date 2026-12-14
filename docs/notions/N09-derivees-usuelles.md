@@ -64,7 +64,7 @@ Des fiches pour reprendre la notion en autonomie : à la maison, après une abse
 **Pour réviser** : pour chaque bloc, tenter d'abord la dernière question sans aide. Si elle est réussie, passer au bloc suivant ; sinon, lire l'exemple résolu et faire tout le bloc. Terminer par les exercices du TD indiqués à côté des questions.
 
 - 📝 [Fiche 1 — Premières dérivées](../parcours-guide/PARCOURS_GUIDE_N09_FICHE_1.pdf) : Interpréter une pente sur une tangente, dériver les puissances usuelles, distinguer domaines de définition et de dérivabilité.
-- 📝 [Fiche 2 — Règles de dérivation](../parcours-guide/PARCOURS_GUIDE_N09_FICHE_2.pdf) : Dériver sommes, produits, inverses et quotients en suivant une méthode explicite, puis préparer le mini-test sur les variations.
+- 📝 [Fiche 2 — Règles de dérivation](../parcours-guide/PARCOURS_GUIDE_N09_FICHE_2.pdf) : Dériver sommes, produits, inverses et quotients en suivant une méthode explicite et en vérifiant les signes.
 - 📝 [Fiche 3 — Composées et choix](../parcours-guide/PARCOURS_GUIDE_N09_FICHE_3.pdf) : Dériver des compositions avec une fonction affine et reconnaître la règle de dérivation adaptée.
 - 📝 [Fiche passerelle — Choisir la règle](../parcours-guide/PARCOURS_GUIDE_N09_FICHE_4.pdf) : Comparer et justifier plusieurs méthodes de dérivation, puis choisir seul une stratégie sur des expressions nouvelles.
 
