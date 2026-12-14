@@ -15,9 +15,22 @@ Avant chaque mini-test et chaque devoir surveillé, un **devoir blanc** est mis 
 4. Apporter une question précise au cours suivant.
 
 <!-- AUTO-EVAL:START -->
+<div id="calendrier-evaluations" markdown="1">
+
 ## À venir
 
-### Mini-test 3 — lundi 14 décembre {#mt3-2026-2027}
+Aucune évaluation annoncée pour le moment : le prochain devoir blanc sera publié environ une semaine avant l'évaluation.
+
+## Pour réviser — évaluations passées
+
+Les devoirs blancs des évaluations passées restent en ligne pour les révisions.
+
+<details class="evaluation-archive" id="mt3-2026-2027" markdown="1">
+<summary>
+<span class="evaluation-archive-title">Mini-test 3 — lundi 14 décembre 2026</span>
+<span class="evaluation-archive-notions">N07 — Taux de variation · N08 — Nombre dérivé et dérivation · N04 — Repérage et vecteurs</span>
+<span class="evaluation-archive-hint">Documents, corrigés et conseils</span>
+</summary>
 
 **Mini-test · 30 min · calculatrice interdite**  
 Notions : [N07 — Taux de variation](../notions/N07-taux-de-variation.md) · [N08 — Nombre dérivé et dérivation](../notions/N08-nombre-derive-derivation.md) · [N04 — Repérage et vecteurs](../notions/N04-reperages-vecteurs.md)
@@ -25,9 +38,7 @@ Notions : [N07 — Taux de variation](../notions/N07-taux-de-variation.md) · [N
 - 📄 [Devoir blanc : fiche « Ce que je dois savoir faire » et sujet](2026-2027/DEVOIR_BLANC_MT3_1S.pdf)
 - ✅ [Corrigé et grille d'auto-évaluation](2026-2027/CORRIGE_DEVOIR_BLANC_MT3_1S.pdf)
 
-## Pour réviser — évaluations passées
-
-Les devoirs blancs des évaluations passées restent en ligne pour les révisions.
+</details>
 
 <details class="evaluation-archive" id="ds1-2026-2027" markdown="1">
 <summary>
@@ -96,4 +107,5 @@ Pas de devoir blanc pour cette évaluation.
 > Quelle fiche prendre ? Le parcours indiqué en classe. Sinon : R si l'équation et l'inéquation (questions B-2 et B-3) n'étaient pas réussies, C si une seule l'était, A si les deux l'étaient. Utile avant le DS1 : résoudre une inéquation jusqu'à l'ensemble des solutions. Ne lisez le corrigé qu'après avoir cherché.
 
 </details>
+</div>
 <!-- AUTO-EVAL:END -->
