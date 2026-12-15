@@ -41,6 +41,7 @@
       document.querySelector("#groupe-travail").focus();
     });
     choix.append(label, select);
+    choix.hidden = !!document.querySelector(".maths-fiches");
     zone.append(choix);
     const lecture = donnees.lectures[select.value];
     if (select.value && !lecture) {
@@ -89,6 +90,12 @@
     afficher();
   }
   document.addEventListener("maths:calendrier", afficher);
+  document.addEventListener("maths:fiches", afficher);
+  document.addEventListener("maths:classe", event => {
+    groupe = event.detail;
+    try { localStorage.setItem(cle, groupe); } catch (_) {}
+    afficher();
+  });
   document.addEventListener("visibilitychange", () => { if (!document.hidden) charger(); });
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", charger);
   else charger();

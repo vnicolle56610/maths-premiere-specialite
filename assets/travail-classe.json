@@ -36,7 +36,12 @@
           "date": "2026-12-16",
           "texte": "TD 8 et TD 9 (refaire - finir) ;"
         }
-      ]
+      ],
+      "fiche_seance": {
+        "lien": "seances/2026-2027/1S_A/2026-12-14.pdf?v=8e266e255caa",
+        "date": "2026-12-14",
+        "titre": "De f’(a) à la fonction dérivée"
+      }
     }
   }
 }
