@@ -1,0 +1,12 @@
+# Fiches élèves publiées, par classe ; horizon explicite de publication.
+annee: 2026-2027
+jusqu_au: '2027-07-31'
+classes:
+- id: 1S_A
+  libelle: Première — groupe A
+  documents:
+  - N09_DERIVEES_USUELLES/FICHES_SEANCE/FICHES_SEANCE_N09_1S_A.pdf
+- id: 1S_B
+  libelle: Première — groupe B
+  documents:
+  - N09_DERIVEES_USUELLES/FICHES_SEANCE/FICHES_SEANCE_N09_1S_B.pdf

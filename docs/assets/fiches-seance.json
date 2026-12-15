@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "annee": "2026-2027",
+  "classes": [
+    {
+      "id": "1S_A",
+      "libelle": "Première — groupe A",
+      "date_pronote": "2026-12-14",
+      "fiches": [
+        {
+          "date": "2026-12-14",
+          "notion": "N09",
+          "numero": 1,
+          "titre": "De f’(a) à la fonction dérivée",
+          "lien": "seances/2026-2027/1S_A/2026-12-14.pdf?v=8e266e255caa",
+          "empreinte_document": "1af2360ac90400204acd92d4794df363dd0b21f7ca4980821e989bd1147125eb",
+          "page_document": 1
+        },
+        {
+          "date": "2026-12-16",
+          "notion": "N09",
+          "numero": 2,
+          "titre": "Produit",
+          "lien": "seances/2026-2027/1S_A/2026-12-16.pdf?v=eb10dc30a73c",
+          "empreinte_document": "1af2360ac90400204acd92d4794df363dd0b21f7ca4980821e989bd1147125eb",
+          "page_document": 2
+        },
+        {
+          "date": "2027-01-04",
+          "notion": "N09",
+          "numero": 3,
+          "titre": "Inverse et quotient",
+          "lien": "seances/2026-2027/1S_A/2027-01-04.pdf?v=b0ac5ad1210d",
+          "empreinte_document": "1af2360ac90400204acd92d4794df363dd0b21f7ca4980821e989bd1147125eb",
+          "page_document": 3
+        },
+        {
+          "date": "2027-01-06",
+          "notion": "N09",
+          "numero": 4,
+          "titre": "Composée avec une fonction affine",
+          "lien": "seances/2026-2027/1S_A/2027-01-06.pdf?v=560e0315e059",
+          "empreinte_document": "1af2360ac90400204acd92d4794df363dd0b21f7ca4980821e989bd1147125eb",
+          "page_document": 4
+        },
+        {
+          "date": "2027-01-11",
+          "notion": "N09",
+          "numero": 5,
+          "titre": "Choisir la bonne règle",
+          "lien": "seances/2026-2027/1S_A/2027-01-11.pdf?v=53aff2fcf1be",
+          "empreinte_document": "1af2360ac90400204acd92d4794df363dd0b21f7ca4980821e989bd1147125eb",
+          "page_document": 5
+        },
+        {
+          "date": "2027-01-13",
+          "notion": "N09",
+          "numero": 6,
+          "titre": "Synthèse N09",
+          "lien": "seances/2026-2027/1S_A/2027-01-13.pdf?v=77e39f8d92df",
+          "empreinte_document": "1af2360ac90400204acd92d4794df363dd0b21f7ca4980821e989bd1147125eb",
+          "page_document": 6
+        }
+      ]
+    },
+    {
+      "id": "1S_B",
+      "libelle": "Première — groupe B",
+      "date_pronote": null,
+      "fiches": [
+        {
+          "date": "2026-12-14",
+          "notion": "N09",
+          "numero": 1,
+          "titre": "De f’(a) à la fonction dérivée",
+          "lien": "seances/2026-2027/1S_B/2026-12-14.pdf?v=6800e253e661",
+          "empreinte_document": "4fad24f4439d8c0dbec17e8c16546215e70144bcaf93f1ac1272c3489bd0401c",
+          "page_document": 1
+        },
+        {
+          "date": "2026-12-17",
+          "notion": "N09",
+          "numero": 2,
+          "titre": "Dérivées usuelles : je m’entraîne",
+          "lien": "seances/2026-2027/1S_B/2026-12-17.pdf?v=0db77b3214bf",
+          "empreinte_document": "4fad24f4439d8c0dbec17e8c16546215e70144bcaf93f1ac1272c3489bd0401c",
+          "page_document": 2
+        },
+        {
+          "date": "2026-12-18",
+          "notion": "N09",
+          "numero": 3,
+          "titre": "Somme, coefficient et produit",
+          "lien": "seances/2026-2027/1S_B/2026-12-18.pdf?v=6e96946d7451",
+          "empreinte_document": "4fad24f4439d8c0dbec17e8c16546215e70144bcaf93f1ac1272c3489bd0401c",
+          "page_document": 3
+        },
+        {
+          "date": "2027-01-04",
+          "notion": "N09",
+          "numero": 4,
+          "titre": "Inverse et quotient",
+          "lien": "seances/2026-2027/1S_B/2027-01-04.pdf?v=8d5d5e3a5eee",
+          "empreinte_document": "4fad24f4439d8c0dbec17e8c16546215e70144bcaf93f1ac1272c3489bd0401c",
+          "page_document": 4
+        },
+        {
+          "date": "2027-01-07",
+          "notion": "N09",
+          "numero": 5,
+          "titre": "Quotients : je m’entraîne",
+          "lien": "seances/2026-2027/1S_B/2027-01-07.pdf?v=97f6fe2d6b8c",
+          "empreinte_document": "4fad24f4439d8c0dbec17e8c16546215e70144bcaf93f1ac1272c3489bd0401c",
+          "page_document": 5
+        },
+        {
+          "date": "2027-01-08",
+          "notion": "N09",
+          "numero": 6,
+          "titre": "Composée avec une fonction affine",
+          "lien": "seances/2026-2027/1S_B/2027-01-08.pdf?v=95260dbf1979",
+          "empreinte_document": "4fad24f4439d8c0dbec17e8c16546215e70144bcaf93f1ac1272c3489bd0401c",
+          "page_document": 6
+        },
+        {
+          "date": "2027-01-11",
+          "notion": "N09",
+          "numero": 7,
+          "titre": "Choisir la bonne règle",
+          "lien": "seances/2026-2027/1S_B/2027-01-11.pdf?v=e3b6aaaaaa96",
+          "empreinte_document": "4fad24f4439d8c0dbec17e8c16546215e70144bcaf93f1ac1272c3489bd0401c",
+          "page_document": 7
+        },
+        {
+          "date": "2027-01-14",
+          "notion": "N09",
+          "numero": 8,
+          "titre": "Je m’entraîne : tangentes et dérivées",
+          "lien": "seances/2026-2027/1S_B/2027-01-14.pdf?v=7ffbc9e03377",
+          "empreinte_document": "4fad24f4439d8c0dbec17e8c16546215e70144bcaf93f1ac1272c3489bd0401c",
+          "page_document": 8
+        },
+        {
+          "date": "2027-01-15",
+          "notion": "N09",
+          "numero": 9,
+          "titre": "Je prépare le mini-test 4",
+          "lien": "seances/2026-2027/1S_B/2027-01-15.pdf?v=85da976a945c",
+          "empreinte_document": "4fad24f4439d8c0dbec17e8c16546215e70144bcaf93f1ac1272c3489bd0401c",
+          "page_document": 9
+        }
+      ]
+    }
+  ]
+}
