@@ -2,7 +2,7 @@
 (function () {
   "use strict";
   const url = new URL("../assets/travail-classe.json", document.currentScript.src);
-  const cle = "maths-premiere-specialite:groupe";
+  const cle = location.pathname.split("/").filter(Boolean)[0] + ":groupe";
   let donnees;
   let groupe = "";
   try { groupe = localStorage.getItem(cle) || ""; } catch (_) {}
@@ -21,11 +21,11 @@
     accueil.querySelector(".maths-travail")?.remove();
     const zone = element("div", "", "maths-travail");
     const choix = element("div", "", "maths-travail-choix");
-    const label = element("label", "Mon groupe");
+    const label = element("label", "Ma classe");
     label.htmlFor = "groupe-travail";
     const select = element("select");
     select.id = "groupe-travail";
-    const vide = element("option", "Choisir mon groupe");
+    const vide = element("option", "Choisir ma classe");
     vide.value = "";
     select.append(vide);
     for (const info of donnees.groupes) {
@@ -45,7 +45,7 @@
     zone.append(choix);
     const lecture = donnees.lectures[select.value];
     if (select.value && !lecture) {
-      zone.append(element("p", "Le cahier de textes de ce groupe n’est pas encore repris ici. Consultez PRONOTE pour le travail en cours."));
+      zone.append(element("p", "Le cahier de textes de cette classe n’est pas encore repris ici. Consultez PRONOTE pour le travail en cours."));
     } else if (lecture) {
       const jour = window.mathsCalendrier.jourParis(new Date());
       const age = (new Date(jour + "T12:00:00Z") - new Date(lecture.date + "T12:00:00Z")) / 86400000;

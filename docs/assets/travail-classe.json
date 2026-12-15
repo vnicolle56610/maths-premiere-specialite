@@ -5,18 +5,18 @@
   "groupes": [
     {
       "id": "1S_A",
-      "libelle": "Groupe A"
+      "libelle": "Première — groupe A"
     },
     {
       "id": "1S_B",
-      "libelle": "Groupe B"
+      "libelle": "Première — groupe B"
     }
   ],
   "lectures": {
     "1S_A": {
       "date": "2026-12-14",
       "titre": "N09 Dérivées usuelles : De f'(a) à la fonction dérivée",
-      "releve_le": "2026-12-15T00:36:18+01:00",
+      "releve_le": "2026-12-15T01:33:55+01:00",
       "ressources": [
         {
           "libelle": "Cours et TD",
@@ -39,6 +39,36 @@
       ],
       "fiche_seance": {
         "lien": "seances/2026-2027/1S_A/2026-12-14.pdf?v=8e266e255caa",
+        "date": "2026-12-14",
+        "titre": "De f’(a) à la fonction dérivée"
+      }
+    },
+    "1S_B": {
+      "date": "2026-12-14",
+      "titre": "N09 Dérivées usuelles : De f'(a) à la fonction dérivée",
+      "releve_le": "2026-12-15T01:33:56+01:00",
+      "ressources": [
+        {
+          "libelle": "Cours et TD",
+          "lien": "notions/N09-derivees-usuelles/#documents"
+        },
+        {
+          "libelle": "Entraînement court",
+          "lien": "automatismes/qcm-N09-derivees-usuelles/"
+        },
+        {
+          "libelle": "Parcours guidé",
+          "lien": "notions/N09-derivees-usuelles/#parcours-guide"
+        }
+      ],
+      "devoirs": [
+        {
+          "date": "2026-12-17",
+          "texte": "TD 3 ; TD 7 (de mémoire)."
+        }
+      ],
+      "fiche_seance": {
+        "lien": "seances/2026-2027/1S_B/2026-12-14.pdf?v=cee6ecc7f17b",
         "date": "2026-12-14",
         "titre": "De f’(a) à la fonction dérivée"
       }
