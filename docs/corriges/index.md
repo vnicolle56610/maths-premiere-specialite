@@ -64,4 +64,12 @@ Corrigés destinés aux élèves, classés par notion.
 ## N08 — Nombre dérivé et dérivation
 
 - [Corrigé TD N08](CORRIGE_TD_N08_NOMBRE_DERIVE_DERIVATION.pdf)
+
+## N09 — Dérivées usuelles
+
+- [Corrigé TD N09](CORRIGE_TD_N09_DERIVEES_USUELLES.pdf)
+- [Corrigé parcours guidé N09 — Fiche 1 — Premières dérivées](../parcours-guide/PARCOURS_GUIDE_N09_FICHE_1_CORRIGE.pdf)
+- [Corrigé parcours guidé N09 — Fiche 2 — Règles de dérivation](../parcours-guide/PARCOURS_GUIDE_N09_FICHE_2_CORRIGE.pdf)
+- [Corrigé parcours guidé N09 — Fiche 3 — Composées et choix](../parcours-guide/PARCOURS_GUIDE_N09_FICHE_3_CORRIGE.pdf)
+- [Corrigé parcours guidé N09 — Fiche passerelle — Choisir la règle](../parcours-guide/PARCOURS_GUIDE_N09_FICHE_4_CORRIGE.pdf)
 <!-- AUTO-DOCS:END -->

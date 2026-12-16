@@ -220,11 +220,20 @@
       "automatismes": [
         "AUTOMATISMES_N09_DERIVEES_USUELLES.pdf"
       ],
+      "corrige_td": [
+        "CORRIGE_TD_N09_DERIVEES_USUELLES.pdf"
+      ],
       "parcours": [
         "PARCOURS_GUIDE_N09_FICHE_1.pdf",
         "PARCOURS_GUIDE_N09_FICHE_2.pdf",
         "PARCOURS_GUIDE_N09_FICHE_3.pdf",
         "PARCOURS_GUIDE_N09_FICHE_4.pdf"
+      ],
+      "corrige_parcours": [
+        "PARCOURS_GUIDE_N09_FICHE_1_CORRIGE.pdf",
+        "PARCOURS_GUIDE_N09_FICHE_2_CORRIGE.pdf",
+        "PARCOURS_GUIDE_N09_FICHE_3_CORRIGE.pdf",
+        "PARCOURS_GUIDE_N09_FICHE_4_CORRIGE.pdf"
       ]
     },
     "N10": {

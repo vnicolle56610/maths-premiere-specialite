@@ -50,6 +50,7 @@ Les dérivées usuelles fournissent une boîte à outils pour étudier rapidemen
 <!-- AUTO-DOCS:START -->
 - [Cours N09 — Dérivées usuelles](../cours/COURS_N09_DERIVEES_USUELLES.pdf)
 - [TD N09 — Dérivées usuelles](../td/TD_N09_DERIVEES_USUELLES.pdf)
+- [Corrigé TD N09](../corriges/CORRIGE_TD_N09_DERIVEES_USUELLES.pdf)
 <!-- AUTO-DOCS:END -->
 
 <!-- AUTOMATISMES-WEB:START -->
@@ -63,12 +64,12 @@ Des fiches pour reprendre la notion en autonomie : à la maison, après une abse
 
 **Pour réviser** : pour chaque bloc, tenter d'abord la dernière question sans aide. Si elle est réussie, passer au bloc suivant ; sinon, lire l'exemple résolu et faire tout le bloc. Terminer par les exercices du TD indiqués à côté des questions.
 
-- 📝 [Fiche 1 — Premières dérivées](../parcours-guide/PARCOURS_GUIDE_N09_FICHE_1.pdf) : Interpréter une pente sur une tangente, dériver les puissances usuelles, distinguer domaines de définition et de dérivabilité.
-- 📝 [Fiche 2 — Règles de dérivation](../parcours-guide/PARCOURS_GUIDE_N09_FICHE_2.pdf) : Dériver sommes, produits, inverses et quotients en suivant une méthode explicite et en vérifiant les signes.
-- 📝 [Fiche 3 — Composées et choix](../parcours-guide/PARCOURS_GUIDE_N09_FICHE_3.pdf) : Dériver des compositions avec une fonction affine et reconnaître la règle de dérivation adaptée.
-- 📝 [Fiche passerelle — Choisir la règle](../parcours-guide/PARCOURS_GUIDE_N09_FICHE_4.pdf) : Comparer et justifier plusieurs méthodes de dérivation, puis choisir seul une stratégie sur des expressions nouvelles.
+- 📝 [Fiche 1 — Premières dérivées](../parcours-guide/PARCOURS_GUIDE_N09_FICHE_1.pdf) · ✔️ [corrigé](../parcours-guide/PARCOURS_GUIDE_N09_FICHE_1_CORRIGE.pdf) : Interpréter une pente sur une tangente, dériver les puissances usuelles, distinguer domaines de définition et de dérivabilité.
+- 📝 [Fiche 2 — Règles de dérivation](../parcours-guide/PARCOURS_GUIDE_N09_FICHE_2.pdf) · ✔️ [corrigé](../parcours-guide/PARCOURS_GUIDE_N09_FICHE_2_CORRIGE.pdf) : Dériver sommes, produits, inverses et quotients en suivant une méthode explicite et en vérifiant les signes.
+- 📝 [Fiche 3 — Composées et choix](../parcours-guide/PARCOURS_GUIDE_N09_FICHE_3.pdf) · ✔️ [corrigé](../parcours-guide/PARCOURS_GUIDE_N09_FICHE_3_CORRIGE.pdf) : Dériver des compositions avec une fonction affine et reconnaître la règle de dérivation adaptée.
+- 📝 [Fiche passerelle — Choisir la règle](../parcours-guide/PARCOURS_GUIDE_N09_FICHE_4.pdf) · ✔️ [corrigé](../parcours-guide/PARCOURS_GUIDE_N09_FICHE_4_CORRIGE.pdf) : Comparer et justifier plusieurs méthodes de dérivation, puis choisir seul une stratégie sur des expressions nouvelles.
 
-À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier.
+À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier. Ne lire le corrigé qu'après avoir cherché.
 <!-- PARCOURS-GUIDE:END -->
 
 ## Notions essentielles
