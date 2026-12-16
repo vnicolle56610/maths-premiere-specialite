@@ -14,9 +14,9 @@
   ],
   "lectures": {
     "1S_A": {
-      "date": "2026-12-14",
-      "titre": "N09 Dérivées usuelles : De f'(a) à la fonction dérivée",
-      "releve_le": "2026-12-15T22:16:52+01:00",
+      "date": "2026-12-16",
+      "titre": "N09 Dérivées usuelles :  produit",
+      "releve_le": "2026-12-16T09:39:36+01:00",
       "ressources": [
         {
           "libelle": "Cours et TD",
@@ -33,20 +33,20 @@
       ],
       "devoirs": [
         {
-          "date": "2026-12-16",
-          "texte": "TD 8 et TD 9 (refaire - finir) ;"
+          "date": "2027-01-04",
+          "texte": "Leçon du jour\nTD 16 ; TD 34."
         }
       ],
       "fiche_seance": {
-        "lien": "seances/2026-2027/1S_A/2026-12-14.pdf?v=526433339de5",
-        "date": "2026-12-14",
-        "titre": "De f’(a) à la fonction dérivée"
+        "lien": "seances/2026-2027/1S_A/2026-12-16.pdf?v=6f598068a237",
+        "date": "2026-12-16",
+        "titre": "produit"
       }
     },
     "1S_B": {
       "date": "2026-12-14",
       "titre": "N09 Dérivées usuelles : De f'(a) à la fonction dérivée",
-      "releve_le": "2026-12-15T22:16:59+01:00",
+      "releve_le": "2026-12-15T23:01:13+01:00",
       "ressources": [
         {
           "libelle": "Cours et TD",
@@ -68,7 +68,7 @@
         }
       ],
       "fiche_seance": {
-        "lien": "seances/2026-2027/1S_B/2026-12-14.pdf?v=767c6a0d4e17",
+        "lien": "seances/2026-2027/1S_B/2026-12-14.pdf?v=c09e29a51bf6",
         "date": "2026-12-14",
         "titre": "De f’(a) à la fonction dérivée"
       }
