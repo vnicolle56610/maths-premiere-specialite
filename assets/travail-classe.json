@@ -46,7 +46,7 @@
     "1S_B": {
       "date": "2026-12-17",
       "titre": "N09 Dérivées usuelles : Dérivées usuelles : je m'entraîne",
-      "releve_le": "2026-12-17T00:04:46+01:00",
+      "releve_le": "2026-12-17T15:33:07+01:00",
       "ressources": [
         {
           "libelle": "Cours et TD",
@@ -64,11 +64,11 @@
       "devoirs": [
         {
           "date": "2026-12-18",
-          "texte": "TD 9 (fin)."
+          "texte": "TD 9 (fin).\n\n( NB les fiches de cours et les parcours guidés sont en ligne )\n\nComment mémoriser : https://www.youtube.com/watch?v=RVB3PBPxMWg"
         }
       ],
       "fiche_seance": {
-        "lien": "seances/2026-2027/1S_B/2026-12-17.pdf?v=d17a2c1d7947",
+        "lien": "seances/2026-2027/1S_B/2026-12-17.pdf?v=ae9805b9d9fd",
         "date": "2026-12-17",
         "titre": "Dérivées usuelles : je m’entraîne"
       }
