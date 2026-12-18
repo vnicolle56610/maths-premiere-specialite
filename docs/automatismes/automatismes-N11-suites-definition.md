@@ -1,11 +1,11 @@
 ---
 title: "Automatismes Première spécialité – Suites : définition et premiers raisonnements : exercices corrigés et entraînement interactif"
-description: "24 questions d'automatismes de Première spécialité (suites : définition et premiers raisonnements), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
+description: "36 questions d'automatismes de Première spécialité (suites : définition et premiers raisonnements), sans calculatrice, en 6 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N11 — Suites : définition et premiers raisonnements
 
-24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
+36 questions **sans calculatrice**, réparties en 6 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
 [⚡ Faire l'entraînement interactif](qcm-N11-suites-definition.md){ .md-button .md-button--primary }
@@ -21,9 +21,9 @@ description: "24 questions d'automatismes de Première spécialité (suites : d�
 **Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
-<div class="auto-figure"><img src="../figures/N11-suites-definition-7198970ab6.svg" alt="Figure de la série A" width="373"></div>
+<div class="auto-figure"><img src="../figures/N11-suites-definition-bd4caf9f1e.svg" alt="Figure de la série A" width="373"></div>
 
-<div class="auto-figure"><img src="../figures/N11-suites-definition-b16446e971.svg" alt="Figure de la série A" width="378"></div>
+<div class="auto-figure"><img src="../figures/N11-suites-definition-b4199e5023.svg" alt="Figure de la série A" width="378"></div>
 
 <ol class="auto-questions">
 <li value="1">Soit <span class="arithmatex">\(f(x)=2x^2-3x\)</span>. Calculer <span class="arithmatex">\(f(-2)\)</span>.</li>
@@ -151,6 +151,76 @@ description: "24 questions d'automatismes de Première spécialité (suites : d�
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
+
+## Série R1 — Reprise : variations et extremums
+
+<p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
+
+<div class="auto-consigne" markdown>
+**Consigne.** Notions des chapitres précédents : écrire seulement le résultat.
+</div>
+
+<ol class="auto-questions">
+<li value="1">Une population de <span class="arithmatex">\(2\,000\)</span> individus augmente de <span class="arithmatex">\(5\,\%\)</span> par an. Donner l'effectif au bout de <span class="arithmatex">\(2\)</span> ans.</li>
+<li value="2">Soit <span class="arithmatex">\(f(x)=x^2-6x+1\)</span>. Donner les variations de <span class="arithmatex">\(f\)</span> sur <span class="arithmatex">\(\mathbb R\)</span>.</li>
+<li value="3">Donner le minimum de cette fonction <span class="arithmatex">\(f\)</span>.</li>
+<li value="4">Soit <span class="arithmatex">\(g(x)=x^3-12x\)</span>. Pour quelles valeurs de <span class="arithmatex">\(x\)</span> a-t-on <span class="arithmatex">\(g'(x)=0\)</span> ?</li>
+<li value="5">Donner le maximum local de <span class="arithmatex">\(g\)</span> et la valeur de <span class="arithmatex">\(x\)</span> où il est atteint.</li>
+<li value="6">Soit <span class="arithmatex">\(h(x)=x+\dfrac4x\)</span>, pour <span class="arithmatex">\(x&gt;0\)</span>. Donner le minimum de <span class="arithmatex">\(h\)</span>.</li>
+</ol>
+
+??? tip "Coup de pouce"
+
+    <p><strong>Conseils</strong></p><ul><li><span class="arithmatex">\(f'&gt;0\)</span> : <span class="arithmatex">\(f\)</span> croissante ; <span class="arithmatex">\(f'&lt;0\)</span> : <span class="arithmatex">\(f\)</span> décroissante.</li><li>Extremum local : <span class="arithmatex">\(f'\)</span> s'annule en changeant de signe.</li><li>Augmenter de <span class="arithmatex">\(5\,\%\)</span> : multiplier par <span class="arithmatex">\(1{,}05\)</span>.</li></ul>
+    <p><strong>Vigilance</strong></p><ul><li>Q1 : pas <span class="arithmatex">\(2\,000+2\times100\)</span>.</li><li>Q5 : <span class="arithmatex">\(g(-2)=-8+24\)</span>.</li></ul>
+
+??? success "Corrigé de la série R1"
+
+    <ol class="auto-corrige">
+    <li value="1"><span class="arithmatex">\(2\,000\times1{,}05^2=\)</span><wbr><span class="arithmatex">\(\boxed{2\,205}\)</span> (évolutions)</li>
+    <li value="2"><span class="arithmatex">\(f'(x)=2x-6\)</span> : <span class="arithmatex">\(f\)</span> <strong class="auto-resultat">décroissante sur <span class="arithmatex">\(]-\infty\,;\,3]\)</span>, croissante sur <span class="arithmatex">\([3\,;\,+\infty[\)</span></strong> (N10)</li>
+    <li value="3"><span class="arithmatex">\(f(3)=\boxed{-8}\)</span> (N10)</li>
+    <li value="4"><span class="arithmatex">\(3x^2-12=0\)</span> : <span class="arithmatex">\(\boxed{x=-2}\)</span> ou <span class="arithmatex">\(\boxed{x=2}\)</span> (N09)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{g(-2)=16}\)</span>, en <span class="arithmatex">\(\boxed{x=-2}\)</span> (N10)</li>
+    <li value="6"><span class="arithmatex">\(h'(x)=\)</span><wbr><span class="arithmatex">\(1-\dfrac4{x^2}=\)</span><wbr><span class="arithmatex">\(\dfrac{x^2-4}{x^2}\)</span>, nulle en <span class="arithmatex">\(2\)</span> : minimum <span class="arithmatex">\(\boxed{h(2)=4}\)</span> (N10)</li>
+    </ol>
+    <div class="auto-methode"><strong>Méthode.</strong> Q6 : <span class="arithmatex">\(h'(x)&lt;0\)</span> sur <span class="arithmatex">\(]0\,;\,2[\)</span> et <span class="arithmatex">\(h'(x)&gt;0\)</span> sur <span class="arithmatex">\(]2\,;\,+\infty[\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q1 : deux hausses successives de <span class="arithmatex">\(5\,\%\)</span> ne font pas <span class="arithmatex">\(10\,\%\)</span>.</div>
+
+## Série R2 — Reprise : second degré, vecteurs, probabilités
+
+<p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
+
+<div class="auto-consigne" markdown>
+**Consigne.** Notions des chapitres précédents : écrire seulement le résultat.
+</div>
+
+<ol class="auto-questions">
+<li value="1"><span class="arithmatex">\(A\)</span> et <span class="arithmatex">\(B\)</span> sont incompatibles, <span class="arithmatex">\(P(A)=0{,}3\)</span> et <span class="arithmatex">\(P(B)=0{,}5\)</span>. Donner <span class="arithmatex">\(P(A\cup B)\)</span>.</li>
+<li value="2">Résoudre <span class="arithmatex">\(3x^2-12=0\)</span>.</li>
+<li value="3">Résoudre <span class="arithmatex">\(x^2+x-6=0\)</span>.</li>
+<li value="4">Sans calculer les racines, donner leur somme et leur produit pour <span class="arithmatex">\(2x^2-7x+3\)</span>.</li>
+<li value="5">Avec <span class="arithmatex">\(A(2\,;\,-1)\)</span> et <span class="arithmatex">\(B(-3\,;\,4)\)</span>, donner les coordonnées de <span class="arithmatex">\(\overrightarrow{AB}\)</span> et le coefficient directeur de <span class="arithmatex">\((AB)\)</span>.</li>
+<li value="6">Déterminer <span class="arithmatex">\(c\)</span> pour que <span class="arithmatex">\(1\)</span> soit racine de <span class="arithmatex">\(2x^2-5x+c\)</span>, puis donner l'autre racine.</li>
+</ol>
+
+??? tip "Coup de pouce"
+
+    <p><strong>Conseils</strong></p><ul><li>Incompatibles : <span class="arithmatex">\(P(A\cup B)=P(A)+P(B)\)</span>.</li><li>Racines de <span class="arithmatex">\(ax^2+bx+c\)</span> : somme <span class="arithmatex">\(-\frac ba\)</span>, produit <span class="arithmatex">\(\frac ca\)</span>.</li><li>Une racine connue : remplacer <span class="arithmatex">\(x\)</span> par sa valeur.</li></ul>
+    <p><strong>Vigilance</strong></p><ul><li>Q4 : signe « <span class="arithmatex">\(-\)</span> » dans la somme.</li><li>Q5 : coordonnées de <span class="arithmatex">\(B\)</span> moins celles de <span class="arithmatex">\(A\)</span>.</li></ul>
+
+??? success "Corrigé de la série R2"
+
+    <ol class="auto-corrige">
+    <li value="1"><span class="arithmatex">\(\boxed{0{,}8}\)</span> (probabilités)</li>
+    <li value="2"><span class="arithmatex">\(x^2=4\)</span> : <span class="arithmatex">\(\boxed{x=-2}\)</span> ou <span class="arithmatex">\(\boxed{x=2}\)</span> (N02)</li>
+    <li value="3">Discriminant : <span class="arithmatex">\(\Delta=25\)</span> ; <span class="arithmatex">\(\boxed{x=-3}\)</span> ou <span class="arithmatex">\(\boxed{x=2}\)</span> (N06)</li>
+    <li value="4">Somme <span class="arithmatex">\(\boxed{\frac72}\)</span>, produit <span class="arithmatex">\(\boxed{\frac32}\)</span> (N06)</li>
+    <li value="5"><span class="arithmatex">\(\overrightarrow{AB}\left(\begin{smallmatrix}-5\\5\end{smallmatrix}\right)\)</span> ; coefficient directeur <span class="arithmatex">\(\frac{5}{-5}=\boxed{-1}\)</span> (N04, N07)</li>
+    <li value="6"><span class="arithmatex">\(2-5+c=0\)</span> : <span class="arithmatex">\(\boxed{c=3}\)</span> ; produit <span class="arithmatex">\(\frac32\)</span>, autre racine <span class="arithmatex">\(\boxed{\frac32}\)</span> (N06)</li>
+    </ol>
+    <div class="auto-methode"><strong>Méthode.</strong> Q6 : avec le produit des racines, l'autre racine s'obtient sans résoudre.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q2 : deux solutions, opposées.</div>
 
 ---
 

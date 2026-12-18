@@ -1,11 +1,11 @@
 ---
 title: "Automatismes Première spécialité – Dérivées usuelles : exercices corrigés et entraînement interactif"
-description: "24 questions d'automatismes de Première spécialité (dérivées usuelles), sans calculatrice, en 4 séries chronométrées, avec corrigés détaillés et entraînement interactif."
+description: "42 questions d'automatismes de Première spécialité (dérivées usuelles), sans calculatrice, en 7 séries chronométrées, avec corrigés détaillés et entraînement interactif."
 ---
 
 # Automatismes N09 — Dérivées usuelles
 
-24 questions **sans calculatrice**, réparties en 4 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
+42 questions **sans calculatrice**, réparties en 7 séries courtes à faire en quelques minutes. Chercher d'abord seul, puis ouvrir le corrigé.
 
 <div class="auto-actions" markdown>
 [⚡ Faire l'entraînement interactif](qcm-N09-derivees-usuelles.md){ .md-button .md-button--primary }
@@ -21,9 +21,9 @@ description: "24 questions d'automatismes de Première spécialité (dérivées 
 **Consigne.** Notions des chapitres précédents. Écrire seulement le résultat demandé. Calculatrice interdite.
 </div>
 
-<div class="auto-figure"><img src="../figures/N09-derivees-usuelles-139399472d.svg" alt="Figure de la série A" width="328"></div>
+<div class="auto-figure"><img src="../figures/N09-derivees-usuelles-68b7c471b1.svg" alt="Figure de la série A" width="328"></div>
 
-<div class="auto-figure"><img src="../figures/N09-derivees-usuelles-9862ee5a88.svg" alt="Figure de la série A" width="338"></div>
+<div class="auto-figure"><img src="../figures/N09-derivees-usuelles-6a038f54c7.svg" alt="Figure de la série A" width="338"></div>
 
 <ol class="auto-questions">
 <li value="1">La tangente à la courbe de <span class="arithmatex">\(f\)</span> en <span class="arithmatex">\(x=2\)</span> a pour équation <span class="arithmatex">\(y=-3x+5\)</span>. Donner <span class="arithmatex">\(f'(2)\)</span> et <span class="arithmatex">\(f(2)\)</span>.</li>
@@ -151,6 +151,111 @@ description: "24 questions d'automatismes de Première spécialité (dérivées 
     </ol>
     <div class="auto-methode"><strong>Méthode.</strong> Après la série : expliquer une réponse en une phrase, avec un vocabulaire précis.</div>
     <div class="auto-vigilance"><strong>Vigilance.</strong> Cette reprise de rédaction est formative ; elle ne change pas la réussite aux automatismes.</div>
+
+## Série R1 — Reprise : taux de variation et tangente
+
+<p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
+
+<div class="auto-consigne" markdown>
+**Consigne.** Notions des chapitres précédents : écrire seulement le résultat.
+</div>
+
+<ol class="auto-questions">
+<li value="1">Un prix augmente de <span class="arithmatex">\(20\,\%\)</span>, puis baisse de <span class="arithmatex">\(20\,\%\)</span>. Donner l'évolution globale en pourcentage.</li>
+<li value="2">Calculer le taux de variation de <span class="arithmatex">\(x\mapsto x^2\)</span> entre <span class="arithmatex">\(1\)</span> et <span class="arithmatex">\(4\)</span>.</li>
+<li value="3">Pour <span class="arithmatex">\(h\neq0\)</span>, simplifier <span class="arithmatex">\(\dfrac{(3+h)^2-9}{h}\)</span>.</li>
+<li value="4"><span class="arithmatex">\(f(2)=3\)</span> et <span class="arithmatex">\(f'(2)=-1\)</span>. Donner l'équation réduite de la tangente à <span class="arithmatex">\(\mathscr C_f\)</span> au point d'abscisse <span class="arithmatex">\(2\)</span>.</li>
+<li value="5">La tangente à <span class="arithmatex">\(\mathscr C_f\)</span> au point <span class="arithmatex">\(A(1\,;\,2)\)</span> passe par <span class="arithmatex">\(B(3\,;\,8)\)</span>. Donner <span class="arithmatex">\(f(1)\)</span> et <span class="arithmatex">\(f'(1)\)</span>.</li>
+<li value="6">En quel point d'abscisse <span class="arithmatex">\(a\)</span> la tangente à la parabole d'équation <span class="arithmatex">\(y=x^2\)</span> est-elle parallèle à la droite <span class="arithmatex">\(y=6x-1\)</span> ?</li>
+</ol>
+
+??? tip "Coup de pouce"
+
+    <p><strong>Conseils</strong></p><ul><li>Taux de variation : <span class="arithmatex">\(\dfrac{f(b)-f(a)}{b-a}\)</span>.</li><li>Tangente en <span class="arithmatex">\(a\)</span> : <span class="arithmatex">\(y=f'(a)(x-a)+f(a)\)</span>.</li><li>Droites parallèles : même coefficient directeur.</li></ul>
+    <p><strong>Vigilance</strong></p><ul><li>Q1 : <span class="arithmatex">\(+20\,\%\)</span> puis <span class="arithmatex">\(-20\,\%\)</span> ne se compensent pas.</li><li>Q3 : développer <span class="arithmatex">\((3+h)^2\)</span> avant de simplifier.</li></ul>
+
+??? success "Corrigé de la série R1"
+
+    <ol class="auto-corrige">
+    <li value="1"><span class="arithmatex">\(1{,}2\times0{,}8=0{,}96\)</span> : <span class="arithmatex">\(\boxed{-4\,\%}\)</span> (évolutions)</li>
+    <li value="2"><span class="arithmatex">\(\dfrac{16-1}{4-1}=\)</span><wbr><span class="arithmatex">\(\boxed{5}\)</span> (N07)</li>
+    <li value="3"><span class="arithmatex">\(\dfrac{6h+h^2}{h}=\)</span><wbr><span class="arithmatex">\(\boxed{6+h}\)</span> (N08 : vers <span class="arithmatex">\(f'(3)=6\)</span>)</li>
+    <li value="4"><span class="arithmatex">\(y=-(x-2)+3\)</span>, soit <span class="arithmatex">\(\boxed{y=-x+5}\)</span> (N08)</li>
+    <li value="5"><span class="arithmatex">\(\boxed{f(1)=2}\)</span> et <span class="arithmatex">\(\boxed{f'(1)=\frac{8-2}{3-1}=3}\)</span> (N08)</li>
+    <li value="6">Pente de la tangente : <span class="arithmatex">\(2a\)</span> ; <span class="arithmatex">\(2a=6\)</span>, donc <span class="arithmatex">\(\boxed{a=3}\)</span> (N08)</li>
+    </ol>
+    <div class="auto-methode"><strong>Méthode.</strong> <span class="arithmatex">\(f'(a)\)</span> est le coefficient directeur de la tangente au point d'abscisse <span class="arithmatex">\(a\)</span>.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q5 : <span class="arithmatex">\(A\)</span> est le point de contact : son ordonnée est <span class="arithmatex">\(f(1)\)</span>.</div>
+
+## Série R2 — Reprise : second degré
+
+<p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
+
+<div class="auto-consigne" markdown>
+**Consigne.** Notions des chapitres précédents : écrire seulement le résultat.
+</div>
+
+<ol class="auto-questions">
+<li value="1">Développer <span class="arithmatex">\(\left(\sqrt3-1\right)^2\)</span>.</li>
+<li value="2">Donner la forme canonique de <span class="arithmatex">\(x^2-6x+11\)</span>.</li>
+<li value="3">Résoudre <span class="arithmatex">\(2x^2-5x-3=0\)</span>.</li>
+<li value="4">Factoriser <span class="arithmatex">\(2x^2-5x-3\)</span>.</li>
+<li value="5">Donner les coordonnées du sommet de la parabole d'équation <span class="arithmatex">\(y=-2(x+1)^2+5\)</span>, puis l'extremum.</li>
+<li value="6">Pour quelles valeurs de <span class="arithmatex">\(m\)</span> l'équation <span class="arithmatex">\(x^2+mx+4=0\)</span> a-t-elle une seule solution ?</li>
+</ol>
+
+??? tip "Coup de pouce"
+
+    <p><strong>Conseils</strong></p><ul><li>Forme canonique : <span class="arithmatex">\(a(x-\alpha)^2+\beta\)</span>.</li><li>Racines <span class="arithmatex">\(x_1\)</span>, <span class="arithmatex">\(x_2\)</span> : <span class="arithmatex">\(ax^2+bx+c=\)</span><wbr><span class="arithmatex">\(a(x-x_1)(x-x_2)\)</span>.</li><li>Une seule solution : discriminant nul.</li></ul>
+    <p><strong>Vigilance</strong></p><ul><li>Q4 : ne pas oublier le coefficient <span class="arithmatex">\(2\)</span>.</li><li>Q5 : <span class="arithmatex">\((x+1)^2=(x-(-1))^2\)</span>.</li></ul>
+
+??? success "Corrigé de la série R2"
+
+    <ol class="auto-corrige">
+    <li value="1"><span class="arithmatex">\(\boxed{4-2\sqrt3}\)</span> (N02)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{(x-3)^2+2}\)</span> (N05)</li>
+    <li value="3">Discriminant : <span class="arithmatex">\(\Delta=25+24=49\)</span> ; <span class="arithmatex">\(\boxed{x=-\frac12}\)</span> ou <span class="arithmatex">\(\boxed{x=3}\)</span> (N06)</li>
+    <li value="4"><span class="arithmatex">\(\boxed{2(x-3)\left(x+\frac12\right)}=\)</span><wbr><span class="arithmatex">\((x-3)(2x+1)\)</span> (N06)</li>
+    <li value="5">Sommet <span class="arithmatex">\(\boxed{(-1\,;\,5)}\)</span> ; maximum <span class="arithmatex">\(\boxed{5}\)</span> (N05)</li>
+    <li value="6"><span class="arithmatex">\(\Delta=m^2-16=0\)</span> : <span class="arithmatex">\(\boxed{m=-4}\)</span> ou <span class="arithmatex">\(\boxed{m=4}\)</span> (N06)</li>
+    </ol>
+    <div class="auto-methode"><strong>Méthode.</strong> <span class="arithmatex">\(a&lt;0\)</span> : la parabole est tournée vers le bas, le sommet donne un maximum.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q6 : deux valeurs de <span class="arithmatex">\(m\)</span> conviennent.</div>
+
+## Série R3 — Reprise : repérage et vecteurs
+
+<p class="auto-meta">⏱ 7 min · Calculatrice interdite</p>
+
+<div class="auto-consigne" markdown>
+**Consigne.** Notions des chapitres précédents : écrire seulement le résultat.
+</div>
+
+<ol class="auto-questions">
+<li value="1">Notes <span class="arithmatex">\(12\)</span> ; <span class="arithmatex">\(15\)</span> ; <span class="arithmatex">\(9\)</span> ; <span class="arithmatex">\(14\)</span>, de coefficients <span class="arithmatex">\(1\)</span> ; <span class="arithmatex">\(2\)</span> ; <span class="arithmatex">\(1\)</span> ; <span class="arithmatex">\(1\)</span>. Calculer la moyenne.</li>
+<li value="2">Calculer les coordonnées du milieu de <span class="arithmatex">\([AB]\)</span>, avec <span class="arithmatex">\(A(-2\,;\,3)\)</span> et <span class="arithmatex">\(B(4\,;\,-1)\)</span>.</li>
+<li value="3">Calculer la distance <span class="arithmatex">\(AB\)</span>, avec <span class="arithmatex">\(A(-2\,;\,3)\)</span> et <span class="arithmatex">\(B(4\,;\,-1)\)</span> (repère orthonormé).</li>
+<li value="4"><span class="arithmatex">\(\vec u\left(\begin{smallmatrix}3\\-2\end{smallmatrix}\right)\)</span> et <span class="arithmatex">\(\vec v\left(\begin{smallmatrix}-4{,}5\\3\end{smallmatrix}\right)\)</span> sont-ils colinéaires ?</li>
+<li value="5">Déterminer les réels <span class="arithmatex">\(m\)</span> tels que <span class="arithmatex">\(\vec u\left(\begin{smallmatrix}m\\4\end{smallmatrix}\right)\)</span> et <span class="arithmatex">\(\vec v\left(\begin{smallmatrix}3\\m\end{smallmatrix}\right)\)</span> soient colinéaires.</li>
+<li value="6">Calculer les coordonnées de <span class="arithmatex">\(D\)</span> tel que <span class="arithmatex">\(ABCD\)</span> soit un parallélogramme, avec <span class="arithmatex">\(A(1\,;\,-2)\)</span>, <span class="arithmatex">\(B(4\,;\,1)\)</span> et <span class="arithmatex">\(C(2\,;\,5)\)</span>.</li>
+</ol>
+
+??? tip "Coup de pouce"
+
+    <p><strong>Conseils</strong></p><ul><li>Moyenne pondérée : diviser par la somme des coefficients.</li><li><span class="arithmatex">\(\begin{vmatrix}x&amp;x'\\y&amp;y'\end{vmatrix}=\)</span><wbr><span class="arithmatex">\(xy'-yx'\)</span>.</li><li>Parallélogramme <span class="arithmatex">\(ABCD\)</span> : <span class="arithmatex">\(\overrightarrow{AB}=\)</span><wbr><span class="arithmatex">\(\overrightarrow{DC}\)</span>.</li></ul>
+    <p><strong>Vigilance</strong></p><ul><li>Q1 : diviser par <span class="arithmatex">\(5\)</span>, pas par <span class="arithmatex">\(4\)</span>.</li><li>Q6 : l'ordre des lettres compte.</li></ul>
+
+??? success "Corrigé de la série R3"
+
+    <ol class="auto-corrige">
+    <li value="1"><span class="arithmatex">\(\dfrac{12+30+9+14}{5}=\)</span><wbr><span class="arithmatex">\(\boxed{13}\)</span> (statistiques)</li>
+    <li value="2"><span class="arithmatex">\(\boxed{(1\,;\,1)}\)</span> (N04)</li>
+    <li value="3"><span class="arithmatex">\(\sqrt{6^2+(-4)^2}=\)</span><wbr><span class="arithmatex">\(\sqrt{52}=\)</span><wbr><span class="arithmatex">\(\boxed{2\sqrt{13}}\)</span> (N04)</li>
+    <li value="4"><span class="arithmatex">\(\begin{vmatrix}3&amp;-4{,}5\\-2&amp;3\end{vmatrix}=\)</span><wbr><span class="arithmatex">\(9-9=\)</span><wbr><span class="arithmatex">\(0\)</span> : <strong class="auto-resultat">oui</strong> (N04)</li>
+    <li value="5"><span class="arithmatex">\(\det(\vec u,\vec v)=\)</span><wbr><span class="arithmatex">\(m^2-12\)</span> ; <span class="arithmatex">\(m^2-12=0\iff\)</span><wbr><span class="arithmatex">\(\boxed{m=-2\sqrt3}\)</span> ou <span class="arithmatex">\(\boxed{m=2\sqrt3}\)</span> (N04)</li>
+    <li value="6"><span class="arithmatex">\(\overrightarrow{AB}=\overrightarrow{DC}\iff\)</span><wbr><span class="arithmatex">\( 2-x_D=3\)</span> et <span class="arithmatex">\(5-y_D=3\)</span> : <span class="arithmatex">\(\boxed{D(-1\,;\,2)}\)</span> (N04)</li>
+    </ol>
+    <div class="auto-methode"><strong>Méthode.</strong> Colinéarité : déterminant nul ; c'est aussi l'outil des équations de droites.</div>
+    <div class="auto-vigilance"><strong>Vigilance.</strong> Q5 : <span class="arithmatex">\(m^2=12\)</span> a deux solutions.</div>
 
 ---
 
