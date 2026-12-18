@@ -16,7 +16,7 @@
     "1S_A": {
       "date": "2026-12-16",
       "titre": "N09 Dérivées usuelles :  produit",
-      "releve_le": "2026-12-16T09:39:36+01:00",
+      "releve_le": "2026-12-18T08:00:58+01:00",
       "ressources": [
         {
           "libelle": "Cours et TD",
@@ -34,19 +34,19 @@
       "devoirs": [
         {
           "date": "2027-01-04",
-          "texte": "Leçon du jour\nTD 16 ; TD 34."
+          "texte": "Leçon du jour\nTD 16 ; TD 34.\n\n( NB les fiches de cours et les parcours guidés sont en ligne )\nEn PJ : comment mémoriser (apprendre)"
         }
       ],
       "fiche_seance": {
-        "lien": "seances/2026-2027/1S_A/2026-12-16.pdf?v=6f598068a237",
+        "lien": "seances/2026-2027/1S_A/2026-12-16.pdf?v=7d5b5f343fd4",
         "date": "2026-12-16",
         "titre": "produit"
       }
     },
     "1S_B": {
-      "date": "2026-12-17",
-      "titre": "N09 Dérivées usuelles : Dérivées usuelles : je m'entraîne",
-      "releve_le": "2026-12-17T15:33:07+01:00",
+      "date": "2026-12-18",
+      "titre": "N09 Dérivées usuelles : Somme, coefficient et produit",
+      "releve_le": "2026-12-18T08:01:06+01:00",
       "ressources": [
         {
           "libelle": "Cours et TD",
@@ -61,16 +61,11 @@
           "lien": "notions/N09-derivees-usuelles/#parcours-guide"
         }
       ],
-      "devoirs": [
-        {
-          "date": "2026-12-18",
-          "texte": "TD 9 (fin).\n\n( NB les fiches de cours et les parcours guidés sont en ligne )\n\nComment mémoriser : https://www.youtube.com/watch?v=RVB3PBPxMWg"
-        }
-      ],
+      "devoirs": [],
       "fiche_seance": {
-        "lien": "seances/2026-2027/1S_B/2026-12-17.pdf?v=ae9805b9d9fd",
-        "date": "2026-12-17",
-        "titre": "Dérivées usuelles : je m’entraîne"
+        "lien": "seances/2026-2027/1S_B/2026-12-18.pdf?v=d34be4fd7bb7",
+        "date": "2026-12-18",
+        "titre": "Somme, coefficient et produit"
       }
     }
   }
