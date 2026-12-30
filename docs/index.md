@@ -46,9 +46,9 @@ hide:
     <h3>🆕 Nouveautés</h3>
     <ul class="maths-news-list">
       <li><span class="maths-news-date">07/12</span><span><strong>Automatismes conformes à l&#x27;épreuve anticipée de juin 2027</strong> : selon les dernières directives (note de service du 17 septembre 2026), la série D de chaque notion (N01 à N25) se fait désormais en réponses courtes, sans QCM ni calculatrice, seul le résultat comptant — <a href="automatismes/">S&#x27;entraîner en ligne</a></span></li>
+      <li><span class="maths-news-date">30/12</span><span><strong>Parcours guidé</strong> : <a href="notions/N10-variations-extremums/#parcours-guide">N10 Variations et extremums</a></span></li>
       <li><span class="maths-news-date">16/12</span><span><strong>Corrigés du parcours guidé</strong> : <a href="notions/N09-derivees-usuelles/#parcours-guide">N09 Dérivées usuelles</a></span></li>
       <li><span class="maths-news-date">13/12</span><span><strong>Corrigé du devoir blanc MT3</strong> — <a href="preparer-evaluation/">Préparer une évaluation</a></span></li>
-      <li><span class="maths-news-date">02/12</span><span><strong>Devoir blanc MT3</strong> — <a href="preparer-evaluation/">Préparer une évaluation</a></span></li>
     </ul>
   </div>
   <div class="maths-news-box maths-news-box--revise">
