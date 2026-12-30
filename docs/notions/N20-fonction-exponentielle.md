@@ -26,6 +26,11 @@ description: Cours et exercices de Première spécialité pour découvrir la fon
       <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
       <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
     </a>
+    <a class="notion-work-card" href="#parcours-guide">
+      <strong>Je reprends les bases</strong>
+      <span class="notion-work-advice">Choisir une fiche avec un exemple résolu.</span>
+      <span class="notion-work-action">Voir les fiches guidées <span aria-hidden="true">→</span></span>
+    </a>
   </div>
 </nav>
 <!-- CHOIX-RESSOURCES:END -->
@@ -50,6 +55,21 @@ La fonction exponentielle modélise des évolutions où le taux de variation gar
 <!-- AUTOMATISMES-WEB:START -->
 - ⚡ [Automatismes N20 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N20-fonction-exponentielle.md)
 <!-- AUTOMATISMES-WEB:END -->
+
+<!-- PARCOURS-GUIDE:START -->
+### Parcours guidé
+
+Des fiches pour reprendre la notion en autonomie : à la maison, après une absence ou avant une évaluation. Chaque bloc commence par un **exemple résolu**. Les réponses sont imprimées **à l'envers** dans les cadres « Je vérifie » : répondre d'abord, retourner la feuille ensuite.
+
+**Pour réviser** : pour chaque bloc, tenter d'abord la dernière question sans aide. Si elle est réussie, passer au bloc suivant ; sinon, lire l'exemple résolu et faire tout le bloc. Terminer par les exercices du TD indiqués à côté des questions.
+
+- 📝 [Fiche 1 — Calculer avec l'exponentielle](../parcours-guide/PARCOURS_GUIDE_N20_FICHE_1.pdf) : Simplifier des produits, des inverses et des quotients d'exponentielles, d'abord avec des nombres, puis avec la variable x.
+- 📝 [Fiche 2 — Signe, comparaisons, équations](../parcours-guide/PARCOURS_GUIDE_N20_FICHE_2.pdf) : Trouver le signe d'une expression qui contient une exponentielle, comparer deux exponentielles, puis résoudre des équations et des inéquations simples.
+- 📝 [Fiche 3 — Dériver et étudier les variations](../parcours-guide/PARCOURS_GUIDE_N20_FICHE_3.pdf) : Dériver une somme qui contient une exponentielle, dériver une fonction du type t donne k fois e puissance at, puis trouver son sens de variation.
+- 📝 [Fiche passerelle — Étudier et justifier](../parcours-guide/PARCOURS_GUIDE_N20_FICHE_4.pdf) : Étudier un produit par une exponentielle, repérer une erreur de raisonnement, puis choisir seul la méthode, avec de moins en moins d'aide.
+
+À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier.
+<!-- PARCOURS-GUIDE:END -->
 
 ## Notions essentielles
 
