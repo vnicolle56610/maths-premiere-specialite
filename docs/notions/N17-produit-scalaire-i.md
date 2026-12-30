@@ -26,6 +26,11 @@ description: Cours et exercices de Première spécialité pour introduire le pro
       <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
       <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
     </a>
+    <a class="notion-work-card" href="#parcours-guide">
+      <strong>Je reprends les bases</strong>
+      <span class="notion-work-advice">Choisir une fiche avec un exemple résolu.</span>
+      <span class="notion-work-action">Voir les fiches guidées <span aria-hidden="true">→</span></span>
+    </a>
   </div>
 </nav>
 <!-- CHOIX-RESSOURCES:END -->
@@ -50,6 +55,21 @@ Le produit scalaire permet de calculer avec les longueurs, les angles et l’ort
 <!-- AUTOMATISMES-WEB:START -->
 - ⚡ [Automatismes N17 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N17-produit-scalaire-i.md)
 <!-- AUTOMATISMES-WEB:END -->
+
+<!-- PARCOURS-GUIDE:START -->
+### Parcours guidé
+
+Des fiches pour reprendre la notion en autonomie : à la maison, après une absence ou avant une évaluation. Chaque bloc commence par un **exemple résolu**. Les réponses sont imprimées **à l'envers** dans les cadres « Je vérifie » : répondre d'abord, retourner la feuille ensuite.
+
+**Pour réviser** : pour chaque bloc, tenter d'abord la dernière question sans aide. Si elle est réussie, passer au bloc suivant ; sinon, lire l'exemple résolu et faire tout le bloc. Terminer par les exercices du TD indiqués à côté des questions.
+
+- 📝 [Fiche 1 — Signe et projection](../parcours-guide/PARCOURS_GUIDE_N17_FICHE_1.pdf) : Trouver le signe d'un produit scalaire, le calculer par projection, choisir la bonne droite de projection dans une figure.
+- 📝 [Fiche 2 — Longueurs et angle](../parcours-guide/PARCOURS_GUIDE_N17_FICHE_2.pdf) : Calculer un produit scalaire avec deux longueurs et un angle aigu, puis obtus ; retrouver un angle.
+- 📝 [Fiche 3 — Coordonnées et orthogonalité](../parcours-guide/PARCOURS_GUIDE_N17_FICHE_3.pdf) : Calculer un produit scalaire avec des coordonnées, reconnaître un angle droit, trouver une coordonnée manquante.
+- 📝 [Fiche passerelle — Choisir la bonne méthode](../parcours-guide/PARCOURS_GUIDE_N17_FICHE_4.pdf) : Calculer un angle avec des coordonnées, repérer et corriger une erreur, puis résoudre seul un problème.
+
+À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier.
+<!-- PARCOURS-GUIDE:END -->
 
 ## Notions essentielles
 
