@@ -26,6 +26,11 @@ description: Cours et exercices de Première spécialité pour utiliser sinus, c
       <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
       <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
     </a>
+    <a class="notion-work-card" href="#parcours-guide">
+      <strong>Je reprends les bases</strong>
+      <span class="notion-work-advice">Choisir une fiche avec un exemple résolu.</span>
+      <span class="notion-work-action">Voir les fiches guidées <span aria-hidden="true">→</span></span>
+    </a>
   </div>
 </nav>
 <!-- CHOIX-RESSOURCES:END -->
@@ -50,6 +55,21 @@ La trigonométrie étend les outils de mesure des angles. On travaille le cercle
 <!-- AUTOMATISMES-WEB:START -->
 - ⚡ [Automatismes N16 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N16-trigonometrie.md)
 <!-- AUTOMATISMES-WEB:END -->
+
+<!-- PARCOURS-GUIDE:START -->
+### Parcours guidé
+
+Des fiches pour reprendre la notion en autonomie : à la maison, après une absence ou avant une évaluation. Chaque bloc commence par un **exemple résolu**. Les réponses sont imprimées **à l'envers** dans les cadres « Je vérifie » : répondre d'abord, retourner la feuille ensuite.
+
+**Pour réviser** : pour chaque bloc, tenter d'abord la dernière question sans aide. Si elle est réussie, passer au bloc suivant ; sinon, lire l'exemple résolu et faire tout le bloc. Terminer par les exercices du TD indiqués à côté des questions.
+
+- 📝 [Fiche 1 — Se repérer sur le cercle](../parcours-guide/PARCOURS_GUIDE_N16_FICHE_1.pdf) : Convertir degrés et radians, placer et lire des réels sur le cercle, trouver le réel de $]{-}\pi\,;\pi]$ associé au même point.
+- 📝 [Fiche 2 — Calculer un cosinus, un sinus](../parcours-guide/PARCOURS_GUIDE_N16_FICHE_2.pdf) : Donner les valeurs remarquables, utiliser les symétries du cercle, puis réduire un angle avant de calculer.
+- 📝 [Fiche 3 — Utiliser le cercle](../parcours-guide/PARCOURS_GUIDE_N16_FICHE_3.pdf) : Utiliser les formules de symétrie, calculer un sinus à partir d'un cosinus, résoudre une équation simple dans $]{-}\pi\,;\pi]$.
+- 📝 [Fiche passerelle — Choisir et justifier](../parcours-guide/PARCOURS_GUIDE_N16_FICHE_4.pdf) : Adapter les solutions à l'intervalle, repérer et corriger une erreur, puis résoudre seul un problème.
+
+À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier.
+<!-- PARCOURS-GUIDE:END -->
 
 ## Notions essentielles
 

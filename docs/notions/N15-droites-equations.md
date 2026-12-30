@@ -26,6 +26,11 @@ description: Cours et exercices de Première spécialité pour déterminer et ex
       <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
       <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
     </a>
+    <a class="notion-work-card" href="#parcours-guide">
+      <strong>Je reprends les bases</strong>
+      <span class="notion-work-advice">Choisir une fiche avec un exemple résolu.</span>
+      <span class="notion-work-action">Voir les fiches guidées <span aria-hidden="true">→</span></span>
+    </a>
   </div>
 </nav>
 <!-- CHOIX-RESSOURCES:END -->
@@ -50,6 +55,21 @@ Les équations de droites relient géométrie, calcul et fonctions affines. Cett
 <!-- AUTOMATISMES-WEB:START -->
 - ⚡ [Automatismes N15 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N15-droites-equations.md)
 <!-- AUTOMATISMES-WEB:END -->
+
+<!-- PARCOURS-GUIDE:START -->
+### Parcours guidé
+
+Des fiches pour reprendre la notion en autonomie : à la maison, après une absence ou avant une évaluation. Chaque bloc commence par un **exemple résolu**. Les réponses sont imprimées **à l'envers** dans les cadres « Je vérifie » : répondre d'abord, retourner la feuille ensuite.
+
+**Pour réviser** : pour chaque bloc, tenter d'abord la dernière question sans aide. Si elle est réussie, passer au bloc suivant ; sinon, lire l'exemple résolu et faire tout le bloc. Terminer par les exercices du TD indiqués à côté des questions.
+
+- 📝 [Fiche 1 — Lire une droite et son équation](../parcours-guide/PARCOURS_GUIDE_N15_FICHE_1.pdf) : Lire un vecteur directeur sur une figure, tester si un point appartient à une droite, lire un vecteur directeur et un vecteur normal dans une équation.
+- 📝 [Fiche 2 — Écrire une équation de droite](../parcours-guide/PARCOURS_GUIDE_N15_FICHE_2.pdf) : Écrire une équation cartésienne avec un vecteur directeur, avec deux points, puis avec un vecteur normal.
+- 📝 [Fiche 3 — Droites parallèles, droites perpendiculaires](../parcours-guide/PARCOURS_GUIDE_N15_FICHE_3.pdf) : Reconnaître des droites parallèles, écrire l'équation d'une parallèle, puis d'une perpendiculaire passant par un point.
+- 📝 [Fiche passerelle — Choisir le bon vecteur](../parcours-guide/PARCOURS_GUIDE_N15_FICHE_4.pdf) : Traduire une droite d'une figure, choisir entre vecteur directeur et vecteur normal, corriger une erreur et résoudre un problème.
+
+À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier.
+<!-- PARCOURS-GUIDE:END -->
 
 ## Notions essentielles
 
