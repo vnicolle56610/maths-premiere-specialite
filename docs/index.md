@@ -14,24 +14,13 @@ hide:
   </div>
 </section>
 
-<!-- AUTO-NOW:START -->
-<section class="maths-now" id="en-ce-moment" aria-labelledby="travail-du-moment">
-  <h2 id="travail-du-moment">En ce moment</h2>
-  <p>Choisissez une notion à reprendre ou un entraînement court.</p>
-  <div class="maths-actions">
-    <a class="maths-button" href="#acces-rapide">Retrouver les cours et TD</a>
-    <a class="maths-now-link" href="automatismes/">Faire des automatismes</a>
-  </div>
-</section>
-<!-- AUTO-NOW:END -->
-
 <section class="maths-hero">
   <div>
     <h2>Comprendre, s'entraîner, progresser.</h2>
-    <p>Bienvenue sur le site de mathématiques du lycée Franklin. Vous y retrouverez les cours, les TD, les automatismes, les corrigés publiés et les ressources utiles pour travailler avec régularité.</p>
+    <p>Toutes les ressources de Première spécialité, en accès libre : cours, TD, automatismes en ligne, parcours guidés, devoirs blancs et corrigés. Choisissez une notion et avancez à votre rythme.</p>
     <div class="maths-actions">
-      <a class="maths-button" href="#en-ce-moment">Choisir mon travail</a>
-      <a class="maths-link-button" href="progression/">Voir la progression →</a>
+      <a class="maths-button" href="#acces-rapide">Choisir une notion</a>
+      <a class="maths-link-button" href="automatismes/">S'entraîner en ligne →</a>
     </div>
   </div>
   <div class="maths-illustration">
@@ -39,30 +28,11 @@ hide:
   </div>
 </section>
 
-<!-- AUTO-NEWS:START -->
-<!-- Zone régénérée par scripts/generer_nouveautes.py : ne pas modifier à la main. -->
-<section class="maths-news">
-  <div class="maths-news-box">
-    <h3>🆕 Nouveautés</h3>
-    <ul class="maths-news-list">
-      <li><span class="maths-news-date">07/12</span><span><strong>Automatismes conformes à l&#x27;épreuve anticipée de juin 2027</strong> : selon les dernières directives (note de service du 17 septembre 2026), la série D de chaque notion (N01 à N25) se fait désormais en réponses courtes, sans QCM ni calculatrice, seul le résultat comptant — <a href="automatismes/">S&#x27;entraîner en ligne</a></span></li>
-      <li><span class="maths-news-date">30/12</span><span><strong>Parcours guidés</strong> : <a href="notions/N10-variations-extremums/#parcours-guide">N10</a> · <a href="notions/N12-suites-arithmetiques-geometriiques/#parcours-guide">N12</a> · <a href="notions/N13-sommes-modeles-discrets/#parcours-guide">N13</a> · <a href="notions/N15-droites-equations/#parcours-guide">N15</a> à <a href="notions/N17-produit-scalaire-i/#parcours-guide">N17</a> · <a href="notions/N20-fonction-exponentielle/#parcours-guide">N20</a> · <a href="notions/N22-probabilites-conditionnelles/#parcours-guide">N22</a> · <a href="notions/N23-independance-arbres/#parcours-guide">N23</a></span></li>
-      <li><span class="maths-news-date">16/12</span><span><strong>Corrigés du parcours guidé</strong> : <a href="notions/N09-derivees-usuelles/#parcours-guide">N09 Dérivées usuelles</a></span></li>
-      <li><span class="maths-news-date">13/12</span><span><strong>Corrigé du devoir blanc MT3</strong> — <a href="preparer-evaluation/">Préparer une évaluation</a></span></li>
-    </ul>
-  </div>
-  <div class="maths-news-box maths-news-box--revise">
-    <h3>🔁 Réviser avec un parcours guidé</h3>
-    <ol class="maths-steps">
-      <li>Sur la page de la notion, ouvrir le <strong>parcours guidé</strong>.</li>
-      <li>Pour chaque bloc, <strong>tenter la dernière question sans aide</strong>. Réussie : bloc suivant. Sinon : lire l'exemple résolu, puis faire tout le bloc.</li>
-      <li>Se corriger avec <strong>« Je vérifie »</strong> (réponses à l'envers) ; si besoin, relire <strong>« Dans mon cours »</strong>.</li>
-      <li>Terminer par les <strong>exercices du TD</strong> indiqués à côté de chaque question.</li>
-    </ol>
-    <p class="maths-news-foot">Avant un mini-test ou un DS : commencer par les notions qui résistent.</p>
-  </div>
-</section>
-<!-- AUTO-NEWS:END -->
+<a class="maths-classes-link" href="mes-classes/">
+  <span aria-hidden="true">🎒</span>
+  <span><strong>Élève de M. Nicolle au lycée Franklin ?</strong> Travail en cours, fiches de séance et prochaine évaluation : ouvrir <u>Mes classes</u>.</span>
+  <span aria-hidden="true">→</span>
+</a>
 
 <section class="maths-cards">
   <a class="maths-card maths-card--blue maths-card--double" href="#acces-rapide">
@@ -95,9 +65,6 @@ hide:
       <h3>Préparer une évaluation</h3>
     </div>
     <p>Devoirs blancs et corrigés pour s'entraîner avant chaque mini-test et chaque DS.</p>
-<!-- AUTO-EVAL:START -->
-    <p class="maths-card-next">Le prochain devoir blanc sera publié environ une semaine avant l'évaluation.</p>
-<!-- AUTO-EVAL:END -->
     <span class="maths-card-arrow">→</span>
   </a>
 </section>
@@ -113,6 +80,31 @@ hide:
     <span class="maths-card-arrow" aria-label="Ouvrir dans un nouvel onglet">↗</span>
   </a>
 </section>
+
+<!-- AUTO-NEWS:START -->
+<!-- Zone régénérée par scripts/generer_nouveautes.py : ne pas modifier à la main. -->
+<section class="maths-news">
+  <div class="maths-news-box">
+    <h3>🆕 Nouveautés</h3>
+    <ul class="maths-news-list">
+      <li><span class="maths-news-date">07/12</span><span><strong>Automatismes conformes à l&#x27;épreuve anticipée de juin 2027</strong> : selon les dernières directives (note de service du 17 septembre 2026), la série D de chaque notion (N01 à N25) se fait désormais en réponses courtes, sans QCM ni calculatrice, seul le résultat comptant — <a href="automatismes/">S&#x27;entraîner en ligne</a></span></li>
+      <li><span class="maths-news-date">30/12</span><span><strong>Parcours guidés</strong> : <a href="notions/N10-variations-extremums/#parcours-guide">N10</a> · <a href="notions/N12-suites-arithmetiques-geometriiques/#parcours-guide">N12</a> · <a href="notions/N13-sommes-modeles-discrets/#parcours-guide">N13</a> · <a href="notions/N15-droites-equations/#parcours-guide">N15</a> à <a href="notions/N17-produit-scalaire-i/#parcours-guide">N17</a> · <a href="notions/N20-fonction-exponentielle/#parcours-guide">N20</a> · <a href="notions/N22-probabilites-conditionnelles/#parcours-guide">N22</a> · <a href="notions/N23-independance-arbres/#parcours-guide">N23</a></span></li>
+      <li><span class="maths-news-date">16/12</span><span><strong>Corrigés du parcours guidé</strong> : <a href="notions/N09-derivees-usuelles/#parcours-guide">N09 Dérivées usuelles</a></span></li>
+      <li><span class="maths-news-date">13/12</span><span><strong>Corrigé du devoir blanc MT3</strong> — <a href="preparer-evaluation/">Préparer une évaluation</a></span></li>
+    </ul>
+  </div>
+  <div class="maths-news-box maths-news-box--revise">
+    <h3>🔁 Réviser avec un parcours guidé</h3>
+    <ol class="maths-steps">
+      <li>Sur la page de la notion, ouvrir le <strong>parcours guidé</strong>.</li>
+      <li>Pour chaque bloc, <strong>tenter la dernière question sans aide</strong>. Réussie : bloc suivant. Sinon : lire l'exemple résolu, puis faire tout le bloc.</li>
+      <li>Se corriger avec <strong>« Je vérifie »</strong> (réponses à l'envers) ; si besoin, relire <strong>« Dans mon cours »</strong>.</li>
+      <li>Terminer par les <strong>exercices du TD</strong> indiqués à côté de chaque question.</li>
+    </ol>
+    <p class="maths-news-foot">Avant un mini-test ou un DS : commencer par les notions qui résistent.</p>
+  </div>
+</section>
+<!-- AUTO-NEWS:END -->
 
 <section class="maths-footer-row">
   <div class="maths-note">
