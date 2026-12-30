@@ -327,6 +327,12 @@
       ],
       "automatismes": [
         "AUTOMATISMES_N15_DROITES_ET_EQUATIONS.pdf"
+      ],
+      "parcours": [
+        "PARCOURS_GUIDE_N15_FICHE_1.pdf",
+        "PARCOURS_GUIDE_N15_FICHE_2.pdf",
+        "PARCOURS_GUIDE_N15_FICHE_3.pdf",
+        "PARCOURS_GUIDE_N15_FICHE_4.pdf"
       ]
     },
     "N16": {
@@ -338,6 +344,12 @@
       ],
       "automatismes": [
         "AUTOMATISMES_N16_TRIGONOMETRIE.pdf"
+      ],
+      "parcours": [
+        "PARCOURS_GUIDE_N16_FICHE_1.pdf",
+        "PARCOURS_GUIDE_N16_FICHE_2.pdf",
+        "PARCOURS_GUIDE_N16_FICHE_3.pdf",
+        "PARCOURS_GUIDE_N16_FICHE_4.pdf"
       ]
     },
     "N17": {
@@ -404,6 +416,12 @@
       ],
       "automatismes": [
         "AUTOMATISMES_N22_PROBABILITES_CONDITIONNELLES.pdf"
+      ],
+      "parcours": [
+        "PARCOURS_GUIDE_N22_FICHE_1.pdf",
+        "PARCOURS_GUIDE_N22_FICHE_2.pdf",
+        "PARCOURS_GUIDE_N22_FICHE_3.pdf",
+        "PARCOURS_GUIDE_N22_FICHE_4.pdf"
       ]
     },
     "N23": {
