@@ -401,6 +401,12 @@
       ],
       "automatismes": [
         "AUTOMATISMES_N20_EXPONENTIELLE_I.pdf"
+      ],
+      "parcours": [
+        "PARCOURS_GUIDE_N20_FICHE_1.pdf",
+        "PARCOURS_GUIDE_N20_FICHE_2.pdf",
+        "PARCOURS_GUIDE_N20_FICHE_3.pdf",
+        "PARCOURS_GUIDE_N20_FICHE_4.pdf"
       ]
     },
     "N21": {
