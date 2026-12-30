@@ -34,6 +34,29 @@ hide:
   <span aria-hidden="true">→</span>
 </a>
 
+<section class="maths-ways" aria-labelledby="comment-travailler">
+  <h2 id="comment-travailler">Comment travailler avec ce site ?</h2>
+  <div class="maths-ways-grid">
+    <div class="maths-way">
+      <h3>Je découvre ou je revois une notion</h3>
+      <p>Lire le cours, puis faire les premiers exercices du TD. Les corrigés publiés servent à se vérifier, après avoir cherché.</p>
+      <a href="#acces-rapide">Choisir une notion →</a>
+    </div>
+    <div class="maths-way maths-way--parcours">
+      <h3>Je bloque, ou je veux reprendre pas à pas : le parcours guidé</h3>
+      <p>Des fiches à faire seul : un exemple résolu, des questions de difficulté progressive et les réponses pour se vérifier.</p>
+      <p>Dernière question d'un bloc réussie sans aide ? Passer au bloc suivant. Sinon, lire l'exemple et faire tout le bloc.</p>
+      <a href="notions/N09-derivees-usuelles/#parcours-guide">Voir un exemple : les dérivées usuelles →</a>
+    </div>
+    <div class="maths-way">
+      <h3>Je m'entretiens ou je prépare une évaluation</h3>
+      <p>Quelques minutes d'automatismes en ligne, régulièrement. Avant un contrôle, un devoir blanc en temps limité, puis son corrigé.</p>
+      <a href="automatismes/">Automatismes →</a>
+      <a href="preparer-evaluation/">Devoirs blancs →</a>
+    </div>
+  </div>
+</section>
+
 <section class="maths-cards">
   <a class="maths-card maths-card--blue maths-card--double" href="#acces-rapide">
     <div class="maths-card-head">
@@ -83,7 +106,7 @@ hide:
 
 <!-- AUTO-NEWS:START -->
 <!-- Zone régénérée par scripts/generer_nouveautes.py : ne pas modifier à la main. -->
-<section class="maths-news">
+<section class="maths-news maths-news--single">
   <div class="maths-news-box">
     <h3>🆕 Nouveautés</h3>
     <ul class="maths-news-list">
@@ -93,16 +116,6 @@ hide:
       <li><span class="maths-news-date">13/12</span><span><strong>Corrigé du devoir blanc MT3</strong> — <a href="preparer-evaluation/">Préparer une évaluation</a></span></li>
     </ul>
   </div>
-  <div class="maths-news-box maths-news-box--revise">
-    <h3>🔁 Réviser avec un parcours guidé</h3>
-    <ol class="maths-steps">
-      <li>Sur la page de la notion, ouvrir le <strong>parcours guidé</strong>.</li>
-      <li>Pour chaque bloc, <strong>tenter la dernière question sans aide</strong>. Réussie : bloc suivant. Sinon : lire l'exemple résolu, puis faire tout le bloc.</li>
-      <li>Se corriger avec <strong>« Je vérifie »</strong> (réponses à l'envers) ; si besoin, relire <strong>« Dans mon cours »</strong>.</li>
-      <li>Terminer par les <strong>exercices du TD</strong> indiqués à côté de chaque question.</li>
-    </ol>
-    <p class="maths-news-foot">Avant un mini-test ou un DS : commencer par les notions qui résistent.</p>
-  </div>
 </section>
 <!-- AUTO-NEWS:END -->
 
@@ -111,7 +124,7 @@ hide:
     <span class="maths-note-icon">📅</span>
     <div>
       <strong>À ne pas manquer.</strong><br>
-      Les ressources sont mises à jour progressivement. Après une absence, ou pour reprendre une notion qui résiste, ouvrez la page de la notion : vous y trouverez le cours et le TD, et pour certaines notions un <strong>parcours guidé</strong> — des fiches à faire en autonomie, avec des exemples résolus et les réponses pour se vérifier.
+      Les ressources sont mises à jour progressivement. Après une absence, ou pour reprendre une notion qui résiste, ouvrez la page de la notion : vous y trouverez le cours et le TD, et pour certaines notions un <strong>parcours guidé</strong>.
     </div>
   </div>
   <div class="maths-quote">
@@ -135,28 +148,28 @@ Ne pas supprimer le titre "## Accès rapide" : il sert de point d'ancrage aux sc
 -->
 
 - [Progression visuelle](progression.md)
-- [N01 — Logique ensembles](notions/N01-logique-ensembles.md)
-- [N02 — Calcul algebrique équations](notions/N02-calcul-algebrique-equations.md)
-- [N03 — Fonctions lectures variations](notions/N03-fonctions-lectures-variations.md)
-- [N04 — Repérages vecteurs](notions/N04-reperages-vecteurs.md)
-- [N05 — Second degré I](notions/N05-second-degre-i.md)
-- [N06 — Second degré II](notions/N06-second-degre-ii.md)
-- [N07 — Taux de variation](notions/N07-taux-de-variation.md)
-- [N08 — Nombre dérivé derivation](notions/N08-nombre-derive-derivation.md)
-- [N09 — Dérivées usuelles](notions/N09-derivees-usuelles.md)
-- [N10 — Variations extremums](notions/N10-variations-extremums.md)
-- [N11 — Suites definition](notions/N11-suites-definition.md)
-- [N12 — Suites arithmétiques et géométriques](notions/N12-suites-arithmetiques-geometriiques.md)
-- [N13 — Sommes modeles discrets](notions/N13-sommes-modeles-discrets.md)
+- [N01 — Logique, ensembles et intervalles](notions/N01-logique-ensembles.md) [parcours guidé](notions/N01-logique-ensembles.md#parcours-guide){: .maths-parcours-tag }
+- [N02 — Calcul algébrique et équations](notions/N02-calcul-algebrique-equations.md) [parcours guidé](notions/N02-calcul-algebrique-equations.md#parcours-guide){: .maths-parcours-tag }
+- [N03 — Fonctions : lectures graphiques et variations](notions/N03-fonctions-lectures-variations.md) [parcours guidé](notions/N03-fonctions-lectures-variations.md#parcours-guide){: .maths-parcours-tag }
+- [N04 — Repérage et vecteurs](notions/N04-reperages-vecteurs.md) [parcours guidé](notions/N04-reperages-vecteurs.md#parcours-guide){: .maths-parcours-tag }
+- [N05 — Second degré I : fonction carré et forme canonique](notions/N05-second-degre-i.md) [parcours guidé](notions/N05-second-degre-i.md#parcours-guide){: .maths-parcours-tag }
+- [N06 — Second degré II : racines, signe et discriminant](notions/N06-second-degre-ii.md) [parcours guidé](notions/N06-second-degre-ii.md#parcours-guide){: .maths-parcours-tag }
+- [N07 — Taux de variation](notions/N07-taux-de-variation.md) [parcours guidé](notions/N07-taux-de-variation.md#parcours-guide){: .maths-parcours-tag }
+- [N08 — Nombre dérivé et dérivation](notions/N08-nombre-derive-derivation.md) [parcours guidé](notions/N08-nombre-derive-derivation.md#parcours-guide){: .maths-parcours-tag }
+- [N09 — Dérivées usuelles](notions/N09-derivees-usuelles.md) [parcours guidé](notions/N09-derivees-usuelles.md#parcours-guide){: .maths-parcours-tag }
+- [N10 — Variations et extremums](notions/N10-variations-extremums.md) [parcours guidé](notions/N10-variations-extremums.md#parcours-guide){: .maths-parcours-tag }
+- [N11 — Suites : définition et premiers raisonnements](notions/N11-suites-definition.md) [parcours guidé](notions/N11-suites-definition.md#parcours-guide){: .maths-parcours-tag }
+- [N12 — Suites arithmétiques et géométriques](notions/N12-suites-arithmetiques-geometriiques.md) [parcours guidé](notions/N12-suites-arithmetiques-geometriiques.md#parcours-guide){: .maths-parcours-tag }
+- [N13 — Sommes et modèles discrets](notions/N13-sommes-modeles-discrets.md) [parcours guidé](notions/N13-sommes-modeles-discrets.md#parcours-guide){: .maths-parcours-tag }
 - [N14 — Algorithmique](notions/N14-algorithmique.md)
-- [N15 — Droites équations](notions/N15-droites-equations.md)
-- [N16 — Trigonométrie](notions/N16-trigonometrie.md)
-- [N17 — Produit scalaire I](notions/N17-produit-scalaire-i.md)
+- [N15 — Droites et équations](notions/N15-droites-equations.md) [parcours guidé](notions/N15-droites-equations.md#parcours-guide){: .maths-parcours-tag }
+- [N16 — Trigonométrie](notions/N16-trigonometrie.md) [parcours guidé](notions/N16-trigonometrie.md#parcours-guide){: .maths-parcours-tag }
+- [N17 — Produit scalaire I](notions/N17-produit-scalaire-i.md) [parcours guidé](notions/N17-produit-scalaire-i.md#parcours-guide){: .maths-parcours-tag }
 - [N18 — Produit scalaire II](notions/N18-produit-scalaire-ii.md)
 - [N19 — Géométrie repérée](notions/N19-geometrie-reperee.md)
-- [N20 — Fonctions exponentielles](notions/N20-fonction-exponentielle.md)
-- [N21 — Exponentielle II](notions/N21-exponentielle-ii.md)
-- [N22 — Probabilités conditionnelles](notions/N22-probabilites-conditionnelles.md)
-- [N23 — Indépendance arbres](notions/N23-independance-arbres.md)
-- [N24 — Variables aléatoires espérance](notions/N24-variables-aleatoires-esperance.md)
-- [N25 — Syntheses Automatismes](notions/N25-syntheses-automatismes.md)
+- [N20 — Fonction exponentielle I](notions/N20-fonction-exponentielle.md) [parcours guidé](notions/N20-fonction-exponentielle.md#parcours-guide){: .maths-parcours-tag }
+- [N21 — Exponentielle II : modèles](notions/N21-exponentielle-ii.md)
+- [N22 — Probabilités conditionnelles](notions/N22-probabilites-conditionnelles.md) [parcours guidé](notions/N22-probabilites-conditionnelles.md#parcours-guide){: .maths-parcours-tag }
+- [N23 — Indépendance et arbres](notions/N23-independance-arbres.md) [parcours guidé](notions/N23-independance-arbres.md#parcours-guide){: .maths-parcours-tag }
+- [N24 — Variables aléatoires et espérance](notions/N24-variables-aleatoires-esperance.md)
+- [N25 — Synthèses et automatismes](notions/N25-syntheses-automatismes.md)
