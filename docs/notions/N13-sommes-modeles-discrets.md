@@ -26,6 +26,11 @@ description: Cours et exercices de Première spécialité pour calculer des somm
       <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
       <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
     </a>
+    <a class="notion-work-card" href="#parcours-guide">
+      <strong>Je reprends les bases</strong>
+      <span class="notion-work-advice">Choisir une fiche avec un exemple résolu.</span>
+      <span class="notion-work-action">Voir les fiches guidées <span aria-hidden="true">→</span></span>
+    </a>
   </div>
 </nav>
 <!-- CHOIX-RESSOURCES:END -->
@@ -50,6 +55,21 @@ Les sommes permettent d’additionner les termes d’une suite et de modéliser 
 <!-- AUTOMATISMES-WEB:START -->
 - ⚡ [Automatismes N13 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N13-sommes-modeles-discrets.md)
 <!-- AUTOMATISMES-WEB:END -->
+
+<!-- PARCOURS-GUIDE:START -->
+### Parcours guidé
+
+Des fiches pour reprendre la notion en autonomie : à la maison, après une absence ou avant une évaluation. Chaque bloc commence par un **exemple résolu**. Les réponses sont imprimées **à l'envers** dans les cadres « Je vérifie » : répondre d'abord, retourner la feuille ensuite.
+
+**Pour réviser** : pour chaque bloc, tenter d'abord la dernière question sans aide. Si elle est réussie, passer au bloc suivant ; sinon, lire l'exemple résolu et faire tout le bloc. Terminer par les exercices du TD indiqués à côté des questions.
+
+- 📝 [Fiche 1 — Comprendre une somme](../parcours-guide/PARCOURS_GUIDE_N13_FICHE_1.pdf) : Distinguer un terme et un cumul, lire une notation sigma et compter les termes.
+- 📝 [Fiche 2 — Calculer une somme](../parcours-guide/PARCOURS_GUIDE_N13_FICHE_2.pdf) : Choisir la formule de somme arithmétique ou géométrique et contrôler le nombre de termes.
+- 📝 [Fiche 3 — Trouver le premier seuil](../parcours-guide/PARCOURS_GUIDE_N13_FICHE_3.pdf) : Chercher un premier rang sur un terme ou un cumul et interpréter ce rang dans le contexte.
+- 📝 [Fiche passerelle — Choisir et justifier](../parcours-guide/PARCOURS_GUIDE_N13_FICHE_4.pdf) : Choisir terme ou cumul, lire une boucle de cumul et décider seul dans une situation nouvelle.
+
+À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier.
+<!-- PARCOURS-GUIDE:END -->
 
 ## Notions essentielles
 
