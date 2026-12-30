@@ -26,6 +26,11 @@ description: Cours et exercices de Première spécialité pour étudier les vari
       <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
       <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
     </a>
+    <a class="notion-work-card" href="#parcours-guide">
+      <strong>Je reprends les bases</strong>
+      <span class="notion-work-advice">Choisir une fiche avec un exemple résolu.</span>
+      <span class="notion-work-action">Voir les fiches guidées <span aria-hidden="true">→</span></span>
+    </a>
   </div>
 </nav>
 <!-- CHOIX-RESSOURCES:END -->
@@ -50,6 +55,21 @@ L’étude des variations met la dérivée au service de la résolution de probl
 <!-- AUTOMATISMES-WEB:START -->
 - ⚡ [Automatismes N10 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N10-variations-extremums.md)
 <!-- AUTOMATISMES-WEB:END -->
+
+<!-- PARCOURS-GUIDE:START -->
+### Parcours guidé
+
+Des fiches pour reprendre la notion en autonomie : à la maison, après une absence ou avant une évaluation. Chaque bloc commence par un **exemple résolu**. Les réponses sont imprimées **à l'envers** dans les cadres « Je vérifie » : répondre d'abord, retourner la feuille ensuite.
+
+**Pour réviser** : pour chaque bloc, tenter d'abord la dernière question sans aide. Si elle est réussie, passer au bloc suivant ; sinon, lire l'exemple résolu et faire tout le bloc. Terminer par les exercices du TD indiqués à côté des questions.
+
+- 📝 [Fiche 1 — Du signe de la dérivée aux variations](../parcours-guide/PARCOURS_GUIDE_N10_FICHE_1.pdf) : Traduire le signe de la dérivée en variations, compléter un tableau de variations et étudier une fonction du second degré.
+- 📝 [Fiche 2 — Étudier une fonction, trouver ses extremums](../parcours-guide/PARCOURS_GUIDE_N10_FICHE_2.pdf) : Étudier une fonction du troisième degré, reconnaître un extremum local, trouver le maximum et le minimum sur un intervalle ; pour aller plus loin : étudier un quotient.
+- 📝 [Fiche 3 — Utiliser les variations](../parcours-guide/PARCOURS_GUIDE_N10_FICHE_3.pdf) : Trouver une valeur optimale dans un contexte, prouver une inégalité avec un minimum et étudier la position relative de deux courbes.
+- 📝 [Fiche passerelle — Traduire, puis optimiser](../parcours-guide/PARCOURS_GUIDE_N10_FICHE_4.pdf) : Choisir la variable, écrire soi-même la fonction à optimiser, puis conclure dans le contexte, avec de moins en moins d'aide.
+
+À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier.
+<!-- PARCOURS-GUIDE:END -->
 
 ## Notions essentielles
 
