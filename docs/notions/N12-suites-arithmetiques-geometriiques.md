@@ -67,7 +67,8 @@ Des fiches pour reprendre la notion en autonomie : à la maison, après une abse
 - 📝 [Fiche 2 — Calculer les termes arithmétiques](../parcours-guide/PARCOURS_GUIDE_N12_FICHE_2.pdf) : Écrire le terme général d'une suite arithmétique selon son rang initial et lire une progression sur un graphique.
 - 📝 [Fiche 3 — Reconnaître une suite géométrique](../parcours-guide/PARCOURS_GUIDE_N12_FICHE_3.pdf) : Identifier la multiplication constante, la raison géométrique et calculer les termes successifs ; lire la nature et la raison sur une formule explicite.
 - 📝 [Fiche 4 — Calculer et modéliser](../parcours-guide/PARCOURS_GUIDE_N12_FICHE_4.pdf) : Calculer un terme géométrique éloigné, maîtriser le rang initial et choisir un modèle simple d'évolution.
-- 📝 [Fiche passerelle — Choisir le bon modèle](../parcours-guide/PARCOURS_GUIDE_N12_FICHE_5.pdf) : Choisir une suite arithmétique ou géométrique, argumenter et passer à des exercices du TD de niveau classe.
+- 📝 [Fiche 5 — Sens de variation et limite](../parcours-guide/PARCOURS_GUIDE_N12_FICHE_5.pdf) : Donner le sens de variation d'une suite arithmétique ou géométrique à partir de sa raison, puis conjecturer une limite à la calculatrice.
+- 📝 [Fiche passerelle — Choisir le bon modèle](../parcours-guide/PARCOURS_GUIDE_N12_FICHE_6.pdf) : Choisir une suite arithmétique ou géométrique, argumenter et passer à des exercices du TD de niveau classe.
 
 À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier.
 <!-- PARCOURS-GUIDE:END -->
