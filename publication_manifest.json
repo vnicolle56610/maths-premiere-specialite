@@ -361,6 +361,12 @@
       ],
       "automatismes": [
         "AUTOMATISMES_N17_PRODUIT_SCALAIRE_I.pdf"
+      ],
+      "parcours": [
+        "PARCOURS_GUIDE_N17_FICHE_1.pdf",
+        "PARCOURS_GUIDE_N17_FICHE_2.pdf",
+        "PARCOURS_GUIDE_N17_FICHE_3.pdf",
+        "PARCOURS_GUIDE_N17_FICHE_4.pdf"
       ]
     },
     "N18": {
@@ -433,6 +439,12 @@
       ],
       "automatismes": [
         "AUTOMATISMES_N23_INDEPENDANCE_ARBRES.pdf"
+      ],
+      "parcours": [
+        "PARCOURS_GUIDE_N23_FICHE_1.pdf",
+        "PARCOURS_GUIDE_N23_FICHE_2.pdf",
+        "PARCOURS_GUIDE_N23_FICHE_3.pdf",
+        "PARCOURS_GUIDE_N23_FICHE_4.pdf"
       ]
     },
     "N24": {
