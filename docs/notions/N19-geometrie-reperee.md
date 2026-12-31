@@ -26,6 +26,11 @@ description: Cours et exercices de Première spécialité pour résoudre des pro
       <span class="notion-work-advice">Essayer une série courte, puis vérifier ma réponse.</span>
       <span class="notion-work-action">Lancer un entraînement <span aria-hidden="true">→</span></span>
     </a>
+    <a class="notion-work-card" href="#parcours-guide">
+      <strong>Je reprends les bases</strong>
+      <span class="notion-work-advice">Choisir une fiche avec un exemple résolu.</span>
+      <span class="notion-work-action">Voir les fiches guidées <span aria-hidden="true">→</span></span>
+    </a>
   </div>
 </nav>
 <!-- CHOIX-RESSOURCES:END -->
@@ -50,6 +55,22 @@ La géométrie repérée rassemble les outils de coordonnées, droites, distance
 <!-- AUTOMATISMES-WEB:START -->
 - ⚡ [Automatismes N19 en ligne : énoncés, corrigés et entraînement interactif](../automatismes/automatismes-N19-geometrie-reperee.md)
 <!-- AUTOMATISMES-WEB:END -->
+
+<!-- PARCOURS-GUIDE:START -->
+### Parcours guidé
+
+Des fiches pour reprendre la notion en autonomie : à la maison, après une absence ou avant une évaluation. Chaque bloc commence par un **exemple résolu**. Les réponses sont imprimées **à l'envers** dans les cadres « Je vérifie » : répondre d'abord, retourner la feuille ensuite. En cas d'erreur, relire le cadre « Dans mon cours ».
+
+**Pour réviser** : pour chaque bloc, tenter d'abord la dernière question sans aide. Si elle est réussie, passer au bloc suivant ; sinon, lire l'exemple résolu et faire tout le bloc. Terminer par les exercices du TD indiqués à côté des questions.
+
+- 📝 [Fiche 1 — Droite et vecteur normal](../parcours-guide/PARCOURS_GUIDE_N19_FICHE_1.pdf) : Lire un vecteur normal, écrire une équation de droite, tester si un point est sur une droite.
+- 📝 [Fiche 2 — Perpendiculaire et projeté orthogonal](../parcours-guide/PARCOURS_GUIDE_N19_FICHE_2.pdf) : Écrire une équation d'une perpendiculaire, calculer les coordonnées d'un projeté orthogonal, trouver une médiatrice.
+- 📝 [Fiche 3 — Équation de cercle](../parcours-guide/PARCOURS_GUIDE_N19_FICHE_3.pdf) : Écrire une équation de cercle, lire son centre et son rayon, tester si un point est sur un cercle.
+- 📝 [Fiche 4 — Reconnaître un cercle](../parcours-guide/PARCOURS_GUIDE_N19_FICHE_4.pdf) : Compléter un carré, trouver le centre et le rayon à partir d'une équation développée, conclure.
+- 📝 [Fiche passerelle — Choisir la bonne équation](../parcours-guide/PARCOURS_GUIDE_N19_FICHE_5.pdf) : Trouver le cercle de diamètre [AB], couper un cercle par une droite, puis résoudre seul un problème.
+
+À la maison, ignorer les cases « STOP ». Faire le ticket de sortie seul, à la fin, puis l'apporter au cours suivant pour le faire vérifier.
+<!-- PARCOURS-GUIDE:END -->
 
 ## Notions essentielles
 
