@@ -86,7 +86,7 @@ description: "24 questions d'automatismes de Première spécialité (indépendan
 
 <ol class="auto-questions">
 <li value="1">Trois essais indépendants ont une probabilité de succès <span class="arithmatex">\(p=0{,}4\)</span>. Calculer la probabilité de <span class="arithmatex">\(SSS\)</span>.</li>
-<li value="2">Calculer la probabilité de <span class="arithmatex">\(EEF\)</span>, où <span class="arithmatex">\(E\)</span> signifie échec et <span class="arithmatex">\(S\)</span> succès.</li>
+<li value="2">Calculer la probabilité de <span class="arithmatex">\(EES\)</span>, où <span class="arithmatex">\(E\)</span> signifie échec et <span class="arithmatex">\(S\)</span> succès.</li>
 <li value="3">Calculer la probabilité d'obtenir exactement un succès.</li>
 <li value="4">Calculer la probabilité d'obtenir aucun succès.</li>
 <li value="5">Calculer la probabilité d'obtenir au moins un succès.</li>

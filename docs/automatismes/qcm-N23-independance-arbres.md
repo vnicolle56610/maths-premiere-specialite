@@ -233,7 +233,7 @@ Entraînement **sans calculatrice**. Rien n'est enregistré ni envoyé : tout se
    "serie": "C",
    "theme": "",
    "type": "flash",
-   "enonce": "Calculer la probabilité de <span class=\"arithmatex\">\\(EEF\\)<\/span>, où <span class=\"arithmatex\">\\(E\\)<\/span> signifie échec et <span class=\"arithmatex\">\\(S\\)<\/span> succès.",
+   "enonce": "Calculer la probabilité de <span class=\"arithmatex\">\\(EES\\)<\/span>, où <span class=\"arithmatex\">\\(E\\)<\/span> signifie échec et <span class=\"arithmatex\">\\(S\\)<\/span> succès.",
    "contexte": [
     "<strong>Q1.<\/strong> Trois essais indépendants ont une probabilité de succès <span class=\"arithmatex\">\\(p=0{,}4\\)<\/span>. Calculer la probabilité de <span class=\"arithmatex\">\\(SSS\\)<\/span>."
    ],
