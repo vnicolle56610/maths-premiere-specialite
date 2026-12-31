@@ -379,6 +379,12 @@
       ],
       "automatismes": [
         "AUTOMATISMES_N18_PRODUIT_SCALAIRE_II.pdf"
+      ],
+      "parcours": [
+        "PARCOURS_GUIDE_N18_FICHE_1.pdf",
+        "PARCOURS_GUIDE_N18_FICHE_2.pdf",
+        "PARCOURS_GUIDE_N18_FICHE_3.pdf",
+        "PARCOURS_GUIDE_N18_FICHE_4.pdf"
       ]
     },
     "N19": {
@@ -390,6 +396,13 @@
       ],
       "automatismes": [
         "AUTOMATISMES_N19_GEOMETRIE_REPEREE.pdf"
+      ],
+      "parcours": [
+        "PARCOURS_GUIDE_N19_FICHE_1.pdf",
+        "PARCOURS_GUIDE_N19_FICHE_2.pdf",
+        "PARCOURS_GUIDE_N19_FICHE_3.pdf",
+        "PARCOURS_GUIDE_N19_FICHE_4.pdf",
+        "PARCOURS_GUIDE_N19_FICHE_5.pdf"
       ]
     },
     "N20": {
@@ -418,6 +431,11 @@
       ],
       "automatismes": [
         "AUTOMATISMES_N21_EXPONENTIELLE_II_MODELES.pdf"
+      ],
+      "parcours": [
+        "PARCOURS_GUIDE_N21_FICHE_1.pdf",
+        "PARCOURS_GUIDE_N21_FICHE_2.pdf",
+        "PARCOURS_GUIDE_N21_FICHE_3.pdf"
       ]
     },
     "N22": {
@@ -463,6 +481,12 @@
       ],
       "automatismes": [
         "AUTOMATISMES_N24_VARIABLES_ALEATOIRES_ESPERANCE.pdf"
+      ],
+      "parcours": [
+        "PARCOURS_GUIDE_N24_FICHE_1.pdf",
+        "PARCOURS_GUIDE_N24_FICHE_2.pdf",
+        "PARCOURS_GUIDE_N24_FICHE_3.pdf",
+        "PARCOURS_GUIDE_N24_FICHE_4.pdf"
       ]
     },
     "N25": {
