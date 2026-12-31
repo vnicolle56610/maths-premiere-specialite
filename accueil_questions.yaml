@@ -1,0 +1,33 @@
+# Questions du jour de la page d'accueil (une par jour, à tour de rôle).
+# Relancer scripts/generer_nouveautes.py après une modification.
+# notion : page proposée sous la réponse. Formules entre \( et \).
+- {notion: N22, question: "On lance deux fois une pièce équilibrée. Quelle est la probabilité d'obtenir au moins une fois Pile ?", reponse: '\(\dfrac34\). L''événement contraire est « obtenir deux fois Face », de probabilité \(\dfrac14\).'}
+- {notion: N13, question: 'Calculer \(1+2+\cdots+20\).', reponse: '\(\dfrac{20\times21}{2}=210\).'}
+- {notion: N07, question: 'Calculer le taux de variation de la fonction \(f\) définie par \(f(x)=x^2\) entre \(1\) et \(3\).', reponse: '\(\dfrac{f(3)-f(1)}{3-1}=\dfrac{9-1}{2}=4\).'}
+- {notion: N06, question: 'Un rectangle a pour côtés \(x\) et \(12-x\). Quelle est son aire maximale ?', reponse: '\(36\), pour \(x=6\) : le rectangle est alors un carré.'}
+- {notion: N12, question: 'Une suite arithmétique a pour premier terme \(u_0=7\) et pour raison \(4\). Calculer \(u_5\).', reponse: '\(u_5=7+5\times4=27\).'}
+- {notion: N16, question: 'Donner la valeur exacte de \(\cos\left(\dfrac{5\pi}{3}\right)\).', reponse: '\(\dfrac12\), car \(\dfrac{5\pi}{3}\) et \(-\dfrac{\pi}{3}\) repèrent le même point du cercle.'}
+- {notion: N15, question: 'Les droites d''équations \(y=3x+1\) et \(y=-\dfrac13x+2\) sont-elles perpendiculaires ?', reponse: 'Oui, car le produit des coefficients directeurs est égal à \(-1\).'}
+- {notion: N21, question: 'Un prix diminue de \(7\,\%\). Par combien est-il multiplié ?', reponse: '\(1-0{,}07=0{,}93\).'}
+- {notion: N24, question: 'Un jeu coûte \(2\) €. On gagne \(10\) € avec la probabilité \(0{,}2\), sinon rien. Ce jeu est-il équitable ?', reponse: 'Oui : l''espérance du gain algébrique est \(8\times0{,}2+(-2)\times0{,}8=0\).'}
+- {notion: N18, question: 'Dans un triangle \(ABC\), \(AB=5\), \(AC=7\) et \(\widehat{BAC}=60^\circ\). Calculer \(BC\).', reponse: '\(BC=\sqrt{39}\), car \(BC^2=5^2+7^2-2\times5\times7\times\dfrac12=39\).'}
+- {notion: N02, question: 'Factoriser \(x^2-49\).', reponse: '\(x^2-49=(x-7)(x+7)\).'}
+- {notion: N05, question: 'Quel est le minimum de la fonction \(f\) définie sur \(\mathbb R\) par \(f(x)=3(x-1)^2+7\) ?', reponse: '\(7\), atteint en \(1\).'}
+- {notion: N20, question: 'La fonction \(h\) est définie sur \(\mathbb R\) par \(h(x)=x\mathrm e^x\). Calculer \(h''(x)\).', reponse: '\(h''(x)=1\times\mathrm e^x+x\,\mathrm e^x=(x+1)\mathrm e^x\).'}
+- {notion: N23, question: 'On répète trois essais indépendants, chacun de probabilité de succès \(0{,}4\). Quelle est la probabilité d''obtenir trois succès ?', reponse: '\(0{,}4^3=0{,}064\).'}
+- {notion: N06, question: 'Résoudre dans \(\mathbb R\) l''équation \(x^2-6x=0\).', reponse: 'On factorise : \(x(x-6)=0\). Les solutions sont \(0\) et \(6\).'}
+- {notion: N12, question: 'Une suite géométrique a pour premier terme \(u_0=3\) et pour raison \(2\). Calculer \(u_4\).', reponse: '\(u_4=3\times2^4=48\).'}
+- {notion: N09, question: 'La fonction \(g\) est définie sur \(\mathbb R\) par \(g(x)=x^3-4x^2+6\). Calculer \(g''(x)\).', reponse: '\(g''(x)=3x^2-8x\).'}
+- {notion: N17, question: 'Deux vecteurs \(\vec u\) et \(\vec v\) ont pour normes \(3\) et \(4\) et forment un angle de \(60^\circ\). Calculer \(\vec u\cdot\vec v\).', reponse: '\(\vec u\cdot\vec v=3\times4\times\dfrac12=6\).'}
+- {notion: N22, question: 'On donne \(P(A)=0{,}4\) et \(P_A(B)=0{,}7\). Calculer \(P(A\cap B)\).', reponse: '\(P(A\cap B)=0{,}4\times0{,}7=0{,}28\).'}
+- {notion: N11, question: 'Une suite commence par \(3\) ; \(7\) ; \(11\) ; \(15\). Ces quatre termes suffisent-ils pour connaître le suivant ?', reponse: 'Non. On peut conjecturer \(19\), mais il faut une définition de la suite pour en être sûr.'}
+- {notion: N15, question: 'Donner le coefficient directeur de la droite passant par \(A(1\,;2)\) et \(B(3\,;6)\).', reponse: '\(\dfrac{6-2}{3-1}=2\).'}
+- {notion: N06, question: 'Combien de racines réelles le trinôme \(3x^2+2x+4\) possède-t-il ?', reponse: 'Aucune : son discriminant est \(2^2-4\times3\times4=-44\), strictement négatif.'}
+- {notion: N16, question: 'Résoudre l''équation \(\sin x=-1\) dans \([0\,;2\pi[\).', reponse: 'Une seule solution : \(\dfrac{3\pi}{2}\).'}
+- {notion: N13, question: 'Calculer \(1+2+4+8+16\).', reponse: '\(31\), c''est-à-dire \(2^5-1\).'}
+- {notion: N08, question: 'La tangente à la courbe de \(f\) au point d''abscisse \(2\) a pour équation \(y=-3x+5\). Donner \(f''(2)\) et \(f(2)\).', reponse: '\(f''(2)=-3\), le coefficient directeur, et \(f(2)=-3\times2+5=-1\).'}
+- {notion: N10, question: 'Quel est le maximum de la fonction \(g\) définie sur \([-1\,;4]\) par \(g(x)=-x^2+2x+3\) ?', reponse: '\(4\), atteint en \(1\), car \(g(x)=-(x-1)^2+4\).'}
+- {notion: N01, question: 'Vrai ou faux : pour tout réel \(x\), si \(x^2=9\), alors \(x=3\).', reponse: 'Faux : \((-3)^2=9\) et pourtant \(-3\neq3\).'}
+- {notion: N23, question: 'On donne \(P(A)=0{,}3\), \(P_A(B)=0{,}6\) et \(P_{\overline A}(B)=0{,}2\). Calculer \(P(B)\).', reponse: '\(P(B)=0{,}3\times0{,}6+0{,}7\times0{,}2=0{,}32\).'}
+- {notion: N21, question: 'Un prix augmente de \(10\,\%\), puis diminue de \(10\,\%\). Retrouve-t-on le prix de départ ?', reponse: 'Non : \(1{,}1\times0{,}9=0{,}99\). Le prix a baissé de \(1\,\%\).'}
+- {notion: N20, question: 'Donner le signe de \((x-4)\mathrm e^x\) selon les valeurs de \(x\).', reponse: 'C''est le signe de \(x-4\), car \(\mathrm e^x>0\) : négatif si \(x<4\), nul si \(x=4\), positif si \(x>4\).'}

@@ -1,0 +1,27 @@
+# Tuiles de la page d'accueil : thèmes, couleur et dessin de chaque notion.
+# couleur : analyse (vert), algebre (orange), suites (violet), geometrie (bleu), probas (rose), outils (gris).
+# Dessins disponibles : DESSINS dans scripts/accueil_notions.py.
+- titre: "Fonctions et dérivation"
+  couleur: analyse
+  sous_titre: "Décrire, dériver, optimiser"
+  notions: {N03: onde, N07: secante, N08: tangente, N09: derivee, N10: extremums, N20: exponentielle, N21: decroissance}
+- titre: "Algèbre et second degré"
+  couleur: algebre
+  sous_titre: "Calculer, factoriser, résoudre"
+  notions: {N02: equation, N05: parabole_sommet, N06: parabole_racines}
+- titre: "Suites"
+  couleur: suites
+  sous_titre: "Avancer pas à pas, modéliser"
+  notions: {N11: suite, N12: suite_geometrique, N13: escalier}
+- titre: "Géométrie et trigonométrie"
+  couleur: geometrie
+  sous_titre: "Repérer, projeter, mesurer"
+  notions: {N04: vecteurs, N15: droites, N16: cercle_trigo, N17: projection, N18: triangle_angle, N19: cercle_repere}
+- titre: "Probabilités"
+  couleur: probas
+  sous_titre: "Conditionner, espérer, décider"
+  notions: {N22: arbre, N23: arbre_points, N24: barres}
+- titre: "Raisonnement et outils"
+  couleur: outils
+  sous_titre: "Logique, algorithmes, synthèse"
+  notions: {N01: ensembles, N14: boucle, N25: bilan}
