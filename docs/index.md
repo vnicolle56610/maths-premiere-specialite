@@ -77,9 +77,9 @@ hide:
     <h3>🆕 Nouveautés</h3>
     <ul class="maths-news-list">
       <li><span class="maths-news-date">07/12</span><span><strong>Automatismes conformes à l&#x27;épreuve anticipée de juin 2027</strong> : selon les dernières directives (note de service du 17 septembre 2026), la série D de chaque notion (N01 à N25) se fait désormais en réponses courtes, sans QCM ni calculatrice, seul le résultat comptant — <a href="automatismes/">S&#x27;entraîner en ligne</a></span></li>
+      <li><span class="maths-news-date">31/12</span><span><strong>Parcours guidés</strong> : <a href="notions/N18-produit-scalaire-ii/#parcours-guide">N18</a> · <a href="notions/N19-geometrie-reperee/#parcours-guide">N19</a> · <a href="notions/N21-exponentielle-ii/#parcours-guide">N21</a> · <a href="notions/N24-variables-aleatoires-esperance/#parcours-guide">N24</a></span></li>
       <li><span class="maths-news-date">30/12</span><span><strong>Parcours guidés</strong> : <a href="notions/N10-variations-extremums/#parcours-guide">N10</a> · <a href="notions/N12-suites-arithmetiques-geometriiques/#parcours-guide">N12</a> · <a href="notions/N13-sommes-modeles-discrets/#parcours-guide">N13</a> · <a href="notions/N15-droites-equations/#parcours-guide">N15</a> à <a href="notions/N17-produit-scalaire-i/#parcours-guide">N17</a> · <a href="notions/N20-fonction-exponentielle/#parcours-guide">N20</a> · <a href="notions/N22-probabilites-conditionnelles/#parcours-guide">N22</a> · <a href="notions/N23-independance-arbres/#parcours-guide">N23</a></span></li>
       <li><span class="maths-news-date">16/12</span><span><strong>Corrigés du parcours guidé</strong> : <a href="notions/N09-derivees-usuelles/#parcours-guide">N09 Dérivées usuelles</a></span></li>
-      <li><span class="maths-news-date">13/12</span><span><strong>Corrigé du devoir blanc MT3</strong> — <a href="preparer-evaluation/">Préparer une évaluation</a></span></li>
     </ul>
   </div>
 </section>
@@ -131,11 +131,11 @@ Ne pas supprimer le titre "## Accès rapide" : il sert de point d'ancrage aux sc
 - [N15 — Droites et équations](notions/N15-droites-equations.md) [parcours guidé](notions/N15-droites-equations.md#parcours-guide){: .maths-parcours-tag }
 - [N16 — Trigonométrie](notions/N16-trigonometrie.md) [parcours guidé](notions/N16-trigonometrie.md#parcours-guide){: .maths-parcours-tag }
 - [N17 — Produit scalaire I](notions/N17-produit-scalaire-i.md) [parcours guidé](notions/N17-produit-scalaire-i.md#parcours-guide){: .maths-parcours-tag }
-- [N18 — Produit scalaire II](notions/N18-produit-scalaire-ii.md)
-- [N19 — Géométrie repérée](notions/N19-geometrie-reperee.md)
+- [N18 — Produit scalaire II](notions/N18-produit-scalaire-ii.md) [parcours guidé](notions/N18-produit-scalaire-ii.md#parcours-guide){: .maths-parcours-tag }
+- [N19 — Géométrie repérée](notions/N19-geometrie-reperee.md) [parcours guidé](notions/N19-geometrie-reperee.md#parcours-guide){: .maths-parcours-tag }
 - [N20 — Fonction exponentielle I](notions/N20-fonction-exponentielle.md) [parcours guidé](notions/N20-fonction-exponentielle.md#parcours-guide){: .maths-parcours-tag }
-- [N21 — Exponentielle II : modèles](notions/N21-exponentielle-ii.md)
+- [N21 — Exponentielle II : modèles](notions/N21-exponentielle-ii.md) [parcours guidé](notions/N21-exponentielle-ii.md#parcours-guide){: .maths-parcours-tag }
 - [N22 — Probabilités conditionnelles](notions/N22-probabilites-conditionnelles.md) [parcours guidé](notions/N22-probabilites-conditionnelles.md#parcours-guide){: .maths-parcours-tag }
 - [N23 — Indépendance et arbres](notions/N23-independance-arbres.md) [parcours guidé](notions/N23-independance-arbres.md#parcours-guide){: .maths-parcours-tag }
-- [N24 — Variables aléatoires et espérance](notions/N24-variables-aleatoires-esperance.md)
+- [N24 — Variables aléatoires et espérance](notions/N24-variables-aleatoires-esperance.md) [parcours guidé](notions/N24-variables-aleatoires-esperance.md#parcours-guide){: .maths-parcours-tag }
 - [N25 — Synthèses et automatismes](notions/N25-syntheses-automatismes.md)
